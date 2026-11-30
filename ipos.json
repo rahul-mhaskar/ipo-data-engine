@@ -32,6 +32,10 @@
       {
         "dateLabel": "28 Nov",
         "amount": 20.0
+      },
+      {
+        "dateLabel": "30 Nov",
+        "amount": 20.0
       }
     ],
     "issueStructure": {
@@ -108,6 +112,10 @@
       },
       {
         "dateLabel": "28 Nov",
+        "amount": 24.0
+      },
+      {
+        "dateLabel": "30 Nov",
         "amount": 24.0
       }
     ],
@@ -193,6 +201,10 @@
       {
         "dateLabel": "28 Nov",
         "amount": 31.0
+      },
+      {
+        "dateLabel": "30 Nov",
+        "amount": 31.0
       }
     ],
     "issueStructure": {
@@ -273,6 +285,10 @@
       {
         "dateLabel": "28 Nov",
         "amount": 3.0
+      },
+      {
+        "dateLabel": "30 Nov",
+        "amount": 3.0
       }
     ],
     "issueStructure": {
@@ -303,7 +319,7 @@
         "netWorth": 16.1
       }
     ],
-    "subscriptionTotal": 0.79,
+    "subscriptionTotal": 1.09,
     "subscriptionRetail": 1.0,
     "subscriptionHNI": 0.59,
     "subscriptionQIB": 0.0,
@@ -319,161 +335,19 @@
   },
   {
     "id": "5",
-    "name": "Foodlink F&B Holdings (India)",
-    "symbol": "FOODLINK",
-    "category": "Mainboard",
-    "status": "OPEN",
-    "logoUrl": null,
-    "issueSizeCr": 360.0,
-    "issuePriceMin": 181.0,
-    "issuePriceMax": 191.0,
-    "lotSize": 78,
-    "openDate": "2026-11-26",
-    "closeDate": "2026-11-30",
-    "allotmentDate": "2026-12-01",
-    "listingDate": "2026-12-03",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "20 Nov",
-        "amount": 12.0
-      },
-      {
-        "dateLabel": "21 Nov",
-        "amount": 12.0
-      },
-      {
-        "dateLabel": "24 Nov",
-        "amount": 15.0
-      },
-      {
-        "dateLabel": "25 Nov",
-        "amount": 18.0
-      },
-      {
-        "dateLabel": "26 Nov",
-        "amount": 9.0
-      },
-      {
-        "dateLabel": "27 Nov",
-        "amount": 4.0
-      },
-      {
-        "dateLabel": "28 Nov",
-        "amount": 4.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [],
-    "anchorPortionCr": 0.0,
-    "financials": [],
-    "subscriptionTotal": 1.48,
-    "subscriptionRetail": 4.09,
-    "subscriptionHNI": 0.74,
-    "subscriptionQIB": 1.0,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "MUFG Intime India Private Limited",
-    "registrarUrl": "https://in.mpms.mufg.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://s3.ap-south-1.amazonaws.com/cms.equirus.tech/Foodlink_F_and_B_Holdings_India_Limited_Red_Herring_Prospectus_95e7e3e3b7.pdf",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "6",
-    "name": "Swara Baby Products",
-    "symbol": "SWARABA",
-    "category": "Mainboard",
-    "status": "UPCOMING",
-    "logoUrl": null,
-    "issueSizeCr": 800.0,
-    "issuePriceMin": 105.0,
-    "issuePriceMax": 111.0,
-    "lotSize": 135,
-    "openDate": "2026-12-02",
-    "closeDate": "2026-12-04",
-    "allotmentDate": "2026-12-07",
-    "listingDate": "2026-12-09",
-    "gmpAmount": 3.0,
-    "gmpPercent": 2.7,
-    "gmpHistory": [
-      {
-        "dateLabel": "27 Nov",
-        "amount": 3.0
-      },
-      {
-        "dateLabel": "28 Nov",
-        "amount": 3.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 499.88,
-      "ofsCr": 300.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "JM Financial Ltd.",
-      "Avendus Capital Pvt.Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 766.6,
-        "pat": 94.0,
-        "netWorth": 319.4
-      },
-      {
-        "year": "FY25",
-        "revenue": 959.7,
-        "pat": 80.7,
-        "netWorth": 399.9
-      },
-      {
-        "year": "FY26",
-        "revenue": 334.8,
-        "pat": 16.6,
-        "netWorth": 570.5
-      }
-    ],
-    "subscriptionTotal": 0.0,
-    "subscriptionRetail": 0.0,
-    "subscriptionHNI": 0.0,
-    "subscriptionQIB": 0.0,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "MUFG Intime India Private Limited",
-    "registrarUrl": "https://in.mpms.mufg.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "7",
     "name": "Integris Medtech",
     "symbol": "INTEGRI",
     "category": "Mainboard",
     "status": "UPCOMING",
     "logoUrl": null,
-    "issueSizeCr": 0.0,
-    "issuePriceMin": 0.0,
-    "issuePriceMax": 0.0,
-    "lotSize": 0,
-    "openDate": "2026-11-27",
-    "closeDate": "2026-12-01",
-    "allotmentDate": "2026-12-02",
-    "listingDate": "2026-12-04",
+    "issueSizeCr": 1112.0,
+    "issuePriceMin": 450.0,
+    "issuePriceMax": 473.0,
+    "lotSize": 31,
+    "openDate": "2026-12-04",
+    "closeDate": "2026-12-08",
+    "allotmentDate": "2026-12-09",
+    "listingDate": "2026-12-11",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
     "gmpHistory": [
@@ -557,7 +431,155 @@
     "closeNotified": false
   },
   {
+    "id": "6",
+    "name": "Vishwas Refoils & Consumer",
+    "symbol": "VISHWAS",
+    "category": "Mainboard",
+    "status": "UPCOMING",
+    "logoUrl": null,
+    "issueSizeCr": 25.0,
+    "issuePriceMin": 85.0,
+    "issuePriceMax": 90.0,
+    "lotSize": 1600,
+    "openDate": "2026-12-03",
+    "closeDate": "2026-12-07",
+    "allotmentDate": "2026-12-08",
+    "listingDate": "2026-12-10",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [],
+    "issueStructure": null,
+    "leadManagers": [],
+    "anchorPortionCr": 0.0,
+    "financials": [],
+    "subscriptionTotal": 0.0,
+    "subscriptionRetail": 0.0,
+    "subscriptionHNI": 0.0,
+    "subscriptionQIB": 0.0,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "MUFG Intime India Private Limited",
+    "registrarUrl": "https://in.mpms.mufg.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://vishwasrefoils.com/static/media/RHP.20261125.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "7",
+    "name": "Encube Ethicals",
+    "symbol": "ENCUBEE",
+    "category": "Mainboard",
+    "status": "UPCOMING",
+    "logoUrl": null,
+    "issueSizeCr": 2830.0,
+    "issuePriceMin": 625.0,
+    "issuePriceMax": 657.0,
+    "lotSize": 22,
+    "openDate": "2026-12-03",
+    "closeDate": "2026-12-07",
+    "allotmentDate": "2026-12-08",
+    "listingDate": "2026-12-10",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [],
+    "issueStructure": null,
+    "leadManagers": [],
+    "anchorPortionCr": 0.0,
+    "financials": [],
+    "subscriptionTotal": 0.0,
+    "subscriptionRetail": 0.0,
+    "subscriptionHNI": 0.0,
+    "subscriptionQIB": 0.0,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "MUFG Intime India Private Limited ",
+    "registrarUrl": "https://in.mpms.mufg.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://www.encubeethicals.com/assets/ipo/Encube%20Ethicals%20Limited%20-%20RHP.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
     "id": "8",
+    "name": "Swara Baby Products",
+    "symbol": "SWARABA",
+    "category": "Mainboard",
+    "status": "UPCOMING",
+    "logoUrl": null,
+    "issueSizeCr": 800.0,
+    "issuePriceMin": 105.0,
+    "issuePriceMax": 111.0,
+    "lotSize": 135,
+    "openDate": "2026-12-02",
+    "closeDate": "2026-12-04",
+    "allotmentDate": "2026-12-07",
+    "listingDate": "2026-12-09",
+    "gmpAmount": 3.0,
+    "gmpPercent": 2.7,
+    "gmpHistory": [
+      {
+        "dateLabel": "27 Nov",
+        "amount": 3.0
+      },
+      {
+        "dateLabel": "28 Nov",
+        "amount": 3.0
+      },
+      {
+        "dateLabel": "30 Nov",
+        "amount": 3.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 499.88,
+      "ofsCr": 300.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "JM Financial Ltd.",
+      "Avendus Capital Pvt.Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 766.6,
+        "pat": 94.0,
+        "netWorth": 319.4
+      },
+      {
+        "year": "FY25",
+        "revenue": 959.7,
+        "pat": 80.7,
+        "netWorth": 399.9
+      },
+      {
+        "year": "FY26",
+        "revenue": 334.8,
+        "pat": 16.6,
+        "netWorth": 570.5
+      }
+    ],
+    "subscriptionTotal": 0.0,
+    "subscriptionRetail": 0.0,
+    "subscriptionHNI": 0.0,
+    "subscriptionQIB": 0.0,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "MUFG Intime India Private Limited",
+    "registrarUrl": "https://in.mpms.mufg.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "9",
     "name": "Parle Products",
     "symbol": "PARLEPR",
     "category": "Mainboard",
@@ -627,7 +649,7 @@
     "closeNotified": false
   },
   {
-    "id": "9",
+    "id": "10",
     "name": "Twinkle Papers",
     "symbol": "TWINKLE",
     "category": "SME",
@@ -720,7 +742,7 @@
     "closeNotified": false
   },
   {
-    "id": "10",
+    "id": "11",
     "name": "Sri Priyanka Geo Commex",
     "symbol": "SPGCL",
     "category": "SME",
@@ -813,7 +835,7 @@
     "closeNotified": false
   },
   {
-    "id": "11",
+    "id": "12",
     "name": "Flipkart",
     "symbol": "FLIPKAR",
     "category": "Mainboard",
@@ -883,7 +905,7 @@
     "closeNotified": false
   },
   {
-    "id": "12",
+    "id": "13",
     "name": "Prestige Hospitality Ventures",
     "symbol": "PRESTIG",
     "category": "Mainboard",
@@ -977,7 +999,7 @@
     "closeNotified": false
   },
   {
-    "id": "13",
+    "id": "14",
     "name": "Credila Financial Services",
     "symbol": "CREDILA",
     "category": "Mainboard",
@@ -1072,7 +1094,7 @@
     "closeNotified": false
   },
   {
-    "id": "14",
+    "id": "15",
     "name": "PhonePe",
     "symbol": "PHONEPE",
     "category": "Mainboard",
@@ -1170,7 +1192,7 @@
     "closeNotified": false
   },
   {
-    "id": "15",
+    "id": "16",
     "name": "Zepto",
     "symbol": "ZEPTO",
     "category": "Mainboard",
@@ -1267,7 +1289,7 @@
     "closeNotified": false
   },
   {
-    "id": "16",
+    "id": "17",
     "name": "Solar91 Cleantech",
     "symbol": "SOLAR91",
     "category": "SME",
@@ -1337,7 +1359,7 @@
     "closeNotified": false
   },
   {
-    "id": "17",
+    "id": "18",
     "name": "Hero FinCorp",
     "symbol": "HEROFIN",
     "category": "Mainboard",
@@ -1435,7 +1457,7 @@
     "closeNotified": false
   },
   {
-    "id": "18",
+    "id": "19",
     "name": "Deltatech Gaming",
     "symbol": "DELTATE",
     "category": "Mainboard",
@@ -1505,7 +1527,7 @@
     "closeNotified": false
   },
   {
-    "id": "19",
+    "id": "20",
     "name": "Biba Fashions",
     "symbol": "BIBAFAS",
     "category": "Mainboard",
@@ -1575,7 +1597,7 @@
     "closeNotified": false
   },
   {
-    "id": "20",
+    "id": "21",
     "name": "Droom Technology",
     "symbol": "DROOMTE",
     "category": "Mainboard",
@@ -1645,7 +1667,7 @@
     "closeNotified": false
   },
   {
-    "id": "21",
+    "id": "22",
     "name": "Puranik Builders",
     "symbol": "PURANIK",
     "category": "Mainboard",
@@ -1715,7 +1737,7 @@
     "closeNotified": false
   },
   {
-    "id": "22",
+    "id": "23",
     "name": "Bharat FIH",
     "symbol": "BHARATF",
     "category": "Mainboard",
@@ -1785,7 +1807,7 @@
     "closeNotified": false
   },
   {
-    "id": "23",
+    "id": "24",
     "name": "FabIndia",
     "symbol": "FABINDI",
     "category": "Mainboard",
@@ -1855,148 +1877,50 @@
     "closeNotified": false
   },
   {
-    "id": "24",
-    "name": "OYO",
-    "symbol": "OYO",
-    "category": "Mainboard",
-    "status": "UPCOMING",
-    "logoUrl": null,
-    "issueSizeCr": 0.0,
-    "issuePriceMin": 0.0,
-    "issuePriceMax": 0.0,
-    "lotSize": 0,
-    "openDate": "To Be Updated",
-    "closeDate": "To Be Updated",
-    "allotmentDate": "To Be Updated",
-    "listingDate": "To Be Updated",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "20 Nov",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "21 Nov",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "24 Nov",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "25 Nov",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "26 Nov",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "27 Nov",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "28 Nov",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 3350.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Axis Capital Ltd.",
-      "Citigroup Global Markets India Pvt.Ltd.",
-      "Goldman Sachs (India) Securities Pvt.Ltd.",
-      "ICICI Securities Ltd.",
-      "InCred Capital Wealth Portfolio Managers Pvt.Ltd.",
-      "Intensive Fiscal Services Pvt.Ltd.",
-      "JM Financial Ltd.",
-      "SBI Capital Markets Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY23",
-        "revenue": 5601.7,
-        "pat": -1286.5,
-        "netWorth": 1587.9
-      },
-      {
-        "year": "FY24",
-        "revenue": 5541.6,
-        "pat": 229.6,
-        "netWorth": 1856.5
-      },
-      {
-        "year": "FY25",
-        "revenue": 7166.3,
-        "pat": 748.3,
-        "netWorth": 6146.6
-      }
-    ],
-    "subscriptionTotal": 0.0,
-    "subscriptionRetail": 0.0,
-    "subscriptionHNI": 0.0,
-    "subscriptionQIB": 0.0,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "Link Intime India Private Limited",
-    "registrarUrl": "www.linkintime.co.in",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "",
-    "drhpPdfUrl": "https://www.sebi.gov.in/web/?file=https://www.sebi.gov.in/sebi_data/attachdocs/nov-2022/1669613102669.pdf#page=1&zoom=page-width,-15,842",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
     "id": "25",
-    "name": "EBIXCASH",
-    "symbol": "EBIXCAS",
+    "name": "Foodlink F&B Holdings (India)",
+    "symbol": "FOODLINK",
     "category": "Mainboard",
-    "status": "UPCOMING",
+    "status": "CLOSED",
     "logoUrl": null,
-    "issueSizeCr": 0.0,
-    "issuePriceMin": 0.0,
-    "issuePriceMax": 0.0,
-    "lotSize": 0,
-    "openDate": "To Be Updated",
-    "closeDate": "To Be Updated",
-    "allotmentDate": "To Be Updated",
-    "listingDate": "To Be Updated",
+    "issueSizeCr": 360.0,
+    "issuePriceMin": 181.0,
+    "issuePriceMax": 191.0,
+    "lotSize": 78,
+    "openDate": "2026-11-26",
+    "closeDate": "2026-11-30",
+    "allotmentDate": "2026-12-01",
+    "listingDate": "2026-12-03",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
         "dateLabel": "20 Nov",
-        "amount": 0.0
+        "amount": 12.0
       },
       {
         "dateLabel": "21 Nov",
-        "amount": 0.0
+        "amount": 12.0
       },
       {
         "dateLabel": "24 Nov",
-        "amount": 0.0
+        "amount": 15.0
       },
       {
         "dateLabel": "25 Nov",
-        "amount": 0.0
+        "amount": 18.0
       },
       {
         "dateLabel": "26 Nov",
-        "amount": 0.0
+        "amount": 9.0
       },
       {
         "dateLabel": "27 Nov",
-        "amount": 0.0
+        "amount": 4.0
       },
       {
         "dateLabel": "28 Nov",
-        "amount": 0.0
+        "amount": 4.0
       }
     ],
     "issueStructure": {
@@ -2008,17 +1932,17 @@
     "leadManagers": [],
     "anchorPortionCr": 0.0,
     "financials": [],
-    "subscriptionTotal": 0.0,
-    "subscriptionRetail": 0.0,
-    "subscriptionHNI": 0.0,
-    "subscriptionQIB": 0.0,
+    "subscriptionTotal": 3.04,
+    "subscriptionRetail": 4.09,
+    "subscriptionHNI": 0.74,
+    "subscriptionQIB": 1.0,
     "listingPrice": 0.0,
     "listingGainPercent": 0.0,
-    "registrarName": "Link Intime India Private Limited",
-    "registrarUrl": "www.linkintime.co.in",
+    "registrarName": "MUFG Intime India Private Limited",
+    "registrarUrl": "https://in.mpms.mufg.com/",
     "isAllotmentDone": false,
-    "rhpPdfUrl": "",
-    "drhpPdfUrl": "https://www.sebi.gov.in/web/?file=https://www.sebi.gov.in/sebi_data/attachdocs/oct-2021/1633066313151.pdf#page=1&zoom=page-width,-16,379",
+    "rhpPdfUrl": "https://s3.ap-south-1.amazonaws.com/cms.equirus.tech/Foodlink_F_and_B_Holdings_India_Limited_Red_Herring_Prospectus_95e7e3e3b7.pdf",
+    "drhpPdfUrl": "",
     "openNotified": false,
     "closeNotified": false
   },
@@ -2041,10 +1965,6 @@
     "gmpPercent": 0.7,
     "gmpHistory": [
       {
-        "dateLabel": "20 Nov",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "21 Nov",
         "amount": 0.0
       },
@@ -2066,6 +1986,10 @@
       },
       {
         "dateLabel": "28 Nov",
+        "amount": 1.0
+      },
+      {
+        "dateLabel": "30 Nov",
         "amount": 1.0
       }
     ],
@@ -3920,6 +3844,174 @@
   },
   {
     "id": "47",
+    "name": "OYO",
+    "symbol": "OYO",
+    "category": "Mainboard",
+    "status": "UPCOMING",
+    "logoUrl": null,
+    "issueSizeCr": 0.0,
+    "issuePriceMin": 0.0,
+    "issuePriceMax": 0.0,
+    "lotSize": 0,
+    "openDate": "To Be Updated",
+    "closeDate": "To Be Updated",
+    "allotmentDate": "To Be Updated",
+    "listingDate": "To Be Updated",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "20 Nov",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "21 Nov",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "24 Nov",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "25 Nov",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "26 Nov",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "27 Nov",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "28 Nov",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 3350.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "Axis Capital Ltd.",
+      "Citigroup Global Markets India Pvt.Ltd.",
+      "Goldman Sachs (India) Securities Pvt.Ltd.",
+      "ICICI Securities Ltd.",
+      "InCred Capital Wealth Portfolio Managers Pvt.Ltd.",
+      "Intensive Fiscal Services Pvt.Ltd.",
+      "JM Financial Ltd.",
+      "SBI Capital Markets Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY23",
+        "revenue": 5601.7,
+        "pat": -1286.5,
+        "netWorth": 1587.9
+      },
+      {
+        "year": "FY24",
+        "revenue": 5541.6,
+        "pat": 229.6,
+        "netWorth": 1856.5
+      },
+      {
+        "year": "FY25",
+        "revenue": 7166.3,
+        "pat": 748.3,
+        "netWorth": 6146.6
+      }
+    ],
+    "subscriptionTotal": 0.0,
+    "subscriptionRetail": 0.0,
+    "subscriptionHNI": 0.0,
+    "subscriptionQIB": 0.0,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "Link Intime India Private Limited",
+    "registrarUrl": "www.linkintime.co.in",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "",
+    "drhpPdfUrl": "https://www.sebi.gov.in/web/?file=https://www.sebi.gov.in/sebi_data/attachdocs/nov-2022/1669613102669.pdf#page=1&zoom=page-width,-15,842",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "48",
+    "name": "EBIXCASH",
+    "symbol": "EBIXCAS",
+    "category": "Mainboard",
+    "status": "UPCOMING",
+    "logoUrl": null,
+    "issueSizeCr": 0.0,
+    "issuePriceMin": 0.0,
+    "issuePriceMax": 0.0,
+    "lotSize": 0,
+    "openDate": "To Be Updated",
+    "closeDate": "To Be Updated",
+    "allotmentDate": "To Be Updated",
+    "listingDate": "To Be Updated",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "20 Nov",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "21 Nov",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "24 Nov",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "25 Nov",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "26 Nov",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "27 Nov",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "28 Nov",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [],
+    "anchorPortionCr": 0.0,
+    "financials": [],
+    "subscriptionTotal": 0.0,
+    "subscriptionRetail": 0.0,
+    "subscriptionHNI": 0.0,
+    "subscriptionQIB": 0.0,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "Link Intime India Private Limited",
+    "registrarUrl": "www.linkintime.co.in",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "",
+    "drhpPdfUrl": "https://www.sebi.gov.in/web/?file=https://www.sebi.gov.in/sebi_data/attachdocs/oct-2021/1633066313151.pdf#page=1&zoom=page-width,-16,379",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "49",
     "name": "BoAt",
     "symbol": "BOAT",
     "category": "Mainboard",
@@ -4013,7 +4105,7 @@
     "closeNotified": false
   },
   {
-    "id": "48",
+    "id": "50",
     "name": "Sahajanand Medical Technologies",
     "symbol": "SMT",
     "category": "Mainboard",
@@ -4078,7 +4170,7 @@
     "closeNotified": true
   },
   {
-    "id": "49",
+    "id": "51",
     "name": "Tonbo Imaging India",
     "symbol": "TONBO",
     "category": "Mainboard",
@@ -4162,7 +4254,7 @@
     "closeNotified": true
   },
   {
-    "id": "50",
+    "id": "52",
     "name": "Shellz India",
     "symbol": "SHELLZ",
     "category": "SME",
@@ -4246,7 +4338,7 @@
     "closeNotified": true
   },
   {
-    "id": "51",
+    "id": "53",
     "name": "Navi Technologies",
     "symbol": "NAVITEC",
     "category": "Mainboard",
@@ -4263,10 +4355,6 @@
     "gmpAmount": 15.5,
     "gmpPercent": 0.0,
     "gmpHistory": [
-      {
-        "dateLabel": "21 Nov",
-        "amount": 15.5
-      },
       {
         "dateLabel": "23 Nov",
         "amount": 15.5
@@ -4289,6 +4377,10 @@
       },
       {
         "dateLabel": "28 Nov",
+        "amount": 15.5
+      },
+      {
+        "dateLabel": "30 Nov",
         "amount": 15.5
       }
     ],
@@ -4316,7 +4408,7 @@
     "closeNotified": false
   },
   {
-    "id": "52",
+    "id": "54",
     "name": "Zetwerk Manufacturing",
     "symbol": "ZETWERK",
     "category": "Mainboard",
@@ -4381,7 +4473,7 @@
     "closeNotified": true
   },
   {
-    "id": "53",
+    "id": "55",
     "name": "Bonfiglioli Transmissions",
     "symbol": "BONFIG",
     "category": "Mainboard",
@@ -4465,7 +4557,7 @@
     "closeNotified": true
   },
   {
-    "id": "54",
+    "id": "56",
     "name": "Ravita Engineering Services",
     "symbol": "RAVITA",
     "category": "SME",
@@ -4549,7 +4641,7 @@
     "closeNotified": true
   },
   {
-    "id": "55",
+    "id": "57",
     "name": "Fusion CX",
     "symbol": "FUSIONCX",
     "category": "Mainboard",
@@ -4633,7 +4725,7 @@
     "closeNotified": true
   },
   {
-    "id": "56",
+    "id": "58",
     "name": "HD Fire Protect",
     "symbol": "HDFIRE",
     "category": "Mainboard",
@@ -4698,7 +4790,7 @@
     "closeNotified": true
   },
   {
-    "id": "57",
+    "id": "59",
     "name": "Vaibhav Vyapaar",
     "symbol": "LOANFRONT",
     "category": "SME",
@@ -4763,7 +4855,7 @@
     "closeNotified": true
   },
   {
-    "id": "58",
+    "id": "60",
     "name": "R.K.Fashion Accessories",
     "symbol": "RKFAL",
     "category": "SME",
@@ -4828,7 +4920,7 @@
     "closeNotified": false
   },
   {
-    "id": "59",
+    "id": "61",
     "name": "TNA Solutions",
     "symbol": "TNA",
     "category": "SME",
@@ -4893,7 +4985,7 @@
     "closeNotified": false
   },
   {
-    "id": "60",
+    "id": "62",
     "name": "Acme India Industries",
     "symbol": "ACMERAIL",
     "category": "SME",
@@ -4958,7 +5050,7 @@
     "closeNotified": false
   },
   {
-    "id": "61",
+    "id": "63",
     "name": "Paramount Syntex",
     "symbol": "PARASYNTEX",
     "category": "SME",
@@ -5023,7 +5115,7 @@
     "closeNotified": false
   },
   {
-    "id": "62",
+    "id": "64",
     "name": "Shree TNB Polymers",
     "symbol": "SHREETNB",
     "category": "SME",
@@ -5088,7 +5180,7 @@
     "closeNotified": false
   },
   {
-    "id": "63",
+    "id": "65",
     "name": "EverestIMS Technologies",
     "symbol": "EIMS",
     "category": "SME",
@@ -5153,7 +5245,7 @@
     "closeNotified": false
   },
   {
-    "id": "64",
+    "id": "66",
     "name": "Eventions",
     "symbol": "EVENTIONS",
     "category": "SME",
@@ -5218,7 +5310,7 @@
     "closeNotified": false
   },
   {
-    "id": "65",
+    "id": "67",
     "name": "Dove Soft",
     "symbol": "DSL",
     "category": "SME",
@@ -5283,7 +5375,7 @@
     "closeNotified": false
   },
   {
-    "id": "66",
+    "id": "68",
     "name": "SJP Ultrasonic",
     "symbol": "SJP",
     "category": "SME",
@@ -5348,7 +5440,7 @@
     "closeNotified": false
   },
   {
-    "id": "67",
+    "id": "69",
     "name": "Omara Ventures India",
     "symbol": "OMARA",
     "category": "SME",
@@ -5413,7 +5505,7 @@
     "closeNotified": false
   },
   {
-    "id": "68",
+    "id": "70",
     "name": "Sollfege Smart Electronics",
     "symbol": "SOLLFEGE",
     "category": "SME",
@@ -5478,7 +5570,7 @@
     "closeNotified": false
   },
   {
-    "id": "69",
+    "id": "71",
     "name": "Nityas Gems & Jewellery",
     "symbol": "NITYAS",
     "category": "Mainboard",
@@ -5539,7 +5631,7 @@
     "closeNotified": false
   },
   {
-    "id": "70",
+    "id": "72",
     "name": "Vishal Nirmiti",
     "symbol": "VNL",
     "category": "Mainboard",
@@ -5600,7 +5692,7 @@
     "closeNotified": false
   },
   {
-    "id": "71",
+    "id": "73",
     "name": "Green Asia Impex",
     "symbol": "GREENASIA",
     "category": "SME",
@@ -5661,7 +5753,7 @@
     "closeNotified": false
   },
   {
-    "id": "72",
+    "id": "74",
     "name": "Black Opal Consultants",
     "symbol": "BLACKOPAL",
     "category": "SME",
@@ -5722,7 +5814,7 @@
     "closeNotified": false
   },
   {
-    "id": "73",
+    "id": "75",
     "name": "Papadmalji Agro Foods",
     "symbol": "PAPADMALJI",
     "category": "SME",
@@ -5783,7 +5875,7 @@
     "closeNotified": false
   },
   {
-    "id": "74",
+    "id": "76",
     "name": "Vans Electroengineerings",
     "symbol": "VANS",
     "category": "SME",
@@ -5844,7 +5936,7 @@
     "closeNotified": false
   },
   {
-    "id": "75",
+    "id": "77",
     "name": "Pind Hospitality",
     "symbol": "PIND",
     "category": "SME",
@@ -5905,7 +5997,7 @@
     "closeNotified": false
   },
   {
-    "id": "76",
+    "id": "78",
     "name": "Shah Investor’s Home",
     "symbol": "SHAHINVEST",
     "category": "Mainboard",
@@ -5937,7 +6029,7 @@
     "closeNotified": false
   },
   {
-    "id": "77",
+    "id": "79",
     "name": "Shivchem Agro",
     "symbol": "SHIVCHEM",
     "category": "SME",
@@ -5998,7 +6090,7 @@
     "closeNotified": false
   },
   {
-    "id": "78",
+    "id": "80",
     "name": "SRIT India",
     "symbol": "SRIT",
     "category": "Mainboard",
@@ -6059,7 +6151,7 @@
     ]
   },
   {
-    "id": "79",
+    "id": "81",
     "name": "Acme Universal Safezone 9",
     "symbol": "ACMEUNIV",
     "category": "SME",
@@ -6118,7 +6210,7 @@
     ]
   },
   {
-    "id": "80",
+    "id": "82",
     "name": "Sai Urja Indo Ventures",
     "symbol": "SAIURJA",
     "category": "SME",
@@ -6177,7 +6269,7 @@
     ]
   },
   {
-    "id": "81",
+    "id": "83",
     "name": "Runwal Enterprises",
     "symbol": "RUNWALENTR",
     "category": "Mainboard",
@@ -6236,7 +6328,7 @@
     ]
   },
   {
-    "id": "82",
+    "id": "84",
     "name": "German Green Steel & Power",
     "symbol": "GERMAN",
     "category": "Mainboard",
@@ -6295,7 +6387,7 @@
     ]
   },
   {
-    "id": "83",
+    "id": "85",
     "name": "Orient Cables (India)",
     "symbol": "ORIENTCABL",
     "category": "Mainboard",
@@ -6354,7 +6446,7 @@
     ]
   },
   {
-    "id": "84",
+    "id": "86",
     "name": "Acevector (Snapdeal)",
     "symbol": "ACEVECTOR",
     "category": "Mainboard",
@@ -6413,7 +6505,7 @@
     ]
   },
   {
-    "id": "85",
+    "id": "87",
     "name": "Himalayan Solar",
     "symbol": "HIMALAYAN",
     "category": "SME",
@@ -6472,7 +6564,7 @@
     ]
   },
   {
-    "id": "86",
+    "id": "88",
     "name": "Dudani Retail",
     "symbol": "DUDANI",
     "category": "SME",
@@ -6531,7 +6623,7 @@
     ]
   },
   {
-    "id": "87",
+    "id": "89",
     "name": "Bench Mark Infotech Services",
     "symbol": "BMISL",
     "category": "SME",
@@ -6590,7 +6682,7 @@
     ]
   },
   {
-    "id": "88",
+    "id": "90",
     "name": "A-One Steels India",
     "symbol": "AONESTEELS",
     "category": "Mainboard",
@@ -6649,7 +6741,7 @@
     ]
   },
   {
-    "id": "89",
+    "id": "91",
     "name": "Moneyview",
     "symbol": "MONEYVIEW",
     "category": "Mainboard",
@@ -6708,7 +6800,7 @@
     ]
   },
   {
-    "id": "90",
+    "id": "92",
     "name": "Peshwa Wheat",
     "symbol": "PESHWA",
     "category": "SME",
@@ -6767,7 +6859,7 @@
     ]
   },
   {
-    "id": "91",
+    "id": "93",
     "name": "Roopa Screen",
     "symbol": "ROOPA",
     "category": "SME",
@@ -6826,7 +6918,7 @@
     ]
   },
   {
-    "id": "92",
+    "id": "94",
     "name": "ArMee Infotech",
     "symbol": "ARMEE",
     "category": "Mainboard",
@@ -6885,7 +6977,7 @@
     ]
   },
   {
-    "id": "93",
+    "id": "95",
     "name": "S.K.Offset",
     "symbol": "SKOFFSET",
     "category": "SME",
@@ -6944,7 +7036,7 @@
     ]
   },
   {
-    "id": "94",
+    "id": "96",
     "name": "Unitec Fibres",
     "symbol": "UNITEC",
     "category": "SME",
@@ -7003,7 +7095,7 @@
     ]
   },
   {
-    "id": "95",
+    "id": "97",
     "name": "Adroit Industries (India)",
     "symbol": "ADROITIND",
     "category": "Mainboard",
@@ -7060,7 +7152,7 @@
     ]
   },
   {
-    "id": "96",
+    "id": "98",
     "name": "Swastika Infra",
     "symbol": "SWASTIKAIN",
     "category": "Mainboard",
@@ -7117,7 +7209,7 @@
     ]
   },
   {
-    "id": "97",
+    "id": "99",
     "name": "Liqvd Digital India",
     "symbol": "LIQVD",
     "category": "SME",
@@ -7174,7 +7266,7 @@
     ]
   },
   {
-    "id": "98",
+    "id": "100",
     "name": "Pooja Logistics",
     "symbol": "POOJALOGIS",
     "category": "SME",
@@ -7231,7 +7323,7 @@
     ]
   },
   {
-    "id": "99",
+    "id": "101",
     "name": "Coreintegra Consulting Services",
     "symbol": "COREIN",
     "category": "SME",
