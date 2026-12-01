@@ -6,7 +6,7 @@
   },
   "integrismedtechu": {
     "name": "Integris Medtech IPO U",
-    "gmp": 50.0,
+    "gmp": 22.0,
     "last_updated": "01 Dec"
   },
   "shreebalajeetapespackagingu": {
@@ -16,7 +16,7 @@
   },
   "tmctransformersindiau": {
     "name": "Tmc Transformers (India) IPO U",
-    "gmp": 85.0,
+    "gmp": 37.0,
     "last_updated": "01 Dec"
   },
   "travelstacktechu": {
@@ -31,17 +31,17 @@
   },
   "encubeethicalsu": {
     "name": "Encube Ethicals IPO U",
-    "gmp": 163.0,
+    "gmp": 180.0,
     "last_updated": "01 Dec"
   },
   "monomarkengineeringu": {
     "name": "Monomark Engineering IPO U",
-    "gmp": 17.5,
+    "gmp": 15.0,
     "last_updated": "01 Dec"
   },
   "swarababyproductsu": {
     "name": "Swara Baby Products IPO U",
-    "gmp": 2.0,
+    "gmp": 1.0,
     "last_updated": "01 Dec"
   },
   "matangirubbero": {
@@ -54,9 +54,9 @@
     "gmp": 26.0,
     "last_updated": "01 Dec"
   },
-  "airprotechnologyct": {
-    "name": "Airpro Technology NSE SME CT",
-    "gmp": 1.5,
+  "airprotechnologyc": {
+    "name": "Airpro Technology NSE SME C",
+    "gmp": 35.64,
     "last_updated": "01 Dec"
   },
   "foodlinkfbholdingsc": {
@@ -124,6 +124,11 @@
     "gmp": 1.0,
     "last_updated": "01 Dec"
   },
+  "encubeethicals": {
+    "name": "Encube Ethicals",
+    "gmp": 166.0,
+    "last_updated": "01 Dec"
+  },
   "monomarkengineeringindia": {
     "name": "Monomark Engineering (India)",
     "gmp": 17.5,
@@ -144,9 +149,19 @@
     "gmp": 34.0,
     "last_updated": "01 Dec"
   },
-  "airprotechnologyindia": {
-    "name": "Airpro Technology India",
-    "gmp": 3.0,
+  "shreebalajeetapespackaging": {
+    "name": "Shree Balajee Tapes & Packaging",
+    "gmp": 0.0,
+    "last_updated": "01 Dec"
+  },
+  "tmctransformersindia": {
+    "name": "TMC Transformers (India)",
+    "gmp": 0.0,
+    "last_updated": "01 Dec"
+  },
+  "travelstacktech": {
+    "name": "Travelstack Tech",
+    "gmp": 0.0,
     "last_updated": "01 Dec"
   },
   "integrismedtech": {
@@ -157,11 +172,6 @@
   "vishwasrefoilsconsumer": {
     "name": "Vishwas Refoils & Consumer",
     "gmp": 3.0,
-    "last_updated": "01 Dec"
-  },
-  "encubeethicals": {
-    "name": "Encube Ethicals",
-    "gmp": 166.0,
     "last_updated": "01 Dec"
   },
   "parleproducts": {
@@ -239,14 +249,9 @@
     "gmp": 0.0,
     "last_updated": "01 Dec"
   },
-  "fabindia": {
-    "name": "FabIndia",
-    "gmp": 0.0,
-    "last_updated": "01 Dec"
-  },
-  "oyo": {
-    "name": "OYO",
-    "gmp": 0.0,
+  "airprotechnologyindia": {
+    "name": "Airpro Technology India",
+    "gmp": 3.0,
     "last_updated": "01 Dec"
   },
   "foodlinkfbholdingsindia": {
@@ -357,6 +362,16 @@
   "parashealthcare": {
     "name": "Paras Healthcare",
     "gmp": 13.0,
+    "last_updated": "01 Dec"
+  },
+  "fabindia": {
+    "name": "FabIndia",
+    "gmp": 0.0,
+    "last_updated": "01 Dec"
+  },
+  "oyo": {
+    "name": "OYO",
+    "gmp": 0.0,
     "last_updated": "01 Dec"
   },
   "ebixcash": {
