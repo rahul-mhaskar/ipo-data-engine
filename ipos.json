@@ -20,6 +20,10 @@
       {
         "dateLabel": "01 Dec",
         "amount": 166.0
+      },
+      {
+        "dateLabel": "02 Dec",
+        "amount": 166.0
       }
     ],
     "issueStructure": {
@@ -73,7 +77,7 @@
     "name": "Monomark Engineering (India)",
     "symbol": "MONOMARK",
     "category": "Mainboard",
-    "status": "UPCOMING",
+    "status": "OPEN",
     "logoUrl": null,
     "issueSizeCr": 175.0,
     "issuePriceMin": 60.0,
@@ -108,6 +112,10 @@
       },
       {
         "dateLabel": "01 Dec",
+        "amount": 17.5
+      },
+      {
+        "dateLabel": "02 Dec",
         "amount": 17.5
       }
     ],
@@ -158,7 +166,7 @@
     "name": "Swara Baby Products",
     "symbol": "SWARA",
     "category": "Mainboard",
-    "status": "UPCOMING",
+    "status": "OPEN",
     "logoUrl": null,
     "issueSizeCr": 800.0,
     "issuePriceMin": 105.0,
@@ -185,6 +193,10 @@
       },
       {
         "dateLabel": "01 Dec",
+        "amount": 2.0
+      },
+      {
+        "dateLabel": "02 Dec",
         "amount": 2.0
       }
     ],
@@ -274,6 +286,10 @@
       {
         "dateLabel": "01 Dec",
         "amount": 26.0
+      },
+      {
+        "dateLabel": "02 Dec",
+        "amount": 26.0
       }
     ],
     "issueStructure": {
@@ -340,10 +356,6 @@
     "gmpPercent": 19.77,
     "gmpHistory": [
       {
-        "dateLabel": "24 Nov",
-        "amount": 21.5
-      },
-      {
         "dateLabel": "25 Nov",
         "amount": 27.0
       },
@@ -365,6 +377,10 @@
       },
       {
         "dateLabel": "01 Dec",
+        "amount": 34.0
+      },
+      {
+        "dateLabel": "02 Dec",
         "amount": 34.0
       }
     ],
@@ -539,10 +555,6 @@
     "gmpPercent": 9.51,
     "gmpHistory": [
       {
-        "dateLabel": "21 Nov",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "24 Nov",
         "amount": 0.0
       },
@@ -564,6 +576,10 @@
       },
       {
         "dateLabel": "01 Dec",
+        "amount": 45.0
+      },
+      {
+        "dateLabel": "02 Dec",
         "amount": 45.0
       }
     ],
@@ -634,6 +650,10 @@
     "gmpHistory": [
       {
         "dateLabel": "01 Dec",
+        "amount": 3.0
+      },
+      {
+        "dateLabel": "02 Dec",
         "amount": 3.0
       }
     ],
@@ -1948,6 +1968,10 @@
       {
         "dateLabel": "01 Dec",
         "amount": 3.0
+      },
+      {
+        "dateLabel": "02 Dec",
+        "amount": 3.0
       }
     ],
     "issueStructure": {
@@ -2081,10 +2105,6 @@
     "gmpPercent": 0.7,
     "gmpHistory": [
       {
-        "dateLabel": "24 Nov",
-        "amount": 10.0
-      },
-      {
         "dateLabel": "25 Nov",
         "amount": 20.0
       },
@@ -2106,6 +2126,10 @@
       },
       {
         "dateLabel": "01 Dec",
+        "amount": 1.0
+      },
+      {
+        "dateLabel": "02 Dec",
         "amount": 1.0
       }
     ],
@@ -4542,10 +4566,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "24 Nov",
-        "amount": 15.5
-      },
-      {
         "dateLabel": "25 Nov",
         "amount": 15.5
       },
@@ -4567,6 +4587,10 @@
       },
       {
         "dateLabel": "01 Dec",
+        "amount": 15.5
+      },
+      {
+        "dateLabel": "02 Dec",
         "amount": 15.5
       }
     ],
