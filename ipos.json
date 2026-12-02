@@ -4,7 +4,7 @@
     "name": "Encube Ethicals",
     "symbol": "ENCUBE",
     "category": "Mainboard",
-    "status": "UPCOMING",
+    "status": "OPEN",
     "logoUrl": null,
     "issueSizeCr": 2830.0,
     "issuePriceMin": 625.0,
@@ -23,6 +23,10 @@
       },
       {
         "dateLabel": "02 Dec",
+        "amount": 186.0
+      },
+      {
+        "dateLabel": "03 Dec",
         "amount": 186.0
       }
     ],
@@ -77,7 +81,7 @@
     "name": "Vishwas Refoils & Consumer",
     "symbol": "VRCL",
     "category": "SME",
-    "status": "UPCOMING",
+    "status": "OPEN",
     "logoUrl": null,
     "issueSizeCr": 25.0,
     "issuePriceMin": 85.0,
@@ -96,6 +100,10 @@
       },
       {
         "dateLabel": "02 Dec",
+        "amount": 3.0
+      },
+      {
+        "dateLabel": "03 Dec",
         "amount": 3.0
       }
     ],
@@ -160,10 +168,6 @@
     "gmpPercent": 27.69,
     "gmpHistory": [
       {
-        "dateLabel": "25 Nov",
-        "amount": 21.0
-      },
-      {
         "dateLabel": "26 Nov",
         "amount": 24.0
       },
@@ -185,6 +189,10 @@
       },
       {
         "dateLabel": "02 Dec",
+        "amount": 18.0
+      },
+      {
+        "dateLabel": "03 Dec",
         "amount": 18.0
       }
     ],
@@ -266,6 +274,10 @@
       },
       {
         "dateLabel": "02 Dec",
+        "amount": 1.0
+      },
+      {
+        "dateLabel": "03 Dec",
         "amount": 1.0
       }
     ],
@@ -425,10 +437,6 @@
     "gmpPercent": 19.77,
     "gmpHistory": [
       {
-        "dateLabel": "25 Nov",
-        "amount": 27.0
-      },
-      {
         "dateLabel": "26 Nov",
         "amount": 27.0
       },
@@ -450,6 +458,10 @@
       },
       {
         "dateLabel": "02 Dec",
+        "amount": 34.0
+      },
+      {
+        "dateLabel": "03 Dec",
         "amount": 34.0
       }
     ],
@@ -576,6 +588,10 @@
     "gmpHistory": [
       {
         "dateLabel": "02 Dec",
+        "amount": 33.0
+      },
+      {
+        "dateLabel": "03 Dec",
         "amount": 33.0
       }
     ],
@@ -712,10 +728,6 @@
     "gmpPercent": 4.02,
     "gmpHistory": [
       {
-        "dateLabel": "24 Nov",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "25 Nov",
         "amount": 0.0
       },
@@ -737,6 +749,10 @@
       },
       {
         "dateLabel": "02 Dec",
+        "amount": 19.0
+      },
+      {
+        "dateLabel": "03 Dec",
         "amount": 19.0
       }
     ],
@@ -2249,7 +2265,7 @@
     "name": "Shree Siddhivinayak Greentech Industries",
     "symbol": "SHREESIDHI",
     "category": "SME",
-    "status": "CLOSED",
+    "status": "LISTED",
     "logoUrl": null,
     "issueSizeCr": 93.0,
     "issuePriceMin": 130.0,
@@ -4654,10 +4670,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "25 Nov",
-        "amount": 15.5
-      },
-      {
         "dateLabel": "26 Nov",
         "amount": 15.5
       },
@@ -4679,6 +4691,10 @@
       },
       {
         "dateLabel": "02 Dec",
+        "amount": 15.5
+      },
+      {
+        "dateLabel": "03 Dec",
         "amount": 15.5
       }
     ],
