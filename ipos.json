@@ -14,8 +14,8 @@
     "closeDate": "2026-12-07",
     "allotmentDate": "2026-12-08",
     "listingDate": "2026-12-10",
-    "gmpAmount": 181.0,
-    "gmpPercent": 27.55,
+    "gmpAmount": 186.0,
+    "gmpPercent": 28.31,
     "gmpHistory": [
       {
         "dateLabel": "01 Dec",
@@ -23,7 +23,7 @@
       },
       {
         "dateLabel": "02 Dec",
-        "amount": 181.0
+        "amount": 186.0
       }
     ],
     "issueStructure": {
@@ -156,8 +156,8 @@
     "closeDate": "2026-12-04",
     "allotmentDate": "2026-12-07",
     "listingDate": "2026-12-09",
-    "gmpAmount": 15.0,
-    "gmpPercent": 23.08,
+    "gmpAmount": 18.0,
+    "gmpPercent": 27.69,
     "gmpHistory": [
       {
         "dateLabel": "25 Nov",
@@ -185,7 +185,7 @@
       },
       {
         "dateLabel": "02 Dec",
-        "amount": 15.0
+        "amount": 18.0
       }
     ],
     "issueStructure": {
@@ -216,10 +216,10 @@
         "netWorth": 119.3
       }
     ],
-    "subscriptionTotal": 5.39,
-    "subscriptionRetail": 0.27,
-    "subscriptionHNI": 0.59,
-    "subscriptionQIB": 0.0,
+    "subscriptionTotal": 5.562,
+    "subscriptionRetail": 7.43,
+    "subscriptionHNI": 7.58,
+    "subscriptionQIB": 0.75,
     "listingPrice": 0.0,
     "listingGainPercent": 0.0,
     "registrarName": "Bigshare Services Private Limited",
@@ -300,9 +300,9 @@
         "netWorth": 570.5
       }
     ],
-    "subscriptionTotal": 0.04,
-    "subscriptionRetail": 0.0,
-    "subscriptionHNI": 0.0,
+    "subscriptionTotal": 0.052,
+    "subscriptionRetail": 0.08,
+    "subscriptionHNI": 0.02,
     "subscriptionQIB": 0.0,
     "listingPrice": 0.0,
     "listingGainPercent": 0.0,
@@ -392,9 +392,9 @@
         "netWorth": 48.0
       }
     ],
-    "subscriptionTotal": 7.36,
-    "subscriptionRetail": 3.13,
-    "subscriptionHNI": 2.08,
+    "subscriptionTotal": 7.362,
+    "subscriptionRetail": 6.02,
+    "subscriptionHNI": 4.87,
     "subscriptionQIB": 11.65,
     "listingPrice": 0.0,
     "listingGainPercent": 0.0,
@@ -483,10 +483,10 @@
         "netWorth": 134.1
       }
     ],
-    "subscriptionTotal": 23.9,
-    "subscriptionRetail": 10.08,
-    "subscriptionHNI": 15.12,
-    "subscriptionQIB": 10.52,
+    "subscriptionTotal": 24.442,
+    "subscriptionRetail": 24.8,
+    "subscriptionHNI": 42.13,
+    "subscriptionQIB": 10.53,
     "listingPrice": 0.0,
     "listingGainPercent": 0.0,
     "registrarName": "Bigshare Services Private Limited",
@@ -542,9 +542,9 @@
         "netWorth": 4.0
       }
     ],
-    "subscriptionTotal": 5.32,
-    "subscriptionRetail": 3.13,
-    "subscriptionHNI": 2.08,
+    "subscriptionTotal": 7.362,
+    "subscriptionRetail": 6.02,
+    "subscriptionHNI": 4.87,
     "subscriptionQIB": 11.65,
     "listingPrice": 0.0,
     "listingGainPercent": 0.0,
@@ -571,12 +571,12 @@
     "closeDate": "2026-12-08",
     "allotmentDate": "2026-12-09",
     "listingDate": "2026-12-11",
-    "gmpAmount": 25.0,
-    "gmpPercent": 3.89,
+    "gmpAmount": 33.0,
+    "gmpPercent": 5.14,
     "gmpHistory": [
       {
         "dateLabel": "02 Dec",
-        "amount": 25.0
+        "amount": 33.0
       }
     ],
     "issueStructure": {
@@ -708,8 +708,8 @@
     "closeDate": "2026-12-08",
     "allotmentDate": "2026-12-09",
     "listingDate": "2026-12-11",
-    "gmpAmount": 22.0,
-    "gmpPercent": 4.65,
+    "gmpAmount": 19.0,
+    "gmpPercent": 4.02,
     "gmpHistory": [
       {
         "dateLabel": "24 Nov",
@@ -737,7 +737,7 @@
       },
       {
         "dateLabel": "02 Dec",
-        "amount": 22.0
+        "amount": 19.0
       }
     ],
     "issueStructure": {
@@ -2160,7 +2160,7 @@
         "netWorth": 16.1
       }
     ],
-    "subscriptionTotal": 1.85,
+    "subscriptionTotal": 1.81,
     "subscriptionRetail": 2.42,
     "subscriptionHNI": 1.19,
     "subscriptionQIB": 0.0,
@@ -2189,8 +2189,8 @@
     "closeDate": "2026-11-30",
     "allotmentDate": "2026-12-01",
     "listingDate": "2026-12-03",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
+    "gmpAmount": 1.0,
+    "gmpPercent": 0.52,
     "gmpHistory": [
       {
         "dateLabel": "24 Nov",
@@ -2218,7 +2218,7 @@
       },
       {
         "dateLabel": "02 Dec",
-        "amount": 1.25
+        "amount": 1.0
       }
     ],
     "issueStructure": {
@@ -2230,7 +2230,7 @@
     "leadManagers": [],
     "anchorPortionCr": 0.0,
     "financials": [],
-    "subscriptionTotal": 3.04,
+    "subscriptionTotal": 3.13,
     "subscriptionRetail": 7.31,
     "subscriptionHNI": 2.98,
     "subscriptionQIB": 1.77,
@@ -2323,7 +2323,7 @@
         "netWorth": 28.5
       }
     ],
-    "subscriptionTotal": 1.74,
+    "subscriptionTotal": 1.6927,
     "subscriptionRetail": 2.35,
     "subscriptionHNI": 0.97,
     "subscriptionQIB": 4.27,
@@ -2418,7 +2418,7 @@
         "netWorth": 22399.8
       }
     ],
-    "subscriptionTotal": 1.51,
+    "subscriptionTotal": 1.5223,
     "subscriptionRetail": 0.48,
     "subscriptionHNI": 0.66,
     "subscriptionQIB": 4.95,
@@ -2509,7 +2509,7 @@
         "netWorth": 93.2
       }
     ],
-    "subscriptionTotal": 149.76,
+    "subscriptionTotal": 150.4823,
     "subscriptionRetail": 108.71,
     "subscriptionHNI": 233.67,
     "subscriptionQIB": 161.11,
@@ -2602,7 +2602,7 @@
         "netWorth": 0.0
       }
     ],
-    "subscriptionTotal": 16.8,
+    "subscriptionTotal": 17.682,
     "subscriptionRetail": 9.71,
     "subscriptionHNI": 39.16,
     "subscriptionQIB": 15.81,
@@ -2694,7 +2694,7 @@
         "netWorth": 22.2
       }
     ],
-    "subscriptionTotal": 12.72,
+    "subscriptionTotal": 12.795,
     "subscriptionRetail": 5.22,
     "subscriptionHNI": 49.94,
     "subscriptionQIB": 66.72,
@@ -2878,7 +2878,7 @@
         "netWorth": 27.9
       }
     ],
-    "subscriptionTotal": 534.65,
+    "subscriptionTotal": 536.83,
     "subscriptionRetail": 556.09,
     "subscriptionHNI": 857.65,
     "subscriptionQIB": 259.45,
@@ -2970,7 +2970,7 @@
         "netWorth": 90.4
       }
     ],
-    "subscriptionTotal": 173.78,
+    "subscriptionTotal": 248.583,
     "subscriptionRetail": 235.72,
     "subscriptionHNI": 424.67,
     "subscriptionQIB": 137.92,
@@ -3155,7 +3155,7 @@
         "netWorth": 46.9
       }
     ],
-    "subscriptionTotal": 4.22,
+    "subscriptionTotal": 4.23,
     "subscriptionRetail": 4.45,
     "subscriptionHNI": 6.69,
     "subscriptionQIB": 1.88,
