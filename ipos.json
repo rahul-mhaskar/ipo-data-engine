@@ -4,7 +4,7 @@
     "name": "Integris Medtech",
     "symbol": "INTEGRIS",
     "category": "Mainboard",
-    "status": "UPCOMING",
+    "status": "OPEN",
     "logoUrl": null,
     "issueSizeCr": 1112.0,
     "issuePriceMin": 450.0,
@@ -17,10 +17,6 @@
     "gmpAmount": 24.0,
     "gmpPercent": 5.07,
     "gmpHistory": [
-      {
-        "dateLabel": "25 Nov",
-        "amount": 0.0
-      },
       {
         "dateLabel": "26 Nov",
         "amount": 0.0
@@ -43,6 +39,10 @@
       },
       {
         "dateLabel": "03 Dec",
+        "amount": 24.0
+      },
+      {
+        "dateLabel": "04 Dec",
         "amount": 24.0
       }
     ],
@@ -98,7 +98,7 @@
     "name": "Shree Balajee Tapes & Packaging",
     "symbol": "SBTAPES",
     "category": "SME",
-    "status": "UPCOMING",
+    "status": "OPEN",
     "logoUrl": null,
     "issueSizeCr": 16.0,
     "issuePriceMin": 114.0,
@@ -161,7 +161,7 @@
     "name": "TMC Transformers (India)",
     "symbol": "TMCINDIA",
     "category": "Mainboard",
-    "status": "UPCOMING",
+    "status": "OPEN",
     "logoUrl": null,
     "issueSizeCr": 550.0,
     "issuePriceMin": 611.0,
@@ -180,6 +180,10 @@
       },
       {
         "dateLabel": "03 Dec",
+        "amount": 44.0
+      },
+      {
+        "dateLabel": "04 Dec",
         "amount": 44.0
       }
     ],
@@ -233,7 +237,7 @@
     "name": "Travelstack Tech",
     "symbol": "TRAVELPLUS",
     "category": "Mainboard",
-    "status": "UPCOMING",
+    "status": "OPEN",
     "logoUrl": null,
     "issueSizeCr": 662.0,
     "issuePriceMin": 166.0,
@@ -252,6 +256,10 @@
       },
       {
         "dateLabel": "03 Dec",
+        "amount": 2.0
+      },
+      {
+        "dateLabel": "04 Dec",
         "amount": 2.0
       }
     ],
@@ -330,6 +338,10 @@
       {
         "dateLabel": "03 Dec",
         "amount": 190.0
+      },
+      {
+        "dateLabel": "04 Dec",
+        "amount": 190.0
       }
     ],
     "issueStructure": {
@@ -364,7 +376,7 @@
         "netWorth": 0.0
       }
     ],
-    "subscriptionTotal": 0.773,
+    "subscriptionTotal": 0.49,
     "subscriptionRetail": 0.6,
     "subscriptionHNI": 1.88,
     "subscriptionQIB": 0.23,
@@ -407,6 +419,10 @@
       {
         "dateLabel": "03 Dec",
         "amount": 3.0
+      },
+      {
+        "dateLabel": "04 Dec",
+        "amount": 3.0
       }
     ],
     "issueStructure": {
@@ -437,7 +453,7 @@
         "netWorth": 15.7
       }
     ],
-    "subscriptionTotal": 2.913,
+    "subscriptionTotal": 2.92,
     "subscriptionRetail": 1.7,
     "subscriptionHNI": 7.9,
     "subscriptionQIB": 1.05,
@@ -470,10 +486,6 @@
     "gmpPercent": 27.69,
     "gmpHistory": [
       {
-        "dateLabel": "26 Nov",
-        "amount": 24.0
-      },
-      {
         "dateLabel": "27 Nov",
         "amount": 20.0
       },
@@ -495,6 +507,10 @@
       },
       {
         "dateLabel": "03 Dec",
+        "amount": 18.0
+      },
+      {
+        "dateLabel": "04 Dec",
         "amount": 18.0
       }
     ],
@@ -526,7 +542,7 @@
         "netWorth": 119.3
       }
     ],
-    "subscriptionTotal": 31.213,
+    "subscriptionTotal": 19.3,
     "subscriptionRetail": 31.95,
     "subscriptionHNI": 69.75,
     "subscriptionQIB": 0.9,
@@ -581,6 +597,10 @@
       {
         "dateLabel": "03 Dec",
         "amount": 0.9
+      },
+      {
+        "dateLabel": "04 Dec",
+        "amount": 0.9
       }
     ],
     "issueStructure": {
@@ -614,7 +634,7 @@
         "netWorth": 570.5
       }
     ],
-    "subscriptionTotal": 0.233,
+    "subscriptionTotal": 0.18,
     "subscriptionRetail": 0.17,
     "subscriptionHNI": 0.08,
     "subscriptionQIB": 0.44,
@@ -648,6 +668,10 @@
     "gmpHistory": [
       {
         "dateLabel": "03 Dec",
+        "amount": 3.0
+      },
+      {
+        "dateLabel": "04 Dec",
         "amount": 3.0
       }
     ],
@@ -2276,10 +2300,6 @@
     "gmpPercent": 23.26,
     "gmpHistory": [
       {
-        "dateLabel": "26 Nov",
-        "amount": 27.0
-      },
-      {
         "dateLabel": "27 Nov",
         "amount": 31.0
       },
@@ -2301,6 +2321,10 @@
       },
       {
         "dateLabel": "03 Dec",
+        "amount": 40.0
+      },
+      {
+        "dateLabel": "04 Dec",
         "amount": 40.0
       }
     ],
@@ -2334,7 +2358,7 @@
         "netWorth": 134.1
       }
     ],
-    "subscriptionTotal": 218.263,
+    "subscriptionTotal": 126.93,
     "subscriptionRetail": 115.63,
     "subscriptionHNI": 527.15,
     "subscriptionQIB": 166.19,
@@ -2426,7 +2450,7 @@
         "netWorth": 48.0
       }
     ],
-    "subscriptionTotal": 28.563,
+    "subscriptionTotal": 28.39,
     "subscriptionRetail": 27.72,
     "subscriptionHNI": 40.25,
     "subscriptionQIB": 21.15,
@@ -2515,7 +2539,7 @@
         "netWorth": 16.1
       }
     ],
-    "subscriptionTotal": 1.81,
+    "subscriptionTotal": 1.85,
     "subscriptionRetail": 2.42,
     "subscriptionHNI": 1.19,
     "subscriptionQIB": 0.0,
@@ -2534,7 +2558,7 @@
     "name": "Foodlink F&B Holdings (India)",
     "symbol": "FOODLINK",
     "category": "Mainboard",
-    "status": "CLOSED",
+    "status": "LISTED",
     "logoUrl": null,
     "issueSizeCr": 360.0,
     "issuePriceMin": 181.0,
@@ -2585,7 +2609,7 @@
     "leadManagers": [],
     "anchorPortionCr": 0.0,
     "financials": [],
-    "subscriptionTotal": 3.13,
+    "subscriptionTotal": 3.04,
     "subscriptionRetail": 7.31,
     "subscriptionHNI": 2.98,
     "subscriptionQIB": 1.77,
@@ -2678,7 +2702,7 @@
         "netWorth": 28.5
       }
     ],
-    "subscriptionTotal": 1.6927,
+    "subscriptionTotal": 1.74,
     "subscriptionRetail": 2.35,
     "subscriptionHNI": 0.97,
     "subscriptionQIB": 4.27,
@@ -2773,7 +2797,7 @@
         "netWorth": 22399.8
       }
     ],
-    "subscriptionTotal": 1.5223,
+    "subscriptionTotal": 1.51,
     "subscriptionRetail": 0.48,
     "subscriptionHNI": 0.66,
     "subscriptionQIB": 4.95,
@@ -2864,7 +2888,7 @@
         "netWorth": 93.2
       }
     ],
-    "subscriptionTotal": 150.4823,
+    "subscriptionTotal": 149.76,
     "subscriptionRetail": 108.71,
     "subscriptionHNI": 233.67,
     "subscriptionQIB": 161.11,
@@ -2957,7 +2981,7 @@
         "netWorth": 0.0
       }
     ],
-    "subscriptionTotal": 17.682,
+    "subscriptionTotal": 16.8,
     "subscriptionRetail": 9.71,
     "subscriptionHNI": 39.16,
     "subscriptionQIB": 15.81,
@@ -4747,10 +4771,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "26 Nov",
-        "amount": 15.5
-      },
-      {
         "dateLabel": "27 Nov",
         "amount": 15.5
       },
@@ -4772,6 +4792,10 @@
       },
       {
         "dateLabel": "03 Dec",
+        "amount": 15.5
+      },
+      {
+        "dateLabel": "04 Dec",
         "amount": 15.5
       }
     ],
