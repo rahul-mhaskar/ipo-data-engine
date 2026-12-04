@@ -39,23 +39,23 @@
     "gmp": 3.0,
     "last_updated": "04 Dec"
   },
-  "integrismedtechu": {
-    "name": "Integris Medtech IPO U",
+  "integrismedtecho": {
+    "name": "Integris Medtech IPO O",
     "gmp": 26.0,
     "last_updated": "04 Dec"
   },
-  "shreebalajeetapespackagingu": {
-    "name": "Shree Balajee Tapes & Packaging NSE SME U",
+  "shreebalajeetapespackagingo": {
+    "name": "Shree Balajee Tapes & Packaging NSE SME O",
     "gmp": 16.54,
     "last_updated": "04 Dec"
   },
-  "tmctransformersindiau": {
-    "name": "Tmc Transformers (India) IPO U",
+  "tmctransformersindiao": {
+    "name": "Tmc Transformers (India) IPO O",
     "gmp": 35.0,
     "last_updated": "04 Dec"
   },
-  "travelstacktechu": {
-    "name": "Travelstack Tech IPO U",
+  "travelstacktecho": {
+    "name": "Travelstack Tech IPO O",
     "gmp": 2.0,
     "last_updated": "04 Dec"
   },
@@ -69,13 +69,13 @@
     "gmp": 204.0,
     "last_updated": "04 Dec"
   },
-  "swarababyproductso": {
-    "name": "Swara Baby Products IPO O",
+  "swarababyproductsct": {
+    "name": "Swara Baby Products IPO CT",
     "gmp": 0.5,
     "last_updated": "04 Dec"
   },
-  "monomarkengineeringo": {
-    "name": "Monomark Engineering IPO O",
+  "monomarkengineeringct": {
+    "name": "Monomark Engineering IPO CT",
     "gmp": 18.0,
     "last_updated": "04 Dec"
   },
@@ -89,8 +89,8 @@
     "gmp": 14.0,
     "last_updated": "04 Dec"
   },
-  "airprotechnologycallotted": {
-    "name": "Airpro Technology NSE SME C Allotted",
+  "airprotechnologylt": {
+    "name": "Airpro Technology NSE SME LT",
     "gmp": 35.64,
     "last_updated": "04 Dec"
   },
