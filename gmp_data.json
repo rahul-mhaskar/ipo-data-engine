@@ -91,7 +91,7 @@
   },
   "encubeethicalsc": {
     "name": "Encube Ethicals IPO C",
-    "gmp": 234.0,
+    "gmp": 235.0,
     "last_updated": "07 Dec"
   },
   "vishwasrefoilsconsumerc": {
@@ -111,12 +111,167 @@
   },
   "ajpackagingcallotted": {
     "name": "A J Packaging NSE SME C Allotted",
-    "gmp": 9.0,
+    "gmp": 13.0,
     "last_updated": "07 Dec"
   },
   "matangirubberc": {
     "name": "Matangi Rubber IPO C",
-    "gmp": 13.0,
+    "gmp": 12.0,
+    "last_updated": "07 Dec"
+  },
+  "mehtahitech": {
+    "name": "Mehta Hitech Industries",
+    "gmp": 30.0,
+    "last_updated": "07 Dec"
+  },
+  "milestonegears": {
+    "name": "Milestone Gears",
+    "gmp": 10.0,
+    "last_updated": "07 Dec"
+  },
+  "motheragrifood": {
+    "name": "Mother Agri Food",
+    "gmp": 0.0,
+    "last_updated": "07 Dec"
+  },
+  "cloudinteriors": {
+    "name": "Cloud Interiors",
+    "gmp": 0.0,
+    "last_updated": "07 Dec"
+  },
+  "gujaratvictoryforging": {
+    "name": "Gujarat Victory Forging",
+    "gmp": 16.0,
+    "last_updated": "07 Dec"
+  },
+  "shreyasfabtech": {
+    "name": "Shreyas Fabtech",
+    "gmp": 2.0,
+    "last_updated": "07 Dec"
+  },
+  "yogirajpowertech": {
+    "name": "Yogiraj Powertech",
+    "gmp": 4.0,
+    "last_updated": "07 Dec"
+  },
+  "integrismedtech": {
+    "name": "Integris Medtech",
+    "gmp": 15.0,
+    "last_updated": "07 Dec"
+  },
+  "shreebalajeetapespackaging": {
+    "name": "Shree Balajee Tapes & Packaging",
+    "gmp": 0.0,
+    "last_updated": "07 Dec"
+  },
+  "tmctransformersindia": {
+    "name": "TMC Transformers (India)",
+    "gmp": 28.0,
+    "last_updated": "07 Dec"
+  },
+  "travelstacktech": {
+    "name": "Travelstack Tech",
+    "gmp": 2.5,
+    "last_updated": "07 Dec"
+  },
+  "adityacreativeornaments": {
+    "name": "Aditya Creative Ornaments",
+    "gmp": 0.0,
+    "last_updated": "07 Dec"
+  },
+  "sobofilmsholdings": {
+    "name": "Sobo Films Holdings",
+    "gmp": 0.0,
+    "last_updated": "07 Dec"
+  },
+  "incredholdings": {
+    "name": "InCred Holdings",
+    "gmp": 0.0,
+    "last_updated": "07 Dec"
+  },
+  "veritasfinance": {
+    "name": "Veritas Finance",
+    "gmp": 0.0,
+    "last_updated": "07 Dec"
+  },
+  "parleproducts": {
+    "name": "Parle Products",
+    "gmp": 0.0,
+    "last_updated": "07 Dec"
+  },
+  "twinklepapers": {
+    "name": "Twinkle Papers",
+    "gmp": 0.0,
+    "last_updated": "07 Dec"
+  },
+  "sripriyankageocommex": {
+    "name": "Sri Priyanka Geo Commex",
+    "gmp": 0.0,
+    "last_updated": "07 Dec"
+  },
+  "flipkart": {
+    "name": "Flipkart",
+    "gmp": 0.0,
+    "last_updated": "07 Dec"
+  },
+  "prestigehospitalityventures": {
+    "name": "Prestige Hospitality Ventures",
+    "gmp": 0.0,
+    "last_updated": "07 Dec"
+  },
+  "credilafinancial": {
+    "name": "Credila Financial Services",
+    "gmp": 0.0,
+    "last_updated": "07 Dec"
+  },
+  "phonepe": {
+    "name": "PhonePe",
+    "gmp": 0.0,
+    "last_updated": "07 Dec"
+  },
+  "zepto": {
+    "name": "Zepto",
+    "gmp": 0.0,
+    "last_updated": "07 Dec"
+  },
+  "solar91cleantech": {
+    "name": "Solar91 Cleantech",
+    "gmp": 0.0,
+    "last_updated": "07 Dec"
+  },
+  "herofincorp": {
+    "name": "Hero FinCorp",
+    "gmp": 0.0,
+    "last_updated": "07 Dec"
+  },
+  "deltatechgaming": {
+    "name": "Deltatech Gaming",
+    "gmp": 0.0,
+    "last_updated": "07 Dec"
+  },
+  "bibafashions": {
+    "name": "Biba Fashions",
+    "gmp": 0.0,
+    "last_updated": "07 Dec"
+  },
+  "droomtechnology": {
+    "name": "Droom Technology",
+    "gmp": 0.0,
+    "last_updated": "07 Dec"
+  },
+  "puranikbuilders": {
+    "name": "Puranik Builders",
+    "gmp": 0.0,
+    "last_updated": "07 Dec"
+  },
+  "bharatfih": {
+    "name": "Bharat FIH",
+    "gmp": 0.0,
+    "last_updated": "07 Dec"
+  },
+  "fabindia": {
+    "name": "FabIndia",
+    "gmp": 0.0,
     "last_updated": "07 Dec"
   },
   "vishwasrefoilsconsumer": {
@@ -247,141 +402,6 @@
   "eaaaindiaalternatives": {
     "name": "EAAA India Alternatives",
     "gmp": 54.0,
-    "last_updated": "07 Dec"
-  },
-  "cloudinteriors": {
-    "name": "Cloud Interiors",
-    "gmp": 0.0,
-    "last_updated": "07 Dec"
-  },
-  "gujaratvictoryforging": {
-    "name": "Gujarat Victory Forging",
-    "gmp": 16.0,
-    "last_updated": "07 Dec"
-  },
-  "shreyasfabtech": {
-    "name": "Shreyas Fabtech",
-    "gmp": 2.0,
-    "last_updated": "07 Dec"
-  },
-  "yogirajpowertech": {
-    "name": "Yogiraj Powertech",
-    "gmp": 4.0,
-    "last_updated": "07 Dec"
-  },
-  "integrismedtech": {
-    "name": "Integris Medtech",
-    "gmp": 15.0,
-    "last_updated": "07 Dec"
-  },
-  "shreebalajeetapespackaging": {
-    "name": "Shree Balajee Tapes & Packaging",
-    "gmp": 0.0,
-    "last_updated": "07 Dec"
-  },
-  "tmctransformersindia": {
-    "name": "TMC Transformers (India)",
-    "gmp": 28.0,
-    "last_updated": "07 Dec"
-  },
-  "travelstacktech": {
-    "name": "Travelstack Tech",
-    "gmp": 2.5,
-    "last_updated": "07 Dec"
-  },
-  "mehtahitech": {
-    "name": "Mehta Hitech Industries",
-    "gmp": 30.0,
-    "last_updated": "07 Dec"
-  },
-  "milestonegears": {
-    "name": "Milestone Gears",
-    "gmp": 10.0,
-    "last_updated": "07 Dec"
-  },
-  "motheragrifood": {
-    "name": "Mother Agri Food",
-    "gmp": 0.0,
-    "last_updated": "07 Dec"
-  },
-  "parleproducts": {
-    "name": "Parle Products",
-    "gmp": 0.0,
-    "last_updated": "07 Dec"
-  },
-  "twinklepapers": {
-    "name": "Twinkle Papers",
-    "gmp": 0.0,
-    "last_updated": "07 Dec"
-  },
-  "sripriyankageocommex": {
-    "name": "Sri Priyanka Geo Commex",
-    "gmp": 0.0,
-    "last_updated": "07 Dec"
-  },
-  "flipkart": {
-    "name": "Flipkart",
-    "gmp": 0.0,
-    "last_updated": "07 Dec"
-  },
-  "prestigehospitalityventures": {
-    "name": "Prestige Hospitality Ventures",
-    "gmp": 0.0,
-    "last_updated": "07 Dec"
-  },
-  "credilafinancial": {
-    "name": "Credila Financial Services",
-    "gmp": 0.0,
-    "last_updated": "07 Dec"
-  },
-  "phonepe": {
-    "name": "PhonePe",
-    "gmp": 0.0,
-    "last_updated": "07 Dec"
-  },
-  "zepto": {
-    "name": "Zepto",
-    "gmp": 0.0,
-    "last_updated": "07 Dec"
-  },
-  "solar91cleantech": {
-    "name": "Solar91 Cleantech",
-    "gmp": 0.0,
-    "last_updated": "07 Dec"
-  },
-  "herofincorp": {
-    "name": "Hero FinCorp",
-    "gmp": 0.0,
-    "last_updated": "07 Dec"
-  },
-  "deltatechgaming": {
-    "name": "Deltatech Gaming",
-    "gmp": 0.0,
-    "last_updated": "07 Dec"
-  },
-  "bibafashions": {
-    "name": "Biba Fashions",
-    "gmp": 0.0,
-    "last_updated": "07 Dec"
-  },
-  "droomtechnology": {
-    "name": "Droom Technology",
-    "gmp": 0.0,
-    "last_updated": "07 Dec"
-  },
-  "puranikbuilders": {
-    "name": "Puranik Builders",
-    "gmp": 0.0,
-    "last_updated": "07 Dec"
-  },
-  "bharatfih": {
-    "name": "Bharat FIH",
-    "gmp": 0.0,
-    "last_updated": "07 Dec"
-  },
-  "fabindia": {
-    "name": "FabIndia",
-    "gmp": 0.0,
     "last_updated": "07 Dec"
   },
   "oyo": {
