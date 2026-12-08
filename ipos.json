@@ -4,7 +4,7 @@
     "name": "Mehta Hitech Industries",
     "symbol": "MEHTAHITEC",
     "category": "Mainboard",
-    "status": "UPCOMING",
+    "status": "OPEN",
     "logoUrl": null,
     "issueSizeCr": 153.0,
     "issuePriceMin": 225.0,
@@ -58,7 +58,7 @@
     "name": "Milestone Gears",
     "symbol": "MILEGEARS",
     "category": "Mainboard",
-    "status": "UPCOMING",
+    "status": "OPEN",
     "logoUrl": null,
     "issueSizeCr": 975.0,
     "issuePriceMin": 211.0,
@@ -135,7 +135,7 @@
     "name": "Mother Agri Food",
     "symbol": "MOTHERAGRI",
     "category": "SME",
-    "status": "UPCOMING",
+    "status": "OPEN",
     "logoUrl": null,
     "issueSizeCr": 26.0,
     "issuePriceMin": 40.0,
@@ -261,7 +261,7 @@
         "netWorth": 23.9
       }
     ],
-    "subscriptionTotal": 1.657,
+    "subscriptionTotal": 1.65,
     "subscriptionRetail": 0.04,
     "subscriptionHNI": 6.1,
     "subscriptionQIB": 9.74,
@@ -337,7 +337,7 @@
         "netWorth": 148.9
       }
     ],
-    "subscriptionTotal": 0.687,
+    "subscriptionTotal": 0.45,
     "subscriptionRetail": 0.49,
     "subscriptionHNI": 1.06,
     "subscriptionQIB": 0.72,
@@ -421,7 +421,7 @@
         "netWorth": 41.0
       }
     ],
-    "subscriptionTotal": 2.167,
+    "subscriptionTotal": 2.16,
     "subscriptionRetail": 0.11,
     "subscriptionHNI": 5.14,
     "subscriptionQIB": 3.52,
@@ -498,7 +498,7 @@
         "netWorth": 45.2
       }
     ],
-    "subscriptionTotal": 0.057,
+    "subscriptionTotal": 0.05,
     "subscriptionRetail": 0.09,
     "subscriptionHNI": 0.01,
     "subscriptionQIB": 0.0,
@@ -592,7 +592,7 @@
         "netWorth": 3890.0
       }
     ],
-    "subscriptionTotal": 0.237,
+    "subscriptionTotal": 0.17,
     "subscriptionRetail": 0.78,
     "subscriptionHNI": 0.29,
     "subscriptionQIB": 0.01,
@@ -667,7 +667,7 @@
         "netWorth": 4.0
       }
     ],
-    "subscriptionTotal": 0.397,
+    "subscriptionTotal": 0.44,
     "subscriptionRetail": 0.71,
     "subscriptionHNI": 0.12,
     "subscriptionQIB": 21.15,
@@ -755,7 +755,7 @@
         "netWorth": 289.5
       }
     ],
-    "subscriptionTotal": 0.557,
+    "subscriptionTotal": 0.32,
     "subscriptionRetail": 1.94,
     "subscriptionHNI": 0.69,
     "subscriptionQIB": 0.0,
@@ -844,7 +844,7 @@
         "netWorth": 198.2
       }
     ],
-    "subscriptionTotal": 0.267,
+    "subscriptionTotal": 0.09,
     "subscriptionRetail": 0.24,
     "subscriptionHNI": 0.02,
     "subscriptionQIB": 0.39,
@@ -1003,8 +1003,8 @@
     "closeDate": "2026-12-11",
     "allotmentDate": "2026-12-14",
     "listingDate": "2026-12-16",
-    "gmpAmount": 2.5,
-    "gmpPercent": 1.92,
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
     "gmpHistory": [
       {
         "dateLabel": "08 Dec",
@@ -2502,7 +2502,7 @@
         "netWorth": 15.7
       }
     ],
-    "subscriptionTotal": 9.657,
+    "subscriptionTotal": 9.52,
     "subscriptionRetail": 8.82,
     "subscriptionHNI": 19.01,
     "subscriptionQIB": 3.57,
@@ -2595,7 +2595,7 @@
         "netWorth": 0.0
       }
     ],
-    "subscriptionTotal": 85.967,
+    "subscriptionTotal": 81.61,
     "subscriptionRetail": 8.31,
     "subscriptionHNI": 66.15,
     "subscriptionQIB": 237.95,
@@ -2687,7 +2687,7 @@
         "netWorth": 570.5
       }
     ],
-    "subscriptionTotal": 0.74,
+    "subscriptionTotal": 0.66,
     "subscriptionRetail": 0.3,
     "subscriptionHNI": 0.33,
     "subscriptionQIB": 1.69,
@@ -2776,7 +2776,7 @@
         "netWorth": 119.3
       }
     ],
-    "subscriptionTotal": 139.824,
+    "subscriptionTotal": 138.53,
     "subscriptionRetail": 87.35,
     "subscriptionHNI": 270.71,
     "subscriptionQIB": 133.27,
@@ -2868,7 +2868,7 @@
         "netWorth": 48.0
       }
     ],
-    "subscriptionTotal": 0.397,
+    "subscriptionTotal": 28.39,
     "subscriptionRetail": 0.71,
     "subscriptionHNI": 0.12,
     "subscriptionQIB": 21.15,
@@ -2959,7 +2959,7 @@
         "netWorth": 134.1
       }
     ],
-    "subscriptionTotal": 218.263,
+    "subscriptionTotal": 126.93,
     "subscriptionRetail": 115.63,
     "subscriptionHNI": 527.15,
     "subscriptionQIB": 166.19,
@@ -4776,7 +4776,7 @@
     "allotmentDate": "To Be Updated",
     "listingDate": "To Be Updated",
     "gmpAmount": 0.65,
-    "gmpPercent": 5.0,
+    "gmpPercent": 0.0,
     "gmpHistory": [
       {
         "dateLabel": "28 Nov",
