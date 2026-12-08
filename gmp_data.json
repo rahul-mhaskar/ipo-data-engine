@@ -1,4 +1,9 @@
 {
+  "svatantramicrofinu": {
+    "name": "Svatantra Microfin IPO U",
+    "gmp": 3000.0,
+    "last_updated": "08 Dec"
+  },
   "govindahnutritionu": {
     "name": "Govindah Nutrition BSE SME U",
     "gmp": 72.08,
@@ -6,17 +11,17 @@
   },
   "atombergtechnologiesu": {
     "name": "Atomberg Technologies IPO U",
-    "gmp": 16.25,
+    "gmp": 18.5,
     "last_updated": "08 Dec"
   },
   "oyou": {
     "name": "OYO IPO U",
-    "gmp": 0.65,
+    "gmp": 0.4,
     "last_updated": "08 Dec"
   },
   "lalbabaengineeringu": {
     "name": "Lalbaba Engineering IPO U",
-    "gmp": 34.0,
+    "gmp": 33.0,
     "last_updated": "08 Dec"
   },
   "socialworthtechnologiesu": {
@@ -41,7 +46,7 @@
   },
   "incredholdingsu": {
     "name": "InCred Holdings IPO U",
-    "gmp": 2.5,
+    "gmp": 2.0,
     "last_updated": "08 Dec"
   },
   "motheragrifoodo": {
@@ -51,7 +56,7 @@
   },
   "mehtahitecho": {
     "name": "Mehta Hitech IPO O",
-    "gmp": 28.0,
+    "gmp": 25.0,
     "last_updated": "08 Dec"
   },
   "milestonegearso": {
@@ -71,12 +76,12 @@
   },
   "gujaratvictoryforgingo": {
     "name": "Gujarat Victory Forging IPO O",
-    "gmp": 7.0,
+    "gmp": 6.0,
     "last_updated": "08 Dec"
   },
   "cloudinteriorso": {
     "name": "Cloud Interiors BSE SME O",
-    "gmp": 43.03,
+    "gmp": 3.0,
     "last_updated": "08 Dec"
   },
   "travelstacktechct": {
@@ -86,7 +91,7 @@
   },
   "integrismedtechct": {
     "name": "Integris Medtech IPO CT",
-    "gmp": 6.0,
+    "gmp": 4.0,
     "last_updated": "08 Dec"
   },
   "shreebalajeetapespackagingct": {
@@ -96,12 +101,12 @@
   },
   "tmctransformersindiact": {
     "name": "Tmc Transformers (India) IPO CT",
-    "gmp": 10.0,
+    "gmp": 6.0,
     "last_updated": "08 Dec"
   },
   "encubeethicalsc": {
     "name": "Encube Ethicals IPO C",
-    "gmp": 233.0,
+    "gmp": 234.0,
     "last_updated": "08 Dec"
   },
   "vishwasrefoilsconsumerc": {
@@ -111,12 +116,12 @@
   },
   "swarababyproductscallotted": {
     "name": "Swara Baby Products IPO C Allotted",
-    "gmp": 0.5,
+    "gmp": 0.85,
     "last_updated": "08 Dec"
   },
   "monomarkengineeringcallotted": {
     "name": "Monomark Engineering IPO C Allotted",
-    "gmp": 10.0,
+    "gmp": 11.0,
     "last_updated": "08 Dec"
   },
   "ajpackagingemailprotected1111": {
@@ -194,9 +199,19 @@
     "gmp": 8.0,
     "last_updated": "08 Dec"
   },
-  "ajwaprojectsemailprotected0": {
-    "name": "Ajwa Projects BSE SME [email protected] (0%)",
-    "gmp": 1.0,
+  "adityacreativeornaments": {
+    "name": "Aditya Creative Ornaments",
+    "gmp": 0.0,
+    "last_updated": "08 Dec"
+  },
+  "incredholdings": {
+    "name": "InCred Holdings",
+    "gmp": 0.0,
+    "last_updated": "08 Dec"
+  },
+  "veritasfinance": {
+    "name": "Veritas Finance",
+    "gmp": 5.0,
     "last_updated": "08 Dec"
   },
   "mehtahitech": {
@@ -234,44 +249,19 @@
     "gmp": 15.0,
     "last_updated": "08 Dec"
   },
-  "integrismedtech": {
-    "name": "Integris Medtech",
-    "gmp": 7.0,
-    "last_updated": "08 Dec"
-  },
-  "shreebalajeetapespackaging": {
-    "name": "Shree Balajee Tapes & Packaging",
+  "socialworthtechnologies": {
+    "name": "Social Worth Technologies",
     "gmp": 0.0,
     "last_updated": "08 Dec"
   },
-  "tmctransformersindia": {
-    "name": "TMC Transformers (India)",
-    "gmp": 14.0,
-    "last_updated": "08 Dec"
-  },
-  "travelstacktech": {
-    "name": "Travelstack Tech",
-    "gmp": 0.0,
-    "last_updated": "08 Dec"
-  },
-  "adityacreativeornaments": {
-    "name": "Aditya Creative Ornaments",
+  "lalbabaengineering": {
+    "name": "Lalbaba Engineering",
     "gmp": 0.0,
     "last_updated": "08 Dec"
   },
   "sobofilmsholdings": {
     "name": "Sobo Films Holdings",
     "gmp": 0.0,
-    "last_updated": "08 Dec"
-  },
-  "incredholdings": {
-    "name": "InCred Holdings",
-    "gmp": 0.0,
-    "last_updated": "08 Dec"
-  },
-  "veritasfinance": {
-    "name": "Veritas Finance",
-    "gmp": 5.0,
     "last_updated": "08 Dec"
   },
   "parleproducts": {
@@ -351,6 +341,16 @@
   },
   "fabindia": {
     "name": "FabIndia",
+    "gmp": 0.0,
+    "last_updated": "08 Dec"
+  },
+  "oyo": {
+    "name": "OYO",
+    "gmp": 0.65,
+    "last_updated": "08 Dec"
+  },
+  "shreebalajeetapespackaging": {
+    "name": "Shree Balajee Tapes & Packaging",
     "gmp": 0.0,
     "last_updated": "08 Dec"
   },
@@ -474,6 +474,21 @@
     "gmp": 15.5,
     "last_updated": "08 Dec"
   },
+  "integrismedtech": {
+    "name": "Integris Medtech",
+    "gmp": 7.0,
+    "last_updated": "08 Dec"
+  },
+  "tmctransformersindia": {
+    "name": "TMC Transformers (India)",
+    "gmp": 14.0,
+    "last_updated": "08 Dec"
+  },
+  "travelstacktech": {
+    "name": "Travelstack Tech",
+    "gmp": 0.0,
+    "last_updated": "08 Dec"
+  },
   "wiscon": {
     "name": "Wiscon Industries",
     "gmp": 0.0,
@@ -482,11 +497,6 @@
   "eaaaindiaalternatives": {
     "name": "EAAA India Alternatives",
     "gmp": 54.0,
-    "last_updated": "08 Dec"
-  },
-  "oyo": {
-    "name": "OYO",
-    "gmp": 0.65,
     "last_updated": "08 Dec"
   },
   "ebixcash": {
