@@ -11,7 +11,7 @@
   },
   "atombergtechnologiesu": {
     "name": "Atomberg Technologies IPO U",
-    "gmp": 26.5,
+    "gmp": 25.0,
     "last_updated": "09 Dec"
   },
   "oyou": {
@@ -26,7 +26,7 @@
   },
   "lalbabaengineeringu": {
     "name": "Lalbaba Engineering IPO U",
-    "gmp": 50.5,
+    "gmp": 55.0,
     "last_updated": "09 Dec"
   },
   "incredholdingso": {
@@ -36,22 +36,22 @@
   },
   "adityacreativeornamentso": {
     "name": "Aditya Creative Ornaments NSE SME O",
-    "gmp": 55.08,
+    "gmp": 2.0,
     "last_updated": "09 Dec"
   },
   "veritasfinanceo": {
     "name": "Veritas Finance IPO O",
-    "gmp": 5.0,
+    "gmp": 3.0,
     "last_updated": "09 Dec"
   },
   "sobofilmsholdingso": {
     "name": "Sobo Films Holdings BSE SME O",
-    "gmp": 27.8,
+    "gmp": 7.0,
     "last_updated": "09 Dec"
   },
   "mehtahitecho": {
     "name": "Mehta Hitech IPO O",
-    "gmp": 24.5,
+    "gmp": 24.0,
     "last_updated": "09 Dec"
   },
   "milestonegearso": {
@@ -66,12 +66,12 @@
   },
   "cloudinteriorsct": {
     "name": "Cloud Interiors BSE SME CT",
-    "gmp": 5.0,
+    "gmp": 43.03,
     "last_updated": "09 Dec"
   },
   "gujaratvictoryforgingct": {
     "name": "Gujarat Victory Forging IPO CT",
-    "gmp": 5.5,
+    "gmp": 0.5,
     "last_updated": "09 Dec"
   },
   "shreyasfabtechct": {
@@ -81,7 +81,7 @@
   },
   "yogirajpowertechct": {
     "name": "Yogiraj Powertech NSE SME CT",
-    "gmp": 14.0,
+    "gmp": 1.0,
     "last_updated": "09 Dec"
   },
   "travelstacktechc": {
@@ -89,14 +89,14 @@
     "gmp": 662.65,
     "last_updated": "09 Dec"
   },
-  "shreebalajeetapespackagingc": {
-    "name": "Shree Balajee Tapes & Packaging NSE SME C",
+  "shreebalajeetapespackagingcallotted": {
+    "name": "Shree Balajee Tapes & Packaging NSE SME C Allotted",
     "gmp": 16.54,
     "last_updated": "09 Dec"
   },
   "integrismedtechc": {
     "name": "Integris Medtech IPO C",
-    "gmp": 4.0,
+    "gmp": 3.25,
     "last_updated": "09 Dec"
   },
   "tmctransformersindiac": {
@@ -106,7 +106,7 @@
   },
   "encubeethicalscallotted": {
     "name": "Encube Ethicals IPO C Allotted",
-    "gmp": 224.0,
+    "gmp": 223.0,
     "last_updated": "09 Dec"
   },
   "vishwasrefoilsconsumercallotted": {
@@ -114,13 +114,13 @@
     "gmp": 1.0,
     "last_updated": "09 Dec"
   },
-  "monomarkengineeringlt": {
-    "name": "Monomark Engineering IPO LT",
+  "monomarkengineeringemailprotected1846": {
+    "name": "Monomark Engineering IPO [email protected] (18.46%)",
     "gmp": 12.75,
     "last_updated": "09 Dec"
   },
-  "swarababyproductslt": {
-    "name": "Swara Baby Products IPO LT",
+  "swarababyproductsemailprotected099": {
+    "name": "Swara Baby Products IPO [email protected] (0.99%)",
     "gmp": 1.3,
     "last_updated": "09 Dec"
   },
@@ -199,6 +199,11 @@
     "gmp": 8.0,
     "last_updated": "09 Dec"
   },
+  "oravelstaysoyo": {
+    "name": "Oravel Stays (OYO)",
+    "gmp": 0.3,
+    "last_updated": "09 Dec"
+  },
   "lalbabaengineering": {
     "name": "Lalbaba Engineering",
     "gmp": 50.5,
@@ -239,34 +244,9 @@
     "gmp": 0.0,
     "last_updated": "09 Dec"
   },
-  "cloudinteriors": {
-    "name": "Cloud Interiors",
-    "gmp": 5.0,
-    "last_updated": "09 Dec"
-  },
-  "gujaratvictoryforging": {
-    "name": "Gujarat Victory Forging",
-    "gmp": 5.5,
-    "last_updated": "09 Dec"
-  },
-  "shreyasfabtech": {
-    "name": "Shreyas Fabtech",
-    "gmp": 3.0,
-    "last_updated": "09 Dec"
-  },
-  "yogirajpowertech": {
-    "name": "Yogiraj Powertech",
-    "gmp": 14.0,
-    "last_updated": "09 Dec"
-  },
   "atombergtechnologies": {
     "name": "Atomberg Technologies",
     "gmp": 25.5,
-    "last_updated": "09 Dec"
-  },
-  "oravelstaysoyo": {
-    "name": "Oravel Stays (OYO)",
-    "gmp": 0.3,
     "last_updated": "09 Dec"
   },
   "socialworthtechnologies": {
@@ -359,6 +339,31 @@
     "gmp": 0.0,
     "last_updated": "09 Dec"
   },
+  "boat": {
+    "name": "BoAt",
+    "gmp": 0.0,
+    "last_updated": "09 Dec"
+  },
+  "cloudinteriors": {
+    "name": "Cloud Interiors",
+    "gmp": 5.0,
+    "last_updated": "09 Dec"
+  },
+  "yogirajpowertech": {
+    "name": "Yogiraj Powertech",
+    "gmp": 14.0,
+    "last_updated": "09 Dec"
+  },
+  "gujaratvictoryforging": {
+    "name": "Gujarat Victory Forging",
+    "gmp": 5.5,
+    "last_updated": "09 Dec"
+  },
+  "shreyasfabtech": {
+    "name": "Shreyas Fabtech",
+    "gmp": 3.0,
+    "last_updated": "09 Dec"
+  },
   "shreebalajeetapespackaging": {
     "name": "Shree Balajee Tapes & Packaging",
     "gmp": 0.0,
@@ -389,14 +394,14 @@
     "gmp": 233.0,
     "last_updated": "09 Dec"
   },
-  "swarababyproducts": {
-    "name": "Swara Baby Products",
-    "gmp": 1.3,
-    "last_updated": "09 Dec"
-  },
   "monomarkengineeringindia": {
     "name": "Monomark Engineering (India)",
     "gmp": 12.0,
+    "last_updated": "09 Dec"
+  },
+  "swarababyproducts": {
+    "name": "Swara Baby Products",
+    "gmp": 1.3,
     "last_updated": "09 Dec"
   },
   "matangirubber": {
@@ -512,11 +517,6 @@
   "eaaaindiaalternatives": {
     "name": "EAAA India Alternatives",
     "gmp": 54.0,
-    "last_updated": "09 Dec"
-  },
-  "boat": {
-    "name": "BoAt",
-    "gmp": 0.0,
     "last_updated": "09 Dec"
   },
   "core4engineers": {
