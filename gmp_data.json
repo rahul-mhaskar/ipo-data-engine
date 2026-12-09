@@ -11,12 +11,12 @@
   },
   "atombergtechnologiesu": {
     "name": "Atomberg Technologies IPO U",
-    "gmp": 25.0,
+    "gmp": 29.0,
     "last_updated": "09 Dec"
   },
   "oyou": {
     "name": "OYO IPO U",
-    "gmp": 0.3,
+    "gmp": 0.5,
     "last_updated": "09 Dec"
   },
   "socialworthtechnologiesu": {
@@ -26,7 +26,7 @@
   },
   "lalbabaengineeringu": {
     "name": "Lalbaba Engineering IPO U",
-    "gmp": 55.0,
+    "gmp": 65.0,
     "last_updated": "09 Dec"
   },
   "incredholdingso": {
@@ -64,23 +64,23 @@
     "gmp": 26.57,
     "last_updated": "09 Dec"
   },
-  "cloudinteriorsct": {
-    "name": "Cloud Interiors BSE SME CT",
+  "cloudinteriorsc": {
+    "name": "Cloud Interiors BSE SME C",
     "gmp": 43.03,
     "last_updated": "09 Dec"
   },
-  "gujaratvictoryforgingct": {
-    "name": "Gujarat Victory Forging IPO CT",
+  "gujaratvictoryforgingc": {
+    "name": "Gujarat Victory Forging IPO C",
     "gmp": 0.5,
     "last_updated": "09 Dec"
   },
-  "shreyasfabtechct": {
-    "name": "Shreyas Fabtech NSE SME CT",
+  "shreyasfabtechc": {
+    "name": "Shreyas Fabtech NSE SME C",
     "gmp": 3.0,
     "last_updated": "09 Dec"
   },
-  "yogirajpowertechct": {
-    "name": "Yogiraj Powertech NSE SME CT",
+  "yogirajpowertechc": {
+    "name": "Yogiraj Powertech NSE SME C",
     "gmp": 1.0,
     "last_updated": "09 Dec"
   },
@@ -96,7 +96,7 @@
   },
   "integrismedtechc": {
     "name": "Integris Medtech IPO C",
-    "gmp": 3.25,
+    "gmp": 3.75,
     "last_updated": "09 Dec"
   },
   "tmctransformersindiac": {
@@ -106,12 +106,12 @@
   },
   "encubeethicalscallotted": {
     "name": "Encube Ethicals IPO C Allotted",
-    "gmp": 223.0,
+    "gmp": 213.0,
     "last_updated": "09 Dec"
   },
   "vishwasrefoilsconsumercallotted": {
     "name": "Vishwas Refoils & Consumer BSE SME C Allotted",
-    "gmp": 1.0,
+    "gmp": 2.5,
     "last_updated": "09 Dec"
   },
   "monomarkengineeringemailprotected1846": {
@@ -199,6 +199,11 @@
     "gmp": 8.0,
     "last_updated": "09 Dec"
   },
+  "socialworthtechnologies": {
+    "name": "Social Worth Technologies",
+    "gmp": 7.0,
+    "last_updated": "09 Dec"
+  },
   "oravelstaysoyo": {
     "name": "Oravel Stays (OYO)",
     "gmp": 0.3,
@@ -247,11 +252,6 @@
   "atombergtechnologies": {
     "name": "Atomberg Technologies",
     "gmp": 25.5,
-    "last_updated": "09 Dec"
-  },
-  "socialworthtechnologies": {
-    "name": "Social Worth Technologies",
-    "gmp": 7.0,
     "last_updated": "09 Dec"
   },
   "parleproducts": {
@@ -342,6 +342,11 @@
   "boat": {
     "name": "BoAt",
     "gmp": 0.0,
+    "last_updated": "09 Dec"
+  },
+  "navitechnologies": {
+    "name": "Navi Technologies",
+    "gmp": 25.5,
     "last_updated": "09 Dec"
   },
   "cloudinteriors": {
@@ -547,11 +552,6 @@
   "shellzindia": {
     "name": "Shellz India",
     "gmp": 7.0,
-    "last_updated": "09 Dec"
-  },
-  "navitechnologies": {
-    "name": "Navi Technologies",
-    "gmp": 25.5,
     "last_updated": "09 Dec"
   },
   "zetwerkmanufacturing": {
