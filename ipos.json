@@ -59,7 +59,7 @@
         "netWorth": 2524.0
       }
     ],
-    "subscriptionTotal": 0.01,
+    "subscriptionTotal": 0.11,
     "subscriptionRetail": 0.0,
     "subscriptionHNI": 0.0,
     "subscriptionQIB": 0.0,
@@ -148,6 +148,42 @@
   },
   {
     "id": "3",
+    "name": "Govindah Nutrition",
+    "symbol": "GOVIN",
+    "category": "SME",
+    "status": "UPCOMING",
+    "logoUrl": null,
+    "issueSizeCr": 72.0,
+    "issuePriceMin": 169.0,
+    "issuePriceMax": 178.0,
+    "lotSize": 800,
+    "openDate": "2026-12-11",
+    "closeDate": "2026-12-15",
+    "allotmentDate": "2026-12-16",
+    "listingDate": "2026-12-18",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [],
+    "issueStructure": null,
+    "leadManagers": [],
+    "anchorPortionCr": 0.0,
+    "financials": [],
+    "subscriptionTotal": 0.0,
+    "subscriptionRetail": 0.0,
+    "subscriptionHNI": 0.0,
+    "subscriptionQIB": 0.0,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "Bigshare Services Private Limited ",
+    "registrarUrl": "https://www.bigshareonline.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/govindah-nutrition-limited_106135.html",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "4",
     "name": "Oravel Stays (OYO)",
     "symbol": "PRISMOYO",
     "category": "Mainboard",
@@ -197,7 +233,7 @@
     "closeNotified": false
   },
   {
-    "id": "4",
+    "id": "5",
     "name": "Lalbaba Engineering",
     "symbol": "LALBABA",
     "category": "Mainboard",
@@ -255,7 +291,7 @@
         "netWorth": 253.1
       }
     ],
-    "subscriptionTotal": 0.15,
+    "subscriptionTotal": 0.24,
     "subscriptionRetail": 0.0,
     "subscriptionHNI": 0.0,
     "subscriptionQIB": 0.0,
@@ -270,7 +306,7 @@
     "closeNotified": false
   },
   {
-    "id": "5",
+    "id": "6",
     "name": "Aditya Creative Ornaments",
     "symbol": "ACOL",
     "category": "SME",
@@ -332,7 +368,7 @@
         "netWorth": 38.8
       }
     ],
-    "subscriptionTotal": 0.54,
+    "subscriptionTotal": 0.76,
     "subscriptionRetail": 0.31,
     "subscriptionHNI": 0.81,
     "subscriptionQIB": 0.83,
@@ -347,7 +383,7 @@
     "closeNotified": false
   },
   {
-    "id": "6",
+    "id": "7",
     "name": "InCred Holdings",
     "symbol": "INCRDFIN",
     "category": "Mainboard",
@@ -411,7 +447,7 @@
         "netWorth": 4706.0
       }
     ],
-    "subscriptionTotal": 0.66,
+    "subscriptionTotal": 0.52,
     "subscriptionRetail": 0.05,
     "subscriptionHNI": 0.05,
     "subscriptionQIB": 0.67,
@@ -426,7 +462,7 @@
     "closeNotified": false
   },
   {
-    "id": "7",
+    "id": "8",
     "name": "Sobo Films Holdings",
     "symbol": "SOBO",
     "category": "SME",
@@ -480,7 +516,7 @@
         "netWorth": 17.6
       }
     ],
-    "subscriptionTotal": 0.09,
+    "subscriptionTotal": 0.24,
     "subscriptionRetail": 0.01,
     "subscriptionHNI": 0.0,
     "subscriptionQIB": 0.0,
@@ -495,7 +531,7 @@
     "closeNotified": false
   },
   {
-    "id": "8",
+    "id": "9",
     "name": "Veritas Finance",
     "symbol": "VERITASFIN",
     "category": "Mainboard",
@@ -558,7 +594,7 @@
         "netWorth": 3336.7
       }
     ],
-    "subscriptionTotal": 0.06,
+    "subscriptionTotal": 0.11,
     "subscriptionRetail": 0.03,
     "subscriptionHNI": 0.01,
     "subscriptionQIB": 0.13,
@@ -573,234 +609,7 @@
     "closeNotified": false
   },
   {
-    "id": "9",
-    "name": "Mehta Hitech Industries",
-    "symbol": "MEHTAHITEC",
-    "category": "Mainboard",
-    "status": "OPEN",
-    "logoUrl": null,
-    "issueSizeCr": 153.0,
-    "issuePriceMin": 225.0,
-    "issuePriceMax": 240.0,
-    "lotSize": 60,
-    "openDate": "2026-12-08",
-    "closeDate": "2026-12-10",
-    "allotmentDate": "2026-12-11",
-    "listingDate": "2026-12-15",
-    "gmpAmount": 24.0,
-    "gmpPercent": 10.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "05 Dec",
-        "amount": 30.0
-      },
-      {
-        "dateLabel": "07 Dec",
-        "amount": 30.0
-      },
-      {
-        "dateLabel": "08 Dec",
-        "amount": 28.5
-      },
-      {
-        "dateLabel": "09 Dec",
-        "amount": 23.0
-      },
-      {
-        "dateLabel": "10 Dec",
-        "amount": 24.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [],
-    "anchorPortionCr": 0.0,
-    "financials": [],
-    "subscriptionTotal": 20.18,
-    "subscriptionRetail": 5.04,
-    "subscriptionHNI": 13.67,
-    "subscriptionQIB": 1.58,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "KFIN TECHNOLOGIES LIMITED ",
-    "registrarUrl": "https://www.kfintech.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://mehtaindia.com/wp-content/uploads/2026/11/RHP-and-Abridged-Prospectus.pdf",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
     "id": "10",
-    "name": "Milestone Gears",
-    "symbol": "MILEGEARS",
-    "category": "Mainboard",
-    "status": "OPEN",
-    "logoUrl": null,
-    "issueSizeCr": 975.0,
-    "issuePriceMin": 211.0,
-    "issuePriceMax": 222.0,
-    "lotSize": 67,
-    "openDate": "2026-12-08",
-    "closeDate": "2026-12-10",
-    "allotmentDate": "2026-12-11",
-    "listingDate": "2026-12-15",
-    "gmpAmount": 5.0,
-    "gmpPercent": 2.25,
-    "gmpHistory": [
-      {
-        "dateLabel": "05 Dec",
-        "amount": 10.0
-      },
-      {
-        "dateLabel": "07 Dec",
-        "amount": 10.0
-      },
-      {
-        "dateLabel": "08 Dec",
-        "amount": 5.0
-      },
-      {
-        "dateLabel": "09 Dec",
-        "amount": 5.0
-      },
-      {
-        "dateLabel": "10 Dec",
-        "amount": 5.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 800.0,
-      "ofsCr": 175.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "JM Financial Ltd.",
-      "Axis Capital Ltd.",
-      "Motilal Oswal Investment Advisors Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 536.0,
-        "pat": 6.7,
-        "netWorth": 104.1
-      },
-      {
-        "year": "FY25",
-        "revenue": 546.9,
-        "pat": 22.1,
-        "netWorth": 126.3
-      },
-      {
-        "year": "FY26",
-        "revenue": 231.2,
-        "pat": 16.6,
-        "netWorth": 176.8
-      }
-    ],
-    "subscriptionTotal": 0.32,
-    "subscriptionRetail": 0.1,
-    "subscriptionHNI": 0.03,
-    "subscriptionQIB": 0.54,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "KFin Technologies Limited ",
-    "registrarUrl": "https://www.kfintech.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Aradhna-RHP-Filing-Version-Signed.pdf",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "11",
-    "name": "Mother Agri Food",
-    "symbol": "MOTHERAGRI",
-    "category": "SME",
-    "status": "OPEN",
-    "logoUrl": null,
-    "issueSizeCr": 26.0,
-    "issuePriceMin": 40.0,
-    "issuePriceMax": 42.0,
-    "lotSize": 3000,
-    "openDate": "2026-12-08",
-    "closeDate": "2026-12-10",
-    "allotmentDate": "2026-12-11",
-    "listingDate": "2026-12-15",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "05 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "08 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "09 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "10 Dec",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 25.24,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Finshore Management Services Ltd.",
-      "Bullpulse Marketedge Pvt.Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 87.8,
-        "pat": 4.5,
-        "netWorth": 10.4
-      },
-      {
-        "year": "FY25",
-        "revenue": 127.7,
-        "pat": 5.9,
-        "netWorth": 16.4
-      },
-      {
-        "year": "FY26",
-        "revenue": 47.6,
-        "pat": 2.2,
-        "netWorth": 25.8
-      }
-    ],
-    "subscriptionTotal": 1.23,
-    "subscriptionRetail": 0.3,
-    "subscriptionHNI": 2.21,
-    "subscriptionQIB": 0.0,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "PURVA SHAREGISTRY (INDIA) PRIVATE LIMITED",
-    "registrarUrl": "https://www.purvashare.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://motheragrifood.com/wp-content/uploads/2026/09/RHP.pdf",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "12",
     "name": "Parle Products",
     "symbol": "PARLEPR",
     "category": "Mainboard",
@@ -870,7 +679,7 @@
     "closeNotified": false
   },
   {
-    "id": "13",
+    "id": "11",
     "name": "Twinkle Papers",
     "symbol": "TWINKLE",
     "category": "SME",
@@ -963,7 +772,7 @@
     "closeNotified": false
   },
   {
-    "id": "14",
+    "id": "12",
     "name": "Sri Priyanka Geo Commex",
     "symbol": "SPGCL",
     "category": "SME",
@@ -1055,7 +864,7 @@
     "closeNotified": false
   },
   {
-    "id": "15",
+    "id": "13",
     "name": "Flipkart",
     "symbol": "FLIPKAR",
     "category": "Mainboard",
@@ -1125,7 +934,7 @@
     "closeNotified": false
   },
   {
-    "id": "16",
+    "id": "14",
     "name": "Prestige Hospitality Ventures",
     "symbol": "PRESTIG",
     "category": "Mainboard",
@@ -1219,7 +1028,7 @@
     "closeNotified": false
   },
   {
-    "id": "17",
+    "id": "15",
     "name": "Credila Financial Services",
     "symbol": "CREDILA",
     "category": "Mainboard",
@@ -1314,7 +1123,7 @@
     "closeNotified": false
   },
   {
-    "id": "18",
+    "id": "16",
     "name": "PhonePe",
     "symbol": "PHONEPE",
     "category": "Mainboard",
@@ -1412,7 +1221,7 @@
     "closeNotified": false
   },
   {
-    "id": "19",
+    "id": "17",
     "name": "Zepto",
     "symbol": "ZEPTO",
     "category": "Mainboard",
@@ -1509,7 +1318,7 @@
     "closeNotified": false
   },
   {
-    "id": "20",
+    "id": "18",
     "name": "Solar91 Cleantech",
     "symbol": "SOLAR91",
     "category": "SME",
@@ -1579,7 +1388,7 @@
     "closeNotified": false
   },
   {
-    "id": "21",
+    "id": "19",
     "name": "Hero FinCorp",
     "symbol": "HEROFIN",
     "category": "Mainboard",
@@ -1677,7 +1486,7 @@
     "closeNotified": false
   },
   {
-    "id": "22",
+    "id": "20",
     "name": "Deltatech Gaming",
     "symbol": "DELTATE",
     "category": "Mainboard",
@@ -1747,7 +1556,7 @@
     "closeNotified": false
   },
   {
-    "id": "23",
+    "id": "21",
     "name": "Biba Fashions",
     "symbol": "BIBAFAS",
     "category": "Mainboard",
@@ -1817,7 +1626,7 @@
     "closeNotified": false
   },
   {
-    "id": "24",
+    "id": "22",
     "name": "Droom Technology",
     "symbol": "DROOMTE",
     "category": "Mainboard",
@@ -1887,7 +1696,7 @@
     "closeNotified": false
   },
   {
-    "id": "25",
+    "id": "23",
     "name": "Puranik Builders",
     "symbol": "PURANIK",
     "category": "Mainboard",
@@ -1957,7 +1766,7 @@
     "closeNotified": false
   },
   {
-    "id": "26",
+    "id": "24",
     "name": "Bharat FIH",
     "symbol": "BHARATF",
     "category": "Mainboard",
@@ -2027,7 +1836,7 @@
     "closeNotified": false
   },
   {
-    "id": "27",
+    "id": "25",
     "name": "FabIndia",
     "symbol": "FABINDI",
     "category": "Mainboard",
@@ -2097,7 +1906,7 @@
     "closeNotified": false
   },
   {
-    "id": "28",
+    "id": "26",
     "name": "EBIXCASH",
     "symbol": "EBIXCAS",
     "category": "Mainboard",
@@ -2167,7 +1976,7 @@
     "closeNotified": false
   },
   {
-    "id": "29",
+    "id": "27",
     "name": "BoAt",
     "symbol": "BOAT",
     "category": "Mainboard",
@@ -2261,7 +2070,7 @@
     "closeNotified": false
   },
   {
-    "id": "30",
+    "id": "28",
     "name": "Navi Technologies",
     "symbol": "NAVITEC",
     "category": "Mainboard",
@@ -2331,7 +2140,7 @@
     "closeNotified": false
   },
   {
-    "id": "31",
+    "id": "29",
     "name": "Wellness Forever Medicare",
     "symbol": "WELLNES",
     "category": "Mainboard",
@@ -2367,7 +2176,234 @@
     "closeNotified": false
   },
   {
+    "id": "30",
+    "name": "Milestone Gears",
+    "symbol": "MILEGEARS",
+    "category": "Mainboard",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 975.0,
+    "issuePriceMin": 211.0,
+    "issuePriceMax": 222.0,
+    "lotSize": 67,
+    "openDate": "2026-12-08",
+    "closeDate": "2026-12-10",
+    "allotmentDate": "2026-12-11",
+    "listingDate": "2026-12-15",
+    "gmpAmount": 5.0,
+    "gmpPercent": 2.25,
+    "gmpHistory": [
+      {
+        "dateLabel": "05 Dec",
+        "amount": 10.0
+      },
+      {
+        "dateLabel": "07 Dec",
+        "amount": 10.0
+      },
+      {
+        "dateLabel": "08 Dec",
+        "amount": 5.0
+      },
+      {
+        "dateLabel": "09 Dec",
+        "amount": 5.0
+      },
+      {
+        "dateLabel": "10 Dec",
+        "amount": 5.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 800.0,
+      "ofsCr": 175.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "JM Financial Ltd.",
+      "Axis Capital Ltd.",
+      "Motilal Oswal Investment Advisors Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 536.0,
+        "pat": 6.7,
+        "netWorth": 104.1
+      },
+      {
+        "year": "FY25",
+        "revenue": 546.9,
+        "pat": 22.1,
+        "netWorth": 126.3
+      },
+      {
+        "year": "FY26",
+        "revenue": 231.2,
+        "pat": 16.6,
+        "netWorth": 176.8
+      }
+    ],
+    "subscriptionTotal": 0.99,
+    "subscriptionRetail": 0.1,
+    "subscriptionHNI": 0.03,
+    "subscriptionQIB": 0.54,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "KFin Technologies Limited ",
+    "registrarUrl": "https://www.kfintech.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Aradhna-RHP-Filing-Version-Signed.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "31",
+    "name": "Mehta Hitech Industries",
+    "symbol": "MEHTAHITEC",
+    "category": "Mainboard",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 153.0,
+    "issuePriceMin": 225.0,
+    "issuePriceMax": 240.0,
+    "lotSize": 60,
+    "openDate": "2026-12-08",
+    "closeDate": "2026-12-10",
+    "allotmentDate": "2026-12-11",
+    "listingDate": "2026-12-15",
+    "gmpAmount": 24.0,
+    "gmpPercent": 10.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "05 Dec",
+        "amount": 30.0
+      },
+      {
+        "dateLabel": "07 Dec",
+        "amount": 30.0
+      },
+      {
+        "dateLabel": "08 Dec",
+        "amount": 28.5
+      },
+      {
+        "dateLabel": "09 Dec",
+        "amount": 23.0
+      },
+      {
+        "dateLabel": "10 Dec",
+        "amount": 24.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [],
+    "anchorPortionCr": 0.0,
+    "financials": [],
+    "subscriptionTotal": 81.75,
+    "subscriptionRetail": 5.04,
+    "subscriptionHNI": 13.67,
+    "subscriptionQIB": 1.58,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "KFIN TECHNOLOGIES LIMITED ",
+    "registrarUrl": "https://www.kfintech.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://mehtaindia.com/wp-content/uploads/2026/11/RHP-and-Abridged-Prospectus.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
     "id": "32",
+    "name": "Mother Agri Food",
+    "symbol": "MOTHERAGRI",
+    "category": "SME",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 26.0,
+    "issuePriceMin": 40.0,
+    "issuePriceMax": 42.0,
+    "lotSize": 3000,
+    "openDate": "2026-12-08",
+    "closeDate": "2026-12-10",
+    "allotmentDate": "2026-12-11",
+    "listingDate": "2026-12-15",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "05 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "08 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "09 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "10 Dec",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 25.24,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "Finshore Management Services Ltd.",
+      "Bullpulse Marketedge Pvt.Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 87.8,
+        "pat": 4.5,
+        "netWorth": 10.4
+      },
+      {
+        "year": "FY25",
+        "revenue": 127.7,
+        "pat": 5.9,
+        "netWorth": 16.4
+      },
+      {
+        "year": "FY26",
+        "revenue": 47.6,
+        "pat": 2.2,
+        "netWorth": 25.8
+      }
+    ],
+    "subscriptionTotal": 3.83,
+    "subscriptionRetail": 0.3,
+    "subscriptionHNI": 2.21,
+    "subscriptionQIB": 0.0,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "PURVA SHAREGISTRY (INDIA) PRIVATE LIMITED",
+    "registrarUrl": "https://www.purvashare.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://motheragrifood.com/wp-content/uploads/2026/09/RHP.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "33",
     "name": "Cloud Interiors",
     "symbol": "CLOUD",
     "category": "SME",
@@ -2447,7 +2483,7 @@
     "closeNotified": false
   },
   {
-    "id": "33",
+    "id": "34",
     "name": "Yogiraj Powertech",
     "symbol": "YOGIRAJ",
     "category": "SME",
@@ -2532,7 +2568,7 @@
     "closeNotified": false
   },
   {
-    "id": "34",
+    "id": "35",
     "name": "Gujarat Victory Forging",
     "symbol": "GUJVICTORY",
     "category": "Mainboard",
@@ -2616,7 +2652,7 @@
     "closeNotified": false
   },
   {
-    "id": "35",
+    "id": "36",
     "name": "Shreyas Fabtech",
     "symbol": "SFABTECH",
     "category": "SME",
@@ -2708,7 +2744,7 @@
     "closeNotified": false
   },
   {
-    "id": "36",
+    "id": "37",
     "name": "Shree Balajee Tapes & Packaging",
     "symbol": "SBTAPES",
     "category": "SME",
@@ -2791,7 +2827,7 @@
     "closeNotified": false
   },
   {
-    "id": "37",
+    "id": "38",
     "name": "TMC Transformers (India)",
     "symbol": "TMCINDIA",
     "category": "Mainboard",
@@ -2883,7 +2919,7 @@
     "closeNotified": false
   },
   {
-    "id": "38",
+    "id": "39",
     "name": "Travelstack Tech",
     "symbol": "TRAVELPLUS",
     "category": "Mainboard",
@@ -2976,7 +3012,7 @@
     "closeNotified": false
   },
   {
-    "id": "39",
+    "id": "40",
     "name": "Integris Medtech",
     "symbol": "INTEGRIS",
     "category": "Mainboard",
@@ -3070,7 +3106,7 @@
     "closeNotified": false
   },
   {
-    "id": "40",
+    "id": "41",
     "name": "Encube Ethicals",
     "symbol": "ENCUBE",
     "category": "Mainboard",
@@ -3163,7 +3199,7 @@
     "closeNotified": false
   },
   {
-    "id": "41",
+    "id": "42",
     "name": "Vishwas Refoils & Consumer",
     "symbol": "VRCL",
     "category": "SME",
@@ -3252,7 +3288,7 @@
     "closeNotified": false
   },
   {
-    "id": "42",
+    "id": "43",
     "name": "Monomark Engineering (India)",
     "symbol": "MONOMARK",
     "category": "Mainboard",
@@ -3341,7 +3377,7 @@
     "closeNotified": false
   },
   {
-    "id": "43",
+    "id": "44",
     "name": "Swara Baby Products",
     "symbol": "SWARA",
     "category": "Mainboard",
@@ -3433,7 +3469,7 @@
     "closeNotified": false
   },
   {
-    "id": "44",
+    "id": "45",
     "name": "Matangi Rubber",
     "symbol": "MATANGI",
     "category": "Mainboard",
@@ -3524,7 +3560,7 @@
     "closeNotified": false
   },
   {
-    "id": "45",
+    "id": "46",
     "name": "A J Packaging",
     "symbol": "AJPACK",
     "category": "SME",
@@ -3616,7 +3652,7 @@
     "closeNotified": false
   },
   {
-    "id": "46",
+    "id": "47",
     "name": "Airpro Technology India",
     "symbol": "AIRPRO",
     "category": "SME",
@@ -3705,7 +3741,7 @@
     "closeNotified": false
   },
   {
-    "id": "47",
+    "id": "48",
     "name": "Foodlink F&B Holdings (India)",
     "symbol": "FOODLINK",
     "category": "Mainboard",
@@ -3775,7 +3811,7 @@
     "closeNotified": false
   },
   {
-    "id": "48",
+    "id": "49",
     "name": "Shree Siddhivinayak Greentech Industries",
     "symbol": "SHREESIDHI",
     "category": "SME",
@@ -3868,7 +3904,7 @@
     "closeNotified": false
   },
   {
-    "id": "49",
+    "id": "50",
     "name": "Mahanadi Coalfields",
     "symbol": "MAHACOAL",
     "category": "Mainboard",
@@ -3963,7 +3999,7 @@
     "closeNotified": false
   },
   {
-    "id": "50",
+    "id": "51",
     "name": "Watrana Rentals",
     "symbol": "WATRANA",
     "category": "SME",
@@ -4054,7 +4090,7 @@
     "closeNotified": false
   },
   {
-    "id": "51",
+    "id": "52",
     "name": "Crystal Crop Protection",
     "symbol": "CRYSTALCP",
     "category": "Mainboard",
@@ -4147,7 +4183,7 @@
     "closeNotified": false
   },
   {
-    "id": "52",
+    "id": "53",
     "name": "Antala Industries",
     "symbol": "ANTALA",
     "category": "SME",
@@ -4239,7 +4275,7 @@
     "closeNotified": false
   },
   {
-    "id": "53",
+    "id": "54",
     "name": "Vedant Poly Fabs",
     "symbol": "VPFL",
     "category": "SME",
@@ -4331,7 +4367,7 @@
     "closeNotified": false
   },
   {
-    "id": "54",
+    "id": "55",
     "name": "Maxwell Engineering Solutions",
     "symbol": "MAXENGS",
     "category": "SME",
@@ -4423,7 +4459,7 @@
     "closeNotified": false
   },
   {
-    "id": "55",
+    "id": "56",
     "name": "HGS (India)",
     "symbol": "HGSINDIALT",
     "category": "SME",
@@ -4515,7 +4551,7 @@
     "closeNotified": false
   },
   {
-    "id": "56",
+    "id": "57",
     "name": "Johnsoncab Electricals",
     "symbol": "JOHNSONCAB",
     "category": "SME",
@@ -4608,7 +4644,7 @@
     "closeNotified": false
   },
   {
-    "id": "57",
+    "id": "58",
     "name": "Vectras Enprocon",
     "symbol": "VECTRAS",
     "category": "SME",
@@ -4700,7 +4736,7 @@
     "closeNotified": false
   },
   {
-    "id": "58",
+    "id": "59",
     "name": "Bombay Coated & Special Steels",
     "symbol": "BCSSL",
     "category": "Mainboard",
@@ -4770,7 +4806,7 @@
     "closeNotified": false
   },
   {
-    "id": "59",
+    "id": "60",
     "name": "M.K.Sons Fine Jewels",
     "symbol": "MKSONS",
     "category": "Mainboard",
@@ -4861,7 +4897,7 @@
     "closeNotified": false
   },
   {
-    "id": "60",
+    "id": "61",
     "name": "Carver Roboweld",
     "symbol": "CRL",
     "category": "SME",
@@ -4953,7 +4989,7 @@
     "closeNotified": false
   },
   {
-    "id": "61",
+    "id": "62",
     "name": "Ajwa Projects",
     "symbol": "AJWA",
     "category": "SME",
@@ -5045,7 +5081,7 @@
     "closeNotified": false
   },
   {
-    "id": "62",
+    "id": "63",
     "name": "BLS Polymers",
     "symbol": "BLSPOLY",
     "category": "Mainboard",
@@ -5136,7 +5172,7 @@
     "closeNotified": false
   },
   {
-    "id": "63",
+    "id": "64",
     "name": "SFC Environmental Technologies",
     "symbol": "SFCTECH",
     "category": "Mainboard",
@@ -5229,7 +5265,7 @@
     "closeNotified": false
   },
   {
-    "id": "64",
+    "id": "65",
     "name": "OYO",
     "symbol": "OYO",
     "category": "Mainboard",
@@ -5327,7 +5363,7 @@
     "closeNotified": false
   },
   {
-    "id": "65",
+    "id": "66",
     "name": "Wiscon Industries",
     "symbol": "WISCON",
     "category": "SME",
@@ -5407,7 +5443,7 @@
     "closeNotified": false
   },
   {
-    "id": "66",
+    "id": "67",
     "name": "EAAA India Alternatives",
     "symbol": "EDELALTS",
     "category": "Mainboard",
@@ -5501,7 +5537,7 @@
     "closeNotified": false
   },
   {
-    "id": "67",
+    "id": "68",
     "name": "Core4 Engineers",
     "symbol": "CORE4",
     "category": "SME",
@@ -5587,7 +5623,7 @@
     "closeNotified": false
   },
   {
-    "id": "68",
+    "id": "69",
     "name": "Reliance Jio",
     "symbol": "JPL",
     "category": "Mainboard",
@@ -5676,7 +5712,7 @@
     "closeNotified": true
   },
   {
-    "id": "69",
+    "id": "70",
     "name": "Paras Healthcare",
     "symbol": "PARASHLTH",
     "category": "Mainboard",
@@ -5769,7 +5805,7 @@
     "closeNotified": true
   },
   {
-    "id": "70",
+    "id": "71",
     "name": "Sahajanand Medical Technologies",
     "symbol": "SMT",
     "category": "Mainboard",
@@ -5834,7 +5870,7 @@
     "closeNotified": true
   },
   {
-    "id": "71",
+    "id": "72",
     "name": "Tonbo Imaging India",
     "symbol": "TONBO",
     "category": "Mainboard",
@@ -5918,7 +5954,7 @@
     "closeNotified": true
   },
   {
-    "id": "72",
+    "id": "73",
     "name": "Shellz India",
     "symbol": "SHELLZ",
     "category": "SME",
@@ -6002,7 +6038,7 @@
     "closeNotified": true
   },
   {
-    "id": "73",
+    "id": "74",
     "name": "Zetwerk Manufacturing",
     "symbol": "ZETWERK",
     "category": "Mainboard",
@@ -6067,7 +6103,7 @@
     "closeNotified": true
   },
   {
-    "id": "74",
+    "id": "75",
     "name": "Bonfiglioli Transmissions",
     "symbol": "BONFIG",
     "category": "Mainboard",
@@ -6151,7 +6187,7 @@
     "closeNotified": true
   },
   {
-    "id": "75",
+    "id": "76",
     "name": "Ravita Engineering Services",
     "symbol": "RAVITA",
     "category": "SME",
@@ -6235,7 +6271,7 @@
     "closeNotified": true
   },
   {
-    "id": "76",
+    "id": "77",
     "name": "Fusion CX",
     "symbol": "FUSIONCX",
     "category": "Mainboard",
@@ -6319,7 +6355,7 @@
     "closeNotified": true
   },
   {
-    "id": "77",
+    "id": "78",
     "name": "HD Fire Protect",
     "symbol": "HDFIRE",
     "category": "Mainboard",
@@ -6384,7 +6420,7 @@
     "closeNotified": true
   },
   {
-    "id": "78",
+    "id": "79",
     "name": "Vaibhav Vyapaar",
     "symbol": "LOANFRONT",
     "category": "SME",
@@ -6449,7 +6485,7 @@
     "closeNotified": true
   },
   {
-    "id": "79",
+    "id": "80",
     "name": "R.K.Fashion Accessories",
     "symbol": "RKFAL",
     "category": "SME",
@@ -6514,7 +6550,7 @@
     "closeNotified": false
   },
   {
-    "id": "80",
+    "id": "81",
     "name": "TNA Solutions",
     "symbol": "TNA",
     "category": "SME",
@@ -6579,7 +6615,7 @@
     "closeNotified": false
   },
   {
-    "id": "81",
+    "id": "82",
     "name": "Acme India Industries",
     "symbol": "ACMERAIL",
     "category": "SME",
@@ -6644,7 +6680,7 @@
     "closeNotified": false
   },
   {
-    "id": "82",
+    "id": "83",
     "name": "Paramount Syntex",
     "symbol": "PARASYNTEX",
     "category": "SME",
@@ -6709,7 +6745,7 @@
     "closeNotified": false
   },
   {
-    "id": "83",
+    "id": "84",
     "name": "Shree TNB Polymers",
     "symbol": "SHREETNB",
     "category": "SME",
@@ -6774,7 +6810,7 @@
     "closeNotified": false
   },
   {
-    "id": "84",
+    "id": "85",
     "name": "EverestIMS Technologies",
     "symbol": "EIMS",
     "category": "SME",
@@ -6839,7 +6875,7 @@
     "closeNotified": false
   },
   {
-    "id": "85",
+    "id": "86",
     "name": "Eventions",
     "symbol": "EVENTIONS",
     "category": "SME",
@@ -6904,7 +6940,7 @@
     "closeNotified": false
   },
   {
-    "id": "86",
+    "id": "87",
     "name": "Dove Soft",
     "symbol": "DSL",
     "category": "SME",
@@ -6969,7 +7005,7 @@
     "closeNotified": false
   },
   {
-    "id": "87",
+    "id": "88",
     "name": "SJP Ultrasonic",
     "symbol": "SJP",
     "category": "SME",
@@ -7034,7 +7070,7 @@
     "closeNotified": false
   },
   {
-    "id": "88",
+    "id": "89",
     "name": "Omara Ventures India",
     "symbol": "OMARA",
     "category": "SME",
@@ -7099,7 +7135,7 @@
     "closeNotified": false
   },
   {
-    "id": "89",
+    "id": "90",
     "name": "Sollfege Smart Electronics",
     "symbol": "SOLLFEGE",
     "category": "SME",
@@ -7164,7 +7200,7 @@
     "closeNotified": false
   },
   {
-    "id": "90",
+    "id": "91",
     "name": "Nityas Gems & Jewellery",
     "symbol": "NITYAS",
     "category": "Mainboard",
@@ -7225,7 +7261,7 @@
     "closeNotified": false
   },
   {
-    "id": "91",
+    "id": "92",
     "name": "Vishal Nirmiti",
     "symbol": "VNL",
     "category": "Mainboard",
@@ -7286,7 +7322,7 @@
     "closeNotified": false
   },
   {
-    "id": "92",
+    "id": "93",
     "name": "Green Asia Impex",
     "symbol": "GREENASIA",
     "category": "SME",
@@ -7347,7 +7383,7 @@
     "closeNotified": false
   },
   {
-    "id": "93",
+    "id": "94",
     "name": "Black Opal Consultants",
     "symbol": "BLACKOPAL",
     "category": "SME",
@@ -7408,7 +7444,7 @@
     "closeNotified": false
   },
   {
-    "id": "94",
+    "id": "95",
     "name": "Papadmalji Agro Foods",
     "symbol": "PAPADMALJI",
     "category": "SME",
@@ -7469,7 +7505,7 @@
     "closeNotified": false
   },
   {
-    "id": "95",
+    "id": "96",
     "name": "Vans Electroengineerings",
     "symbol": "VANS",
     "category": "SME",
@@ -7530,7 +7566,7 @@
     "closeNotified": false
   },
   {
-    "id": "96",
+    "id": "97",
     "name": "Pind Hospitality",
     "symbol": "PIND",
     "category": "SME",
@@ -7591,7 +7627,7 @@
     "closeNotified": false
   },
   {
-    "id": "97",
+    "id": "98",
     "name": "Shah Investor’s Home",
     "symbol": "SHAHINVEST",
     "category": "Mainboard",
@@ -7623,7 +7659,7 @@
     "closeNotified": false
   },
   {
-    "id": "98",
+    "id": "99",
     "name": "Shivchem Agro",
     "symbol": "SHIVCHEM",
     "category": "SME",
@@ -7684,7 +7720,7 @@
     "closeNotified": false
   },
   {
-    "id": "99",
+    "id": "100",
     "name": "SRIT India",
     "symbol": "SRIT",
     "category": "Mainboard",
@@ -7745,7 +7781,7 @@
     ]
   },
   {
-    "id": "100",
+    "id": "101",
     "name": "Acme Universal Safezone 9",
     "symbol": "ACMEUNIV",
     "category": "SME",
@@ -7804,7 +7840,7 @@
     ]
   },
   {
-    "id": "101",
+    "id": "102",
     "name": "Sai Urja Indo Ventures",
     "symbol": "SAIURJA",
     "category": "SME",
@@ -7863,7 +7899,7 @@
     ]
   },
   {
-    "id": "102",
+    "id": "103",
     "name": "Runwal Enterprises",
     "symbol": "RUNWALENTR",
     "category": "Mainboard",
@@ -7922,7 +7958,7 @@
     ]
   },
   {
-    "id": "103",
+    "id": "104",
     "name": "German Green Steel & Power",
     "symbol": "GERMAN",
     "category": "Mainboard",
@@ -7981,7 +8017,7 @@
     ]
   },
   {
-    "id": "104",
+    "id": "105",
     "name": "Orient Cables (India)",
     "symbol": "ORIENTCABL",
     "category": "Mainboard",
@@ -8040,7 +8076,7 @@
     ]
   },
   {
-    "id": "105",
+    "id": "106",
     "name": "Acevector (Snapdeal)",
     "symbol": "ACEVECTOR",
     "category": "Mainboard",
@@ -8099,7 +8135,7 @@
     ]
   },
   {
-    "id": "106",
+    "id": "107",
     "name": "Himalayan Solar",
     "symbol": "HIMALAYAN",
     "category": "SME",
@@ -8158,7 +8194,7 @@
     ]
   },
   {
-    "id": "107",
+    "id": "108",
     "name": "Dudani Retail",
     "symbol": "DUDANI",
     "category": "SME",
@@ -8217,7 +8253,7 @@
     ]
   },
   {
-    "id": "108",
+    "id": "109",
     "name": "Bench Mark Infotech Services",
     "symbol": "BMISL",
     "category": "SME",
@@ -8276,7 +8312,7 @@
     ]
   },
   {
-    "id": "109",
+    "id": "110",
     "name": "A-One Steels India",
     "symbol": "AONESTEELS",
     "category": "Mainboard",
@@ -8335,7 +8371,7 @@
     ]
   },
   {
-    "id": "110",
+    "id": "111",
     "name": "Moneyview",
     "symbol": "MONEYVIEW",
     "category": "Mainboard",
@@ -8394,7 +8430,7 @@
     ]
   },
   {
-    "id": "111",
+    "id": "112",
     "name": "Peshwa Wheat",
     "symbol": "PESHWA",
     "category": "SME",
@@ -8453,7 +8489,7 @@
     ]
   },
   {
-    "id": "112",
+    "id": "113",
     "name": "Roopa Screen",
     "symbol": "ROOPA",
     "category": "SME",
@@ -8512,7 +8548,7 @@
     ]
   },
   {
-    "id": "113",
+    "id": "114",
     "name": "ArMee Infotech",
     "symbol": "ARMEE",
     "category": "Mainboard",
@@ -8571,7 +8607,7 @@
     ]
   },
   {
-    "id": "114",
+    "id": "115",
     "name": "S.K.Offset",
     "symbol": "SKOFFSET",
     "category": "SME",
@@ -8630,7 +8666,7 @@
     ]
   },
   {
-    "id": "115",
+    "id": "116",
     "name": "Unitec Fibres",
     "symbol": "UNITEC",
     "category": "SME",
@@ -8689,7 +8725,7 @@
     ]
   },
   {
-    "id": "116",
+    "id": "117",
     "name": "Adroit Industries (India)",
     "symbol": "ADROITIND",
     "category": "Mainboard",
@@ -8746,7 +8782,7 @@
     ]
   },
   {
-    "id": "117",
+    "id": "118",
     "name": "Swastika Infra",
     "symbol": "SWASTIKAIN",
     "category": "Mainboard",
@@ -8803,7 +8839,7 @@
     ]
   },
   {
-    "id": "118",
+    "id": "119",
     "name": "Liqvd Digital India",
     "symbol": "LIQVD",
     "category": "SME",
@@ -8860,7 +8896,7 @@
     ]
   },
   {
-    "id": "119",
+    "id": "120",
     "name": "Pooja Logistics",
     "symbol": "POOJALOGIS",
     "category": "SME",
@@ -8917,7 +8953,7 @@
     ]
   },
   {
-    "id": "120",
+    "id": "121",
     "name": "Coreintegra Consulting Services",
     "symbol": "COREIN",
     "category": "SME",

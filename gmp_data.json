@@ -21,22 +21,22 @@
   },
   "oyou": {
     "name": "OYO IPO U",
-    "gmp": 0.7,
+    "gmp": 0.75,
     "last_updated": "10 Dec"
   },
   "govindahnutritionu": {
     "name": "Govindah Nutrition BSE SME U",
-    "gmp": 72.08,
+    "gmp": 10.0,
     "last_updated": "10 Dec"
   },
   "atombergtechnologiesu": {
     "name": "Atomberg Technologies IPO U",
-    "gmp": 30.5,
+    "gmp": 36.0,
     "last_updated": "10 Dec"
   },
   "socialworthtechnologieso": {
     "name": "Social Worth Technologies IPO O",
-    "gmp": 3.0,
+    "gmp": 2.0,
     "last_updated": "10 Dec"
   },
   "lalbabaengineeringo": {
@@ -46,7 +46,7 @@
   },
   "sobofilmsholdingso": {
     "name": "Sobo Films Holdings BSE SME O",
-    "gmp": 12.0,
+    "gmp": 11.0,
     "last_updated": "10 Dec"
   },
   "veritasfinanceo": {
@@ -61,22 +61,22 @@
   },
   "incredholdingso": {
     "name": "InCred Holdings IPO O",
-    "gmp": 2.0,
+    "gmp": 1.25,
     "last_updated": "10 Dec"
   },
-  "motheragrifoodct": {
-    "name": "Mother Agri Food BSE SME CT",
+  "motheragrifoodc": {
+    "name": "Mother Agri Food BSE SME C",
     "gmp": 26.57,
     "last_updated": "10 Dec"
   },
-  "milestonegearsct": {
-    "name": "Milestone Gears IPO CT",
+  "milestonegearsc": {
+    "name": "Milestone Gears IPO C",
     "gmp": 1.0,
     "last_updated": "10 Dec"
   },
-  "mehtahitechct": {
-    "name": "Mehta Hitech IPO CT",
-    "gmp": 24.0,
+  "mehtahitechc": {
+    "name": "Mehta Hitech IPO C",
+    "gmp": 23.0,
     "last_updated": "10 Dec"
   },
   "cloudinteriorsc": {
@@ -101,12 +101,12 @@
   },
   "tmctransformersindiacallotted": {
     "name": "Tmc Transformers (India) IPO C Allotted",
-    "gmp": 4.0,
+    "gmp": 14.0,
     "last_updated": "10 Dec"
   },
   "integrismedtechc": {
     "name": "Integris Medtech IPO C",
-    "gmp": 7.0,
+    "gmp": 14.0,
     "last_updated": "10 Dec"
   },
   "shreebalajeetapespackagingcallotted": {
@@ -209,6 +209,11 @@
     "gmp": 29.0,
     "last_updated": "10 Dec"
   },
+  "govindahnutrition": {
+    "name": "Govindah Nutrition",
+    "gmp": 0.0,
+    "last_updated": "10 Dec"
+  },
   "oravelstaysoyo": {
     "name": "Oravel Stays (OYO)",
     "gmp": 0.6,
@@ -237,21 +242,6 @@
   "veritasfinance": {
     "name": "Veritas Finance",
     "gmp": 3.0,
-    "last_updated": "10 Dec"
-  },
-  "mehtahitech": {
-    "name": "Mehta Hitech Industries",
-    "gmp": 24.0,
-    "last_updated": "10 Dec"
-  },
-  "milestonegears": {
-    "name": "Milestone Gears",
-    "gmp": 5.0,
-    "last_updated": "10 Dec"
-  },
-  "motheragrifood": {
-    "name": "Mother Agri Food",
-    "gmp": 0.0,
     "last_updated": "10 Dec"
   },
   "parleproducts": {
@@ -351,6 +341,21 @@
   },
   "wellnessforevermedicare": {
     "name": "Wellness Forever Medicare",
+    "gmp": 0.0,
+    "last_updated": "10 Dec"
+  },
+  "milestonegears": {
+    "name": "Milestone Gears",
+    "gmp": 5.0,
+    "last_updated": "10 Dec"
+  },
+  "mehtahitech": {
+    "name": "Mehta Hitech Industries",
+    "gmp": 24.0,
+    "last_updated": "10 Dec"
+  },
+  "motheragrifood": {
+    "name": "Mother Agri Food",
     "gmp": 0.0,
     "last_updated": "10 Dec"
   },
