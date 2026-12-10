@@ -24,6 +24,10 @@
       {
         "dateLabel": "10 Dec",
         "amount": 7.0
+      },
+      {
+        "dateLabel": "11 Dec",
+        "amount": 7.0
       }
     ],
     "issueStructure": {
@@ -78,7 +82,7 @@
     "name": "Atomberg Technologies",
     "symbol": "ATOMBERG",
     "category": "Mainboard",
-    "status": "UPCOMING",
+    "status": "OPEN",
     "logoUrl": null,
     "issueSizeCr": 1329.0,
     "issuePriceMin": 120.0,
@@ -97,6 +101,10 @@
       },
       {
         "dateLabel": "10 Dec",
+        "amount": 29.0
+      },
+      {
+        "dateLabel": "11 Dec",
         "amount": 29.0
       }
     ],
@@ -151,7 +159,7 @@
     "name": "Govindah Nutrition",
     "symbol": "GOVIN",
     "category": "SME",
-    "status": "UPCOMING",
+    "status": "OPEN",
     "logoUrl": null,
     "issueSizeCr": 72.0,
     "issuePriceMin": 169.0,
@@ -187,7 +195,7 @@
     "name": "Oravel Stays (OYO)",
     "symbol": "PRISMOYO",
     "category": "Mainboard",
-    "status": "UPCOMING",
+    "status": "OPEN",
     "logoUrl": null,
     "issueSizeCr": 3350.0,
     "issuePriceMin": 12.0,
@@ -206,6 +214,10 @@
       },
       {
         "dateLabel": "10 Dec",
+        "amount": 0.6
+      },
+      {
+        "dateLabel": "11 Dec",
         "amount": 0.6
       }
     ],
@@ -256,6 +268,10 @@
       },
       {
         "dateLabel": "10 Dec",
+        "amount": 65.0
+      },
+      {
+        "dateLabel": "11 Dec",
         "amount": 65.0
       }
     ],
@@ -333,6 +349,10 @@
       },
       {
         "dateLabel": "10 Dec",
+        "amount": 2.0
+      },
+      {
+        "dateLabel": "11 Dec",
         "amount": 2.0
       }
     ],
@@ -558,6 +578,10 @@
       },
       {
         "dateLabel": "10 Dec",
+        "amount": 3.0
+      },
+      {
+        "dateLabel": "11 Dec",
         "amount": 3.0
       }
     ],
@@ -2088,10 +2112,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "03 Dec",
-        "amount": 15.5
-      },
-      {
         "dateLabel": "04 Dec",
         "amount": 15.5
       },
@@ -2113,6 +2133,10 @@
       },
       {
         "dateLabel": "10 Dec",
+        "amount": 29.0
+      },
+      {
+        "dateLabel": "11 Dec",
         "amount": 29.0
       }
     ],
@@ -2212,6 +2236,10 @@
       {
         "dateLabel": "10 Dec",
         "amount": 5.0
+      },
+      {
+        "dateLabel": "11 Dec",
+        "amount": 5.0
       }
     ],
     "issueStructure": {
@@ -2296,6 +2324,10 @@
       },
       {
         "dateLabel": "10 Dec",
+        "amount": 24.0
+      },
+      {
+        "dateLabel": "11 Dec",
         "amount": 24.0
       }
     ],
@@ -2519,6 +2551,10 @@
       {
         "dateLabel": "10 Dec",
         "amount": 1.0
+      },
+      {
+        "dateLabel": "11 Dec",
+        "amount": 1.0
       }
     ],
     "issueStructure": {
@@ -2604,6 +2640,10 @@
       {
         "dateLabel": "10 Dec",
         "amount": 0.5
+      },
+      {
+        "dateLabel": "11 Dec",
+        "amount": 0.5
       }
     ],
     "issueStructure": {
@@ -2670,10 +2710,6 @@
     "gmpPercent": 4.29,
     "gmpHistory": [
       {
-        "dateLabel": "03 Dec",
-        "amount": 3.0
-      },
-      {
         "dateLabel": "04 Dec",
         "amount": 2.0
       },
@@ -2695,6 +2731,10 @@
       },
       {
         "dateLabel": "10 Dec",
+        "amount": 3.0
+      },
+      {
+        "dateLabel": "11 Dec",
         "amount": 3.0
       }
     ],
@@ -2845,10 +2885,6 @@
     "gmpPercent": 0.78,
     "gmpHistory": [
       {
-        "dateLabel": "03 Dec",
-        "amount": 44.0
-      },
-      {
         "dateLabel": "04 Dec",
         "amount": 30.0
       },
@@ -2870,6 +2906,10 @@
       },
       {
         "dateLabel": "10 Dec",
+        "amount": 5.0
+      },
+      {
+        "dateLabel": "11 Dec",
         "amount": 5.0
       }
     ],
@@ -3030,10 +3070,6 @@
     "gmpPercent": 0.79,
     "gmpHistory": [
       {
-        "dateLabel": "03 Dec",
-        "amount": 24.0
-      },
-      {
         "dateLabel": "04 Dec",
         "amount": 15.0
       },
@@ -3055,6 +3091,10 @@
       },
       {
         "dateLabel": "10 Dec",
+        "amount": 3.75
+      },
+      {
+        "dateLabel": "11 Dec",
         "amount": 3.75
       }
     ],
@@ -3110,7 +3150,7 @@
     "name": "Encube Ethicals",
     "symbol": "ENCUBE",
     "category": "Mainboard",
-    "status": "CLOSED",
+    "status": "LISTED",
     "logoUrl": null,
     "issueSizeCr": 2830.0,
     "issuePriceMin": 625.0,
@@ -3203,7 +3243,7 @@
     "name": "Vishwas Refoils & Consumer",
     "symbol": "VRCL",
     "category": "SME",
-    "status": "CLOSED",
+    "status": "LISTED",
     "logoUrl": null,
     "issueSizeCr": 25.0,
     "issuePriceMin": 85.0,
@@ -5283,10 +5323,6 @@
     "gmpPercent": 4.62,
     "gmpHistory": [
       {
-        "dateLabel": "02 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "03 Dec",
         "amount": 0.0
       },
@@ -5308,6 +5344,10 @@
       },
       {
         "dateLabel": "10 Dec",
+        "amount": 0.6
+      },
+      {
+        "dateLabel": "11 Dec",
         "amount": 0.6
       }
     ],
