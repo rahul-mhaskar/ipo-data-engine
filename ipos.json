@@ -28,6 +28,10 @@
       {
         "dateLabel": "11 Dec",
         "amount": 2.0
+      },
+      {
+        "dateLabel": "12 Dec",
+        "amount": 2.0
       }
     ],
     "issueStructure": {
@@ -106,6 +110,10 @@
       {
         "dateLabel": "11 Dec",
         "amount": 40.0
+      },
+      {
+        "dateLabel": "12 Dec",
+        "amount": 40.0
       }
     ],
     "issueStructure": {
@@ -174,6 +182,10 @@
     "gmpHistory": [
       {
         "dateLabel": "11 Dec",
+        "amount": 10.0
+      },
+      {
+        "dateLabel": "12 Dec",
         "amount": 10.0
       }
     ],
@@ -251,6 +263,10 @@
       {
         "dateLabel": "11 Dec",
         "amount": 0.6
+      },
+      {
+        "dateLabel": "12 Dec",
+        "amount": 0.6
       }
     ],
     "issueStructure": {
@@ -304,6 +320,10 @@
       },
       {
         "dateLabel": "11 Dec",
+        "amount": 83.0
+      },
+      {
+        "dateLabel": "12 Dec",
         "amount": 83.0
       }
     ],
@@ -1725,6 +1745,10 @@
       {
         "dateLabel": "11 Dec",
         "amount": 2.0
+      },
+      {
+        "dateLabel": "12 Dec",
+        "amount": 2.0
       }
     ],
     "issueStructure": {
@@ -1962,6 +1986,10 @@
       {
         "dateLabel": "11 Dec",
         "amount": 3.0
+      },
+      {
+        "dateLabel": "12 Dec",
+        "amount": 3.0
       }
     ],
     "issueStructure": {
@@ -2052,6 +2080,10 @@
       {
         "dateLabel": "11 Dec",
         "amount": 21.0
+      },
+      {
+        "dateLabel": "12 Dec",
+        "amount": 21.0
       }
     ],
     "issueStructure": {
@@ -2117,6 +2149,10 @@
       },
       {
         "dateLabel": "11 Dec",
+        "amount": 1.0
+      },
+      {
+        "dateLabel": "12 Dec",
         "amount": 1.0
       }
     ],
@@ -2375,6 +2411,10 @@
       {
         "dateLabel": "11 Dec",
         "amount": 1.0
+      },
+      {
+        "dateLabel": "12 Dec",
+        "amount": 1.0
       }
     ],
     "issueStructure": {
@@ -2464,6 +2504,10 @@
       {
         "dateLabel": "11 Dec",
         "amount": 0.5
+      },
+      {
+        "dateLabel": "12 Dec",
+        "amount": 0.5
       }
     ],
     "issueStructure": {
@@ -2530,10 +2574,6 @@
     "gmpPercent": 4.29,
     "gmpHistory": [
       {
-        "dateLabel": "04 Dec",
-        "amount": 2.0
-      },
-      {
         "dateLabel": "05 Dec",
         "amount": 2.0
       },
@@ -2555,6 +2595,10 @@
       },
       {
         "dateLabel": "11 Dec",
+        "amount": 3.0
+      },
+      {
+        "dateLabel": "12 Dec",
         "amount": 3.0
       }
     ],
@@ -2608,7 +2652,7 @@
     "name": "Integris Medtech",
     "symbol": "INTEGRIS",
     "category": "Mainboard",
-    "status": "CLOSED",
+    "status": "LISTED",
     "logoUrl": null,
     "issueSizeCr": 1112.0,
     "issuePriceMin": 450.0,
@@ -2702,7 +2746,7 @@
     "name": "Travelstack Tech",
     "symbol": "TRAVELPLUS",
     "category": "Mainboard",
-    "status": "CLOSED",
+    "status": "LISTED",
     "logoUrl": null,
     "issueSizeCr": 662.0,
     "issuePriceMin": 166.0,
@@ -2795,7 +2839,7 @@
     "name": "TMC Transformers (India)",
     "symbol": "TMCINDIA",
     "category": "Mainboard",
-    "status": "CLOSED",
+    "status": "LISTED",
     "logoUrl": null,
     "issueSizeCr": 550.0,
     "issuePriceMin": 611.0,
@@ -2887,7 +2931,7 @@
     "name": "Shree Balajee Tapes & Packaging",
     "symbol": "SBTAPES",
     "category": "SME",
-    "status": "CLOSED",
+    "status": "LISTED",
     "logoUrl": null,
     "issueSizeCr": 16.0,
     "issuePriceMin": 114.0,
@@ -4803,10 +4847,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "04 Dec",
-        "amount": 15.5
-      },
-      {
         "dateLabel": "05 Dec",
         "amount": 15.5
       },
@@ -4828,6 +4868,10 @@
       },
       {
         "dateLabel": "11 Dec",
+        "amount": 40.0
+      },
+      {
+        "dateLabel": "12 Dec",
         "amount": 40.0
       }
     ],
@@ -5633,10 +5677,6 @@
     "gmpPercent": 4.62,
     "gmpHistory": [
       {
-        "dateLabel": "03 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "04 Dec",
         "amount": 0.0
       },
@@ -5658,6 +5698,10 @@
       },
       {
         "dateLabel": "11 Dec",
+        "amount": 0.6
+      },
+      {
+        "dateLabel": "12 Dec",
         "amount": 0.6
       }
     ],
