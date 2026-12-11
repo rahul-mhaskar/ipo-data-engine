@@ -63,7 +63,7 @@
         "netWorth": 2524.0
       }
     ],
-    "subscriptionTotal": 0.3311,
+    "subscriptionTotal": 0.33,
     "subscriptionRetail": 0.04,
     "subscriptionHNI": 0.02,
     "subscriptionQIB": 1.05,
@@ -140,7 +140,7 @@
         "netWorth": 222.0
       }
     ],
-    "subscriptionTotal": 0.0,
+    "subscriptionTotal": 1.15,
     "subscriptionRetail": 0.0,
     "subscriptionHNI": 0.0,
     "subscriptionQIB": 0.0,
@@ -208,7 +208,7 @@
         "netWorth": 42.6
       }
     ],
-    "subscriptionTotal": 0.0,
+    "subscriptionTotal": 0.29,
     "subscriptionRetail": 0.0,
     "subscriptionHNI": 0.0,
     "subscriptionQIB": 0.0,
@@ -262,7 +262,7 @@
     "leadManagers": [],
     "anchorPortionCr": 0.0,
     "financials": [],
-    "subscriptionTotal": 0.0,
+    "subscriptionTotal": 0.2,
     "subscriptionRetail": 0.0,
     "subscriptionHNI": 0.0,
     "subscriptionQIB": 0.0,
@@ -339,7 +339,7 @@
         "netWorth": 253.1
       }
     ],
-    "subscriptionTotal": 0.4711,
+    "subscriptionTotal": 1.03,
     "subscriptionRetail": 0.59,
     "subscriptionHNI": 0.76,
     "subscriptionQIB": 0.07,
@@ -420,7 +420,7 @@
         "netWorth": 38.8
       }
     ],
-    "subscriptionTotal": 0.7211,
+    "subscriptionTotal": 1.16,
     "subscriptionRetail": 0.42,
     "subscriptionHNI": 0.97,
     "subscriptionQIB": 2.03,
@@ -449,8 +449,8 @@
     "closeDate": "2026-12-11",
     "allotmentDate": "2026-12-14",
     "listingDate": "2026-12-16",
-    "gmpAmount": 1.25,
-    "gmpPercent": 0.96,
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
     "gmpHistory": [
       {
         "dateLabel": "08 Dec",
@@ -503,7 +503,7 @@
         "netWorth": 4706.0
       }
     ],
-    "subscriptionTotal": 0.7211,
+    "subscriptionTotal": 1.24,
     "subscriptionRetail": 0.14,
     "subscriptionHNI": 0.18,
     "subscriptionQIB": 2.19,
@@ -532,8 +532,8 @@
     "closeDate": "2026-12-11",
     "allotmentDate": "2026-12-14",
     "listingDate": "2026-12-16",
-    "gmpAmount": 11.0,
-    "gmpPercent": 13.58,
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
     "gmpHistory": [
       {
         "dateLabel": "08 Dec",
@@ -576,7 +576,7 @@
         "netWorth": 17.6
       }
     ],
-    "subscriptionTotal": 0.311,
+    "subscriptionTotal": 1.18,
     "subscriptionRetail": 0.53,
     "subscriptionHNI": 0.06,
     "subscriptionQIB": 0.0,
@@ -658,7 +658,7 @@
         "netWorth": 3336.7
       }
     ],
-    "subscriptionTotal": 0.3311,
+    "subscriptionTotal": 0.61,
     "subscriptionRetail": 0.06,
     "subscriptionHNI": 0.05,
     "subscriptionQIB": 1.0,
@@ -2149,7 +2149,7 @@
     "allotmentDate": "To Be Updated",
     "listingDate": "To Be Updated",
     "gmpAmount": 40.0,
-    "gmpPercent": 31.5,
+    "gmpPercent": 0.0,
     "gmpHistory": [
       {
         "dateLabel": "04 Dec",
@@ -2251,6 +2251,90 @@
   },
   {
     "id": "30",
+    "name": "Mother Agri Food",
+    "symbol": "MOTHERAGRI",
+    "category": "SME",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 26.0,
+    "issuePriceMin": 40.0,
+    "issuePriceMax": 42.0,
+    "lotSize": 3000,
+    "openDate": "2026-12-08",
+    "closeDate": "2026-12-10",
+    "allotmentDate": "2026-12-11",
+    "listingDate": "2026-12-15",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "05 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "08 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "09 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "10 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "11 Dec",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 25.24,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "Finshore Management Services Ltd.",
+      "Bullpulse Marketedge Pvt.Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 87.8,
+        "pat": 4.5,
+        "netWorth": 10.4
+      },
+      {
+        "year": "FY25",
+        "revenue": 127.7,
+        "pat": 5.9,
+        "netWorth": 16.4
+      },
+      {
+        "year": "FY26",
+        "revenue": 47.6,
+        "pat": 2.2,
+        "netWorth": 25.8
+      }
+    ],
+    "subscriptionTotal": 3.83,
+    "subscriptionRetail": 3.45,
+    "subscriptionHNI": 7.16,
+    "subscriptionQIB": 1.8,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "PURVA SHAREGISTRY (INDIA) PRIVATE LIMITED",
+    "registrarUrl": "https://www.purvashare.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://motheragrifood.com/wp-content/uploads/2026/09/RHP.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "31",
     "name": "Milestone Gears",
     "symbol": "MILEGEARS",
     "category": "Mainboard",
@@ -2324,7 +2408,7 @@
         "netWorth": 176.8
       }
     ],
-    "subscriptionTotal": 1.061,
+    "subscriptionTotal": 0.99,
     "subscriptionRetail": 0.34,
     "subscriptionHNI": 0.31,
     "subscriptionQIB": 2.87,
@@ -2339,7 +2423,7 @@
     "closeNotified": false
   },
   {
-    "id": "31",
+    "id": "32",
     "name": "Mehta Hitech Industries",
     "symbol": "MEHTAHITEC",
     "category": "Mainboard",
@@ -2390,7 +2474,7 @@
     "leadManagers": [],
     "anchorPortionCr": 0.0,
     "financials": [],
-    "subscriptionTotal": 83.031,
+    "subscriptionTotal": 81.75,
     "subscriptionRetail": 35.41,
     "subscriptionHNI": 227.9,
     "subscriptionQIB": 65.14,
@@ -2405,352 +2489,7 @@
     "closeNotified": false
   },
   {
-    "id": "32",
-    "name": "Mother Agri Food",
-    "symbol": "MOTHERAGRI",
-    "category": "SME",
-    "status": "CLOSED",
-    "logoUrl": null,
-    "issueSizeCr": 26.0,
-    "issuePriceMin": 40.0,
-    "issuePriceMax": 42.0,
-    "lotSize": 3000,
-    "openDate": "2026-12-08",
-    "closeDate": "2026-12-10",
-    "allotmentDate": "2026-12-11",
-    "listingDate": "2026-12-15",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "05 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "08 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "09 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "10 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 25.24,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Finshore Management Services Ltd.",
-      "Bullpulse Marketedge Pvt.Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 87.8,
-        "pat": 4.5,
-        "netWorth": 10.4
-      },
-      {
-        "year": "FY25",
-        "revenue": 127.7,
-        "pat": 5.9,
-        "netWorth": 16.4
-      },
-      {
-        "year": "FY26",
-        "revenue": 47.6,
-        "pat": 2.2,
-        "netWorth": 25.8
-      }
-    ],
-    "subscriptionTotal": 3.791,
-    "subscriptionRetail": 3.45,
-    "subscriptionHNI": 7.16,
-    "subscriptionQIB": 1.8,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "PURVA SHAREGISTRY (INDIA) PRIVATE LIMITED",
-    "registrarUrl": "https://www.purvashare.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://motheragrifood.com/wp-content/uploads/2026/09/RHP.pdf",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
     "id": "33",
-    "name": "Cloud Interiors",
-    "symbol": "CLOUD",
-    "category": "SME",
-    "status": "CLOSED",
-    "logoUrl": null,
-    "issueSizeCr": 43.0,
-    "issuePriceMin": 64.0,
-    "issuePriceMax": 66.0,
-    "lotSize": 2000,
-    "openDate": "2026-12-07",
-    "closeDate": "2026-12-09",
-    "allotmentDate": "2026-12-10",
-    "listingDate": "2026-12-14",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "05 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "08 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "09 Dec",
-        "amount": 5.0
-      },
-      {
-        "dateLabel": "10 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 34.28,
-      "ofsCr": 6.6,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Axial Capital Pvt.Ltd.",
-      "Giriraj Stock Broking Pvt.Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 28.3,
-        "pat": 1.1,
-        "netWorth": 3.0
-      },
-      {
-        "year": "FY25",
-        "revenue": 33.0,
-        "pat": 3.3,
-        "netWorth": 6.3
-      },
-      {
-        "year": "FY26",
-        "revenue": 13.4,
-        "pat": 2.3,
-        "netWorth": 23.9
-      }
-    ],
-    "subscriptionTotal": 21.149,
-    "subscriptionRetail": 2.4,
-    "subscriptionHNI": 77.01,
-    "subscriptionQIB": 11.65,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "BIGSHARE SERVICE PRIVATE LIMITED",
-    "registrarUrl": "https://www.bigshareonline.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://cloudinteriors.in/Offer%20Documents/RHP_Cloud_01.12.2026.pdf",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "34",
-    "name": "Yogiraj Powertech",
-    "symbol": "YOGIRAJ",
-    "category": "SME",
-    "status": "CLOSED",
-    "logoUrl": null,
-    "issueSizeCr": 52.0,
-    "issuePriceMin": 81.0,
-    "issuePriceMax": 81.0,
-    "lotSize": 1600,
-    "openDate": "2026-12-07",
-    "closeDate": "2026-12-09",
-    "allotmentDate": "2026-12-10",
-    "listingDate": "2026-12-14",
-    "gmpAmount": 1.0,
-    "gmpPercent": 1.23,
-    "gmpHistory": [
-      {
-        "dateLabel": "05 Dec",
-        "amount": 4.0
-      },
-      {
-        "dateLabel": "07 Dec",
-        "amount": 4.0
-      },
-      {
-        "dateLabel": "08 Dec",
-        "amount": 15.0
-      },
-      {
-        "dateLabel": "09 Dec",
-        "amount": 14.0
-      },
-      {
-        "dateLabel": "10 Dec",
-        "amount": 1.0
-      },
-      {
-        "dateLabel": "11 Dec",
-        "amount": 1.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 50.03,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Finshore Management Services Ltd.",
-      "Integrated Registry Management Services Pvt.Ltd.",
-      "Giriraj Stock Broking Pvt.Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 86.9,
-        "pat": 2.7,
-        "netWorth": 22.6
-      },
-      {
-        "year": "FY25",
-        "revenue": 92.4,
-        "pat": 8.1,
-        "netWorth": 30.6
-      },
-      {
-        "year": "FY26",
-        "revenue": 31.8,
-        "pat": 3.1,
-        "netWorth": 45.2
-      }
-    ],
-    "subscriptionTotal": 1.759,
-    "subscriptionRetail": 2.93,
-    "subscriptionHNI": 0.56,
-    "subscriptionQIB": 0.0,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "INTEGRATED REGISTRY MANAGEMENT SERVICES PRIVATE LIMITED",
-    "registrarUrl": "https://www.integratedregistry.in/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "",
-    "drhpPdfUrl": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_01042026051242_DP_Yogiraj_NSE_31032026.pdf",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "35",
-    "name": "Gujarat Victory Forging",
-    "symbol": "GUJVICTORY",
-    "category": "Mainboard",
-    "status": "CLOSED",
-    "logoUrl": null,
-    "issueSizeCr": 281.0,
-    "issuePriceMin": 142.0,
-    "issuePriceMax": 152.0,
-    "lotSize": 98,
-    "openDate": "2026-12-07",
-    "closeDate": "2026-12-09",
-    "allotmentDate": "2026-12-10",
-    "listingDate": "2026-12-14",
-    "gmpAmount": 0.5,
-    "gmpPercent": 0.33,
-    "gmpHistory": [
-      {
-        "dateLabel": "05 Dec",
-        "amount": 16.0
-      },
-      {
-        "dateLabel": "07 Dec",
-        "amount": 16.0
-      },
-      {
-        "dateLabel": "08 Dec",
-        "amount": 8.0
-      },
-      {
-        "dateLabel": "09 Dec",
-        "amount": 5.5
-      },
-      {
-        "dateLabel": "10 Dec",
-        "amount": 0.5
-      },
-      {
-        "dateLabel": "11 Dec",
-        "amount": 0.5
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 98.8,
-      "ofsCr": 182.4,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Monarch Networth Capital Ltd.",
-      "Nirbhay Capital Services Pvt.ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 515.5,
-        "pat": 9.3,
-        "netWorth": 64.3
-      },
-      {
-        "year": "FY25",
-        "revenue": 614.1,
-        "pat": 20.4,
-        "netWorth": 87.0
-      },
-      {
-        "year": "FY26",
-        "revenue": 287.8,
-        "pat": 15.2,
-        "netWorth": 148.9
-      }
-    ],
-    "subscriptionTotal": 2.989,
-    "subscriptionRetail": 2.61,
-    "subscriptionHNI": 5.9,
-    "subscriptionQIB": 1.45,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "KFin Technologies Limited",
-    "registrarUrl": "https://www.kfintech.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-rhp_80600.html",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "36",
     "name": "Shreyas Fabtech",
     "symbol": "SFABTECH",
     "category": "SME",
@@ -2827,7 +2566,7 @@
         "netWorth": 41.0
       }
     ],
-    "subscriptionTotal": 7.699,
+    "subscriptionTotal": 7.6,
     "subscriptionRetail": 5.68,
     "subscriptionHNI": 17.84,
     "subscriptionQIB": 3.52,
@@ -2842,209 +2581,203 @@
     "closeNotified": false
   },
   {
-    "id": "37",
-    "name": "Shree Balajee Tapes & Packaging",
-    "symbol": "SBTAPES",
+    "id": "34",
+    "name": "Gujarat Victory Forging",
+    "symbol": "GUJVICTORY",
+    "category": "Mainboard",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 281.0,
+    "issuePriceMin": 142.0,
+    "issuePriceMax": 152.0,
+    "lotSize": 98,
+    "openDate": "2026-12-07",
+    "closeDate": "2026-12-09",
+    "allotmentDate": "2026-12-10",
+    "listingDate": "2026-12-14",
+    "gmpAmount": 0.5,
+    "gmpPercent": 0.33,
+    "gmpHistory": [
+      {
+        "dateLabel": "05 Dec",
+        "amount": 16.0
+      },
+      {
+        "dateLabel": "07 Dec",
+        "amount": 16.0
+      },
+      {
+        "dateLabel": "08 Dec",
+        "amount": 8.0
+      },
+      {
+        "dateLabel": "09 Dec",
+        "amount": 5.5
+      },
+      {
+        "dateLabel": "10 Dec",
+        "amount": 0.5
+      },
+      {
+        "dateLabel": "11 Dec",
+        "amount": 0.5
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 98.8,
+      "ofsCr": 182.4,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "Monarch Networth Capital Ltd.",
+      "Nirbhay Capital Services Pvt.ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 515.5,
+        "pat": 9.3,
+        "netWorth": 64.3
+      },
+      {
+        "year": "FY25",
+        "revenue": 614.1,
+        "pat": 20.4,
+        "netWorth": 87.0
+      },
+      {
+        "year": "FY26",
+        "revenue": 287.8,
+        "pat": 15.2,
+        "netWorth": 148.9
+      }
+    ],
+    "subscriptionTotal": 2.94,
+    "subscriptionRetail": 2.61,
+    "subscriptionHNI": 5.9,
+    "subscriptionQIB": 1.45,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "KFin Technologies Limited",
+    "registrarUrl": "https://www.kfintech.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-rhp_80600.html",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "35",
+    "name": "Yogiraj Powertech",
+    "symbol": "YOGIRAJ",
     "category": "SME",
     "status": "CLOSED",
     "logoUrl": null,
-    "issueSizeCr": 16.0,
-    "issuePriceMin": 114.0,
-    "issuePriceMax": 114.0,
-    "lotSize": 1200,
-    "openDate": "2026-12-04",
-    "closeDate": "2026-12-08",
-    "allotmentDate": "2026-12-09",
-    "listingDate": "2026-12-11",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
+    "issueSizeCr": 52.0,
+    "issuePriceMin": 81.0,
+    "issuePriceMax": 81.0,
+    "lotSize": 1600,
+    "openDate": "2026-12-07",
+    "closeDate": "2026-12-09",
+    "allotmentDate": "2026-12-10",
+    "listingDate": "2026-12-14",
+    "gmpAmount": 1.0,
+    "gmpPercent": 1.23,
     "gmpHistory": [
       {
-        "dateLabel": "03 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "04 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "05 Dec",
-        "amount": 0.0
+        "amount": 4.0
+      },
+      {
+        "dateLabel": "07 Dec",
+        "amount": 4.0
       },
       {
         "dateLabel": "08 Dec",
-        "amount": 0.0
+        "amount": 15.0
       },
       {
         "dateLabel": "09 Dec",
-        "amount": 0.0
+        "amount": 14.0
       },
       {
         "dateLabel": "10 Dec",
-        "amount": 0.0
+        "amount": 1.0
       },
       {
         "dateLabel": "11 Dec",
-        "amount": 0.0
+        "amount": 1.0
       }
     ],
     "issueStructure": {
-      "freshIssueCr": 0.0,
+      "freshIssueCr": 50.03,
       "ofsCr": 0.0,
       "promoterHoldingPre": null,
       "promoterHoldingPost": null
     },
-    "leadManagers": [],
+    "leadManagers": [
+      "Finshore Management Services Ltd.",
+      "Integrated Registry Management Services Pvt.Ltd.",
+      "Giriraj Stock Broking Pvt.Ltd."
+    ],
     "anchorPortionCr": 0.0,
     "financials": [
       {
         "year": "FY24",
-        "revenue": 8.3,
-        "pat": 0.8,
-        "netWorth": 3.3
+        "revenue": 86.9,
+        "pat": 2.7,
+        "netWorth": 22.6
       },
       {
         "year": "FY25",
-        "revenue": 11.6,
-        "pat": 1.3,
-        "netWorth": 4.0
+        "revenue": 92.4,
+        "pat": 8.1,
+        "netWorth": 30.6
+      },
+      {
+        "year": "FY26",
+        "revenue": 31.8,
+        "pat": 3.1,
+        "netWorth": 45.2
       }
     ],
-    "subscriptionTotal": 2.618,
-    "subscriptionRetail": 4.59,
-    "subscriptionHNI": 0.6,
-    "subscriptionQIB": 21.15,
-    "listingPrice": 114.0,
+    "subscriptionTotal": 1.8,
+    "subscriptionRetail": 2.93,
+    "subscriptionHNI": 0.56,
+    "subscriptionQIB": 0.0,
+    "listingPrice": 0.0,
     "listingGainPercent": 0.0,
-    "registrarName": "Mas Services Limited ",
-    "registrarUrl": "https://www.masserv.com/",
+    "registrarName": "INTEGRATED REGISTRY MANAGEMENT SERVICES PRIVATE LIMITED",
+    "registrarUrl": "https://www.integratedregistry.in/",
     "isAllotmentDone": false,
     "rhpPdfUrl": "",
-    "drhpPdfUrl": "https://assets.upstox.com/ipo/documents/drhp/Draft Abridged Prospectus.pdf",
+    "drhpPdfUrl": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_01042026051242_DP_Yogiraj_NSE_31032026.pdf",
     "openNotified": false,
     "closeNotified": false
   },
   {
-    "id": "38",
-    "name": "TMC Transformers (India)",
-    "symbol": "TMCINDIA",
-    "category": "Mainboard",
+    "id": "36",
+    "name": "Cloud Interiors",
+    "symbol": "CLOUD",
+    "category": "SME",
     "status": "CLOSED",
     "logoUrl": null,
-    "issueSizeCr": 550.0,
-    "issuePriceMin": 611.0,
-    "issuePriceMax": 642.0,
-    "lotSize": 23,
-    "openDate": "2026-12-04",
-    "closeDate": "2026-12-08",
-    "allotmentDate": "2026-12-09",
-    "listingDate": "2026-12-11",
-    "gmpAmount": 14.0,
-    "gmpPercent": 2.18,
-    "gmpHistory": [
-      {
-        "dateLabel": "04 Dec",
-        "amount": 30.0
-      },
-      {
-        "dateLabel": "05 Dec",
-        "amount": 28.0
-      },
-      {
-        "dateLabel": "07 Dec",
-        "amount": 28.0
-      },
-      {
-        "dateLabel": "08 Dec",
-        "amount": 14.0
-      },
-      {
-        "dateLabel": "09 Dec",
-        "amount": 5.0
-      },
-      {
-        "dateLabel": "10 Dec",
-        "amount": 5.0
-      },
-      {
-        "dateLabel": "11 Dec",
-        "amount": 14.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 550.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Anand Rathi Advisors Ltd.",
-      "Intensive Fiscal Services Pvt.Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 248.0,
-        "pat": 15.1,
-        "netWorth": 55.4
-      },
-      {
-        "year": "FY25",
-        "revenue": 273.2,
-        "pat": 46.6,
-        "netWorth": 102.0
-      },
-      {
-        "year": "FY26",
-        "revenue": 151.6,
-        "pat": -6.4,
-        "netWorth": 289.5
-      }
-    ],
-    "subscriptionTotal": 3.58,
-    "subscriptionRetail": 5.35,
-    "subscriptionHNI": 5.33,
-    "subscriptionQIB": 1.98,
-    "listingPrice": 700.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "MUFG Intime India Private Limited ",
-    "registrarUrl": "https://in.mpms.mufg.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://www.sebi.gov.in/filings/public-issues/nov-2026/tmc-transformers-india-limited-rhp_103902.html",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "39",
-    "name": "Travelstack Tech",
-    "symbol": "TRAVELPLUS",
-    "category": "Mainboard",
-    "status": "CLOSED",
-    "logoUrl": null,
-    "issueSizeCr": 662.0,
-    "issuePriceMin": 166.0,
-    "issuePriceMax": 175.0,
-    "lotSize": 85,
-    "openDate": "2026-12-04",
-    "closeDate": "2026-12-08",
-    "allotmentDate": "2026-12-09",
-    "listingDate": "2026-12-11",
+    "issueSizeCr": 43.0,
+    "issuePriceMin": 64.0,
+    "issuePriceMax": 66.0,
+    "lotSize": 2000,
+    "openDate": "2026-12-07",
+    "closeDate": "2026-12-09",
+    "allotmentDate": "2026-12-10",
+    "listingDate": "2026-12-14",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "04 Dec",
-        "amount": 2.5
-      },
-      {
         "dateLabel": "05 Dec",
-        "amount": 2.5
-      },
-      {
-        "dateLabel": "07 Dec",
-        "amount": 2.5
+        "amount": 0.0
       },
       {
         "dateLabel": "08 Dec",
@@ -3052,7 +2785,7 @@
       },
       {
         "dateLabel": "09 Dec",
-        "amount": 0.0
+        "amount": 5.0
       },
       {
         "dateLabel": "10 Dec",
@@ -3064,53 +2797,52 @@
       }
     ],
     "issueStructure": {
-      "freshIssueCr": 200.0,
-      "ofsCr": 462.65,
+      "freshIssueCr": 34.28,
+      "ofsCr": 6.6,
       "promoterHoldingPre": null,
       "promoterHoldingPost": null
     },
     "leadManagers": [
-      "Motilal Oswal Investment Advisors Ltd.",
-      "IIFL Capital Services Ltd.",
-      "Nuvama Wealth Management Ltd."
+      "Axial Capital Pvt.Ltd.",
+      "Giriraj Stock Broking Pvt.Ltd."
     ],
     "anchorPortionCr": 0.0,
     "financials": [
       {
         "year": "FY24",
-        "revenue": 559.1,
-        "pat": -114.1,
-        "netWorth": -572.8
+        "revenue": 28.3,
+        "pat": 1.1,
+        "netWorth": 3.0
       },
       {
         "year": "FY25",
-        "revenue": 725.2,
-        "pat": -6.3,
-        "netWorth": 130.7
+        "revenue": 33.0,
+        "pat": 3.3,
+        "netWorth": 6.3
       },
       {
         "year": "FY26",
-        "revenue": 236.1,
-        "pat": 3.0,
-        "netWorth": 198.2
+        "revenue": 13.4,
+        "pat": 2.3,
+        "netWorth": 23.9
       }
     ],
-    "subscriptionTotal": 0.968,
-    "subscriptionRetail": 0.81,
-    "subscriptionHNI": 0.12,
-    "subscriptionQIB": 1.42,
-    "listingPrice": 173.9,
+    "subscriptionTotal": 21.17,
+    "subscriptionRetail": 2.4,
+    "subscriptionHNI": 77.01,
+    "subscriptionQIB": 11.65,
+    "listingPrice": 0.0,
     "listingGainPercent": 0.0,
-    "registrarName": "MUFG Intime India Private Limited ",
-    "registrarUrl": "https://in.mpms.mufg.com/",
+    "registrarName": "BIGSHARE SERVICE PRIVATE LIMITED",
+    "registrarUrl": "https://www.bigshareonline.com/",
     "isAllotmentDone": false,
-    "rhpPdfUrl": "https://www.sebi.gov.in/filings/public-issues/nov-2026/travelstack-tech-limited-rhp_103325.html",
+    "rhpPdfUrl": "https://cloudinteriors.in/Offer%20Documents/RHP_Cloud_01.12.2026.pdf",
     "drhpPdfUrl": "",
     "openNotified": false,
     "closeNotified": false
   },
   {
-    "id": "40",
+    "id": "37",
     "name": "Integris Medtech",
     "symbol": "INTEGRIS",
     "category": "Mainboard",
@@ -3189,7 +2921,7 @@
         "netWorth": 3890.0
       }
     ],
-    "subscriptionTotal": 1.978,
+    "subscriptionTotal": 1.91,
     "subscriptionRetail": 2.0,
     "subscriptionHNI": 2.85,
     "subscriptionQIB": 1.52,
@@ -3200,6 +2932,274 @@
     "isAllotmentDone": false,
     "rhpPdfUrl": "https://www.sebi.gov.in/filings/public-issues/nov-2026/integris-medtech-limited-rhp_98912.html",
     "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "38",
+    "name": "Travelstack Tech",
+    "symbol": "TRAVELPLUS",
+    "category": "Mainboard",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 662.0,
+    "issuePriceMin": 166.0,
+    "issuePriceMax": 175.0,
+    "lotSize": 85,
+    "openDate": "2026-12-04",
+    "closeDate": "2026-12-08",
+    "allotmentDate": "2026-12-09",
+    "listingDate": "2026-12-11",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "04 Dec",
+        "amount": 2.5
+      },
+      {
+        "dateLabel": "05 Dec",
+        "amount": 2.5
+      },
+      {
+        "dateLabel": "07 Dec",
+        "amount": 2.5
+      },
+      {
+        "dateLabel": "08 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "09 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "10 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "11 Dec",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 200.0,
+      "ofsCr": 462.65,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "Motilal Oswal Investment Advisors Ltd.",
+      "IIFL Capital Services Ltd.",
+      "Nuvama Wealth Management Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 559.1,
+        "pat": -114.1,
+        "netWorth": -572.8
+      },
+      {
+        "year": "FY25",
+        "revenue": 725.2,
+        "pat": -6.3,
+        "netWorth": 130.7
+      },
+      {
+        "year": "FY26",
+        "revenue": 236.1,
+        "pat": 3.0,
+        "netWorth": 198.2
+      }
+    ],
+    "subscriptionTotal": 0.95,
+    "subscriptionRetail": 0.81,
+    "subscriptionHNI": 0.12,
+    "subscriptionQIB": 1.42,
+    "listingPrice": 173.9,
+    "listingGainPercent": 0.0,
+    "registrarName": "MUFG Intime India Private Limited ",
+    "registrarUrl": "https://in.mpms.mufg.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://www.sebi.gov.in/filings/public-issues/nov-2026/travelstack-tech-limited-rhp_103325.html",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "39",
+    "name": "TMC Transformers (India)",
+    "symbol": "TMCINDIA",
+    "category": "Mainboard",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 550.0,
+    "issuePriceMin": 611.0,
+    "issuePriceMax": 642.0,
+    "lotSize": 23,
+    "openDate": "2026-12-04",
+    "closeDate": "2026-12-08",
+    "allotmentDate": "2026-12-09",
+    "listingDate": "2026-12-11",
+    "gmpAmount": 14.0,
+    "gmpPercent": 2.18,
+    "gmpHistory": [
+      {
+        "dateLabel": "04 Dec",
+        "amount": 30.0
+      },
+      {
+        "dateLabel": "05 Dec",
+        "amount": 28.0
+      },
+      {
+        "dateLabel": "07 Dec",
+        "amount": 28.0
+      },
+      {
+        "dateLabel": "08 Dec",
+        "amount": 14.0
+      },
+      {
+        "dateLabel": "09 Dec",
+        "amount": 5.0
+      },
+      {
+        "dateLabel": "10 Dec",
+        "amount": 5.0
+      },
+      {
+        "dateLabel": "11 Dec",
+        "amount": 14.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 550.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "Anand Rathi Advisors Ltd.",
+      "Intensive Fiscal Services Pvt.Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 248.0,
+        "pat": 15.1,
+        "netWorth": 55.4
+      },
+      {
+        "year": "FY25",
+        "revenue": 273.2,
+        "pat": 46.6,
+        "netWorth": 102.0
+      },
+      {
+        "year": "FY26",
+        "revenue": 151.6,
+        "pat": -6.4,
+        "netWorth": 289.5
+      }
+    ],
+    "subscriptionTotal": 3.25,
+    "subscriptionRetail": 5.35,
+    "subscriptionHNI": 5.33,
+    "subscriptionQIB": 1.98,
+    "listingPrice": 700.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "MUFG Intime India Private Limited ",
+    "registrarUrl": "https://in.mpms.mufg.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://www.sebi.gov.in/filings/public-issues/nov-2026/tmc-transformers-india-limited-rhp_103902.html",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "40",
+    "name": "Shree Balajee Tapes & Packaging",
+    "symbol": "SBTAPES",
+    "category": "SME",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 16.0,
+    "issuePriceMin": 114.0,
+    "issuePriceMax": 114.0,
+    "lotSize": 1200,
+    "openDate": "2026-12-04",
+    "closeDate": "2026-12-08",
+    "allotmentDate": "2026-12-09",
+    "listingDate": "2026-12-11",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "03 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "04 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "05 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "08 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "09 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "10 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "11 Dec",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 8.3,
+        "pat": 0.8,
+        "netWorth": 3.3
+      },
+      {
+        "year": "FY25",
+        "revenue": 11.6,
+        "pat": 1.3,
+        "netWorth": 4.0
+      }
+    ],
+    "subscriptionTotal": 2.63,
+    "subscriptionRetail": 4.59,
+    "subscriptionHNI": 0.6,
+    "subscriptionQIB": 21.15,
+    "listingPrice": 114.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "Mas Services Limited ",
+    "registrarUrl": "https://www.masserv.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "",
+    "drhpPdfUrl": "https://assets.upstox.com/ipo/documents/drhp/Draft Abridged Prospectus.pdf",
     "openNotified": false,
     "closeNotified": false
   },
@@ -3282,7 +3282,7 @@
         "netWorth": 0.0
       }
     ],
-    "subscriptionTotal": 85.967,
+    "subscriptionTotal": 81.61,
     "subscriptionRetail": 8.31,
     "subscriptionHNI": 66.15,
     "subscriptionQIB": 237.95,
@@ -3371,7 +3371,7 @@
         "netWorth": 15.7
       }
     ],
-    "subscriptionTotal": 9.657,
+    "subscriptionTotal": 9.52,
     "subscriptionRetail": 8.82,
     "subscriptionHNI": 19.01,
     "subscriptionQIB": 3.57,
@@ -3460,7 +3460,7 @@
         "netWorth": 119.3
       }
     ],
-    "subscriptionTotal": 139.824,
+    "subscriptionTotal": 138.53,
     "subscriptionRetail": 87.35,
     "subscriptionHNI": 270.71,
     "subscriptionQIB": 133.27,
@@ -3552,7 +3552,7 @@
         "netWorth": 570.5
       }
     ],
-    "subscriptionTotal": 0.74,
+    "subscriptionTotal": 0.66,
     "subscriptionRetail": 0.3,
     "subscriptionHNI": 0.33,
     "subscriptionQIB": 1.69,
@@ -3643,7 +3643,7 @@
         "netWorth": 134.1
       }
     ],
-    "subscriptionTotal": 218.263,
+    "subscriptionTotal": 126.93,
     "subscriptionRetail": 115.63,
     "subscriptionHNI": 527.15,
     "subscriptionQIB": 166.19,
@@ -3735,7 +3735,7 @@
         "netWorth": 48.0
       }
     ],
-    "subscriptionTotal": 2.618,
+    "subscriptionTotal": 28.39,
     "subscriptionRetail": 4.59,
     "subscriptionHNI": 0.6,
     "subscriptionQIB": 21.15,
@@ -3824,7 +3824,7 @@
         "netWorth": 16.1
       }
     ],
-    "subscriptionTotal": 1.81,
+    "subscriptionTotal": 1.85,
     "subscriptionRetail": 2.42,
     "subscriptionHNI": 1.19,
     "subscriptionQIB": 0.0,
@@ -3894,7 +3894,7 @@
     "leadManagers": [],
     "anchorPortionCr": 0.0,
     "financials": [],
-    "subscriptionTotal": 3.13,
+    "subscriptionTotal": 3.04,
     "subscriptionRetail": 7.31,
     "subscriptionHNI": 2.98,
     "subscriptionQIB": 1.77,
@@ -3987,7 +3987,7 @@
         "netWorth": 28.5
       }
     ],
-    "subscriptionTotal": 1.6927,
+    "subscriptionTotal": 1.74,
     "subscriptionRetail": 2.35,
     "subscriptionHNI": 0.97,
     "subscriptionQIB": 4.27,
@@ -4082,7 +4082,7 @@
         "netWorth": 22399.8
       }
     ],
-    "subscriptionTotal": 1.5223,
+    "subscriptionTotal": 1.51,
     "subscriptionRetail": 0.48,
     "subscriptionHNI": 0.66,
     "subscriptionQIB": 4.95,
@@ -4173,7 +4173,7 @@
         "netWorth": 93.2
       }
     ],
-    "subscriptionTotal": 150.4823,
+    "subscriptionTotal": 149.76,
     "subscriptionRetail": 108.71,
     "subscriptionHNI": 233.67,
     "subscriptionQIB": 161.11,
@@ -4266,7 +4266,7 @@
         "netWorth": 0.0
       }
     ],
-    "subscriptionTotal": 17.682,
+    "subscriptionTotal": 16.8,
     "subscriptionRetail": 9.71,
     "subscriptionHNI": 39.16,
     "subscriptionQIB": 15.81,
@@ -4358,7 +4358,7 @@
         "netWorth": 22.2
       }
     ],
-    "subscriptionTotal": 12.795,
+    "subscriptionTotal": 12.72,
     "subscriptionRetail": 5.22,
     "subscriptionHNI": 49.94,
     "subscriptionQIB": 66.72,
