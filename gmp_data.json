@@ -84,14 +84,14 @@
     "gmp": 0.05,
     "last_updated": "16 Dec"
   },
-  "lalbabaengineeringc": {
-    "name": "Lalbaba Engineering IPO C",
-    "gmp": 91.0,
+  "lalbabaengineeringcallotted": {
+    "name": "Lalbaba Engineering IPO C Allotted",
+    "gmp": 97.0,
     "last_updated": "16 Dec"
   },
-  "socialworthtechnologiesc": {
-    "name": "Social Worth Technologies IPO C",
-    "gmp": 1.0,
+  "socialworthtechnologiescallotted": {
+    "name": "Social Worth Technologies IPO C Allotted",
+    "gmp": 1.5,
     "last_updated": "16 Dec"
   },
   "incredholdingscallotted": {
