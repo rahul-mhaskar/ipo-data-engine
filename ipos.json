@@ -292,7 +292,7 @@
         "netWorth": 54.8
       }
     ],
-    "subscriptionTotal": 1.4315,
+    "subscriptionTotal": 1.47,
     "subscriptionRetail": 0.09,
     "subscriptionHNI": 0.46,
     "subscriptionQIB": 4.5,
@@ -368,7 +368,7 @@
         "netWorth": 44.1
       }
     ],
-    "subscriptionTotal": 0.3515,
+    "subscriptionTotal": 0.38,
     "subscriptionRetail": 0.08,
     "subscriptionHNI": 0.95,
     "subscriptionQIB": 3.76,
@@ -444,7 +444,7 @@
         "netWorth": 12.2
       }
     ],
-    "subscriptionTotal": 1.1215,
+    "subscriptionTotal": 1.3,
     "subscriptionRetail": 0.78,
     "subscriptionHNI": 1.45,
     "subscriptionQIB": 0.0,
@@ -520,7 +520,7 @@
         "netWorth": 17.4
       }
     ],
-    "subscriptionTotal": 0.6815,
+    "subscriptionTotal": 0.68,
     "subscriptionRetail": 0.14,
     "subscriptionHNI": 1.13,
     "subscriptionQIB": 1.06,
@@ -2159,7 +2159,7 @@
     "leadManagers": [],
     "anchorPortionCr": 0.0,
     "financials": [],
-    "subscriptionTotal": 1.8915,
+    "subscriptionTotal": 1.73,
     "subscriptionRetail": 2.88,
     "subscriptionHNI": 1.58,
     "subscriptionQIB": 1.71,
@@ -2239,7 +2239,7 @@
         "netWorth": 42.6
       }
     ],
-    "subscriptionTotal": 2.1815,
+    "subscriptionTotal": 2.23,
     "subscriptionRetail": 2.18,
     "subscriptionHNI": 2.12,
     "subscriptionQIB": 3.88,
@@ -2328,7 +2328,7 @@
         "netWorth": 222.0
       }
     ],
-    "subscriptionTotal": 132.6415,
+    "subscriptionTotal": 132.15,
     "subscriptionRetail": 82.54,
     "subscriptionHNI": 146.42,
     "subscriptionQIB": 143.64,
@@ -2418,7 +2418,7 @@
         "netWorth": 2524.0
       }
     ],
-    "subscriptionTotal": 2.8514,
+    "subscriptionTotal": 2.76,
     "subscriptionRetail": 0.61,
     "subscriptionHNI": 2.15,
     "subscriptionQIB": 7.3,
@@ -2507,7 +2507,7 @@
         "netWorth": 253.1
       }
     ],
-    "subscriptionTotal": 66.1614,
+    "subscriptionTotal": 62.36,
     "subscriptionRetail": 16.92,
     "subscriptionHNI": 70.77,
     "subscriptionQIB": 148.87,
@@ -2523,280 +2523,6 @@
   },
   {
     "id": "33",
-    "name": "Aditya Creative Ornaments",
-    "symbol": "ACOL",
-    "category": "SME",
-    "status": "CLOSED",
-    "logoUrl": null,
-    "issueSizeCr": 55.0,
-    "issuePriceMin": 101.0,
-    "issuePriceMax": 106.0,
-    "lotSize": 1200,
-    "openDate": "2026-12-09",
-    "closeDate": "2026-12-11",
-    "allotmentDate": "2026-12-14",
-    "listingDate": "2026-12-16",
-    "gmpAmount": 0.5,
-    "gmpPercent": 0.47,
-    "gmpHistory": [
-      {
-        "dateLabel": "08 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "09 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "10 Dec",
-        "amount": 2.0
-      },
-      {
-        "dateLabel": "11 Dec",
-        "amount": 2.0
-      },
-      {
-        "dateLabel": "12 Dec",
-        "amount": 0.5
-      },
-      {
-        "dateLabel": "15 Dec",
-        "amount": 0.5
-      },
-      {
-        "dateLabel": "16 Dec",
-        "amount": 0.5
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 52.28,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "SVK Finvalue Advisors Pvt.Ltd.",
-      "Integrated Registry Management Services Pvt.Ltd.",
-      "SKSE Securities Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 58.0,
-        "pat": 2.5,
-        "netWorth": 5.4
-      },
-      {
-        "year": "FY25",
-        "revenue": 70.6,
-        "pat": 8.0,
-        "netWorth": 17.6
-      },
-      {
-        "year": "FY26",
-        "revenue": 101.8,
-        "pat": 8.6,
-        "netWorth": 38.8
-      }
-    ],
-    "subscriptionTotal": 1.4311,
-    "subscriptionRetail": 0.84,
-    "subscriptionHNI": 1.39,
-    "subscriptionQIB": 5.61,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "Integrated Registry Management Services Private Limited ",
-    "registrarUrl": "https://www.integratedregistry.in/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://www.svkfinvalue.com/wp-content/uploads/2026/08/Red_Herring_Prospectus.pdf",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "34",
-    "name": "Sobo Films Holdings",
-    "symbol": "SOBO",
-    "category": "SME",
-    "status": "CLOSED",
-    "logoUrl": null,
-    "issueSizeCr": 27.0,
-    "issuePriceMin": 81.0,
-    "issuePriceMax": 81.0,
-    "lotSize": 1600,
-    "openDate": "2026-12-09",
-    "closeDate": "2026-12-11",
-    "allotmentDate": "2026-12-14",
-    "listingDate": "2026-12-16",
-    "gmpAmount": 1.0,
-    "gmpPercent": 1.23,
-    "gmpHistory": [
-      {
-        "dateLabel": "08 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "09 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "10 Dec",
-        "amount": 7.0
-      },
-      {
-        "dateLabel": "11 Dec",
-        "amount": 11.0
-      },
-      {
-        "dateLabel": "12 Dec",
-        "amount": 1.0
-      },
-      {
-        "dateLabel": "15 Dec",
-        "amount": 1.0
-      },
-      {
-        "dateLabel": "16 Dec",
-        "amount": 1.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 26.39,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Comfort Securities Ltd.",
-      "Giriraj Stock Broking Pvt.Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY25",
-        "revenue": 68.8,
-        "pat": 4.3,
-        "netWorth": 13.8
-      },
-      {
-        "year": "FY26",
-        "revenue": 21.5,
-        "pat": 1.9,
-        "netWorth": 17.6
-      }
-    ],
-    "subscriptionTotal": 1.4411,
-    "subscriptionRetail": 2.54,
-    "subscriptionHNI": 0.34,
-    "subscriptionQIB": 0.0,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "BIGSHARE SERVICES PRIVATE LIMITED",
-    "registrarUrl": "https://www.bigshareonline.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "",
-    "drhpPdfUrl": "https://www.bsesme.com/download/364960/SME_IPO%20InPrinciple/DP_SHFL_20250930175629.pdf",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "35",
-    "name": "InCred Holdings",
-    "symbol": "INCRDFIN",
-    "category": "Mainboard",
-    "status": "CLOSED",
-    "logoUrl": null,
-    "issueSizeCr": 1494.0,
-    "issuePriceMin": 123.0,
-    "issuePriceMax": 130.0,
-    "lotSize": 115,
-    "openDate": "2026-12-09",
-    "closeDate": "2026-12-11",
-    "allotmentDate": "2026-12-14",
-    "listingDate": "2026-12-16",
-    "gmpAmount": 3.0,
-    "gmpPercent": -2.31,
-    "gmpHistory": [
-      {
-        "dateLabel": "08 Dec",
-        "amount": 2.5
-      },
-      {
-        "dateLabel": "09 Dec",
-        "amount": 2.0
-      },
-      {
-        "dateLabel": "10 Dec",
-        "amount": 2.0
-      },
-      {
-        "dateLabel": "11 Dec",
-        "amount": 1.25
-      },
-      {
-        "dateLabel": "12 Dec",
-        "amount": 0.85
-      },
-      {
-        "dateLabel": "15 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "16 Dec",
-        "amount": 3.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 750.0,
-      "ofsCr": 744.05,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "IIFL Capital Services Ltd.",
-      "InCred Capital Wealth Portfolio Managers Pvt.Ltd.",
-      "Kotak Mahindra Capital Co.Ltd.",
-      "Nomura Financial Advisory & Securities (India) Pvt.Ltd.",
-      "UBS Securities India Pvt.Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 1296.1,
-        "pat": 309.0,
-        "netWorth": 3386.8
-      },
-      {
-        "year": "FY25",
-        "revenue": 1893.8,
-        "pat": 373.1,
-        "netWorth": 3803.3
-      },
-      {
-        "year": "FY26",
-        "revenue": 1613.0,
-        "pat": 320.5,
-        "netWorth": 4706.0
-      }
-    ],
-    "subscriptionTotal": 4.511,
-    "subscriptionRetail": 0.91,
-    "subscriptionHNI": 1.82,
-    "subscriptionQIB": 13.05,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "MUFG Intime India Private Limited",
-    "registrarUrl": "https://in.mpms.mufg.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://www.incredholdings.com/doc/Investor%20Relation/Others/InCred%20Holdings%20Limited%20-%20Red%20Herring%20Prospectus.pdf",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "36",
     "name": "Veritas Finance",
     "symbol": "VERITASFIN",
     "category": "Mainboard",
@@ -2875,16 +2601,290 @@
         "netWorth": 3336.7
       }
     ],
-    "subscriptionTotal": 1.111,
+    "subscriptionTotal": 1.05,
     "subscriptionRetail": 0.17,
     "subscriptionHNI": 0.55,
     "subscriptionQIB": 3.13,
-    "listingPrice": 0.0,
+    "listingPrice": 325.0,
     "listingGainPercent": 0.0,
     "registrarName": "KFin Technologies Limited",
     "registrarUrl": "https://www.kfintech.com/",
     "isAllotmentDone": false,
     "rhpPdfUrl": "https://www.veritasfin.in/rhp/Project%20Phoenix%20-%20RHP%20(Filing%20version)%20(revised%20signed)%20December%203,%202026.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "34",
+    "name": "InCred Holdings",
+    "symbol": "INCRDFIN",
+    "category": "Mainboard",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 1494.0,
+    "issuePriceMin": 123.0,
+    "issuePriceMax": 130.0,
+    "lotSize": 115,
+    "openDate": "2026-12-09",
+    "closeDate": "2026-12-11",
+    "allotmentDate": "2026-12-14",
+    "listingDate": "2026-12-16",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "08 Dec",
+        "amount": 2.5
+      },
+      {
+        "dateLabel": "09 Dec",
+        "amount": 2.0
+      },
+      {
+        "dateLabel": "10 Dec",
+        "amount": 2.0
+      },
+      {
+        "dateLabel": "11 Dec",
+        "amount": 1.25
+      },
+      {
+        "dateLabel": "12 Dec",
+        "amount": 0.85
+      },
+      {
+        "dateLabel": "15 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "16 Dec",
+        "amount": 3.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 750.0,
+      "ofsCr": 744.05,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "IIFL Capital Services Ltd.",
+      "InCred Capital Wealth Portfolio Managers Pvt.Ltd.",
+      "Kotak Mahindra Capital Co.Ltd.",
+      "Nomura Financial Advisory & Securities (India) Pvt.Ltd.",
+      "UBS Securities India Pvt.Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 1296.1,
+        "pat": 309.0,
+        "netWorth": 3386.8
+      },
+      {
+        "year": "FY25",
+        "revenue": 1893.8,
+        "pat": 373.1,
+        "netWorth": 3803.3
+      },
+      {
+        "year": "FY26",
+        "revenue": 1613.0,
+        "pat": 320.5,
+        "netWorth": 4706.0
+      }
+    ],
+    "subscriptionTotal": 4.34,
+    "subscriptionRetail": 0.91,
+    "subscriptionHNI": 1.82,
+    "subscriptionQIB": 13.05,
+    "listingPrice": 129.8,
+    "listingGainPercent": 0.0,
+    "registrarName": "MUFG Intime India Private Limited",
+    "registrarUrl": "https://in.mpms.mufg.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://www.incredholdings.com/doc/Investor%20Relation/Others/InCred%20Holdings%20Limited%20-%20Red%20Herring%20Prospectus.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "35",
+    "name": "Sobo Films Holdings",
+    "symbol": "SOBO",
+    "category": "SME",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 27.0,
+    "issuePriceMin": 81.0,
+    "issuePriceMax": 81.0,
+    "lotSize": 1600,
+    "openDate": "2026-12-09",
+    "closeDate": "2026-12-11",
+    "allotmentDate": "2026-12-14",
+    "listingDate": "2026-12-16",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "08 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "09 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "10 Dec",
+        "amount": 7.0
+      },
+      {
+        "dateLabel": "11 Dec",
+        "amount": 11.0
+      },
+      {
+        "dateLabel": "12 Dec",
+        "amount": 1.0
+      },
+      {
+        "dateLabel": "15 Dec",
+        "amount": 1.0
+      },
+      {
+        "dateLabel": "16 Dec",
+        "amount": 1.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 26.39,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "Comfort Securities Ltd.",
+      "Giriraj Stock Broking Pvt.Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY25",
+        "revenue": 68.8,
+        "pat": 4.3,
+        "netWorth": 13.8
+      },
+      {
+        "year": "FY26",
+        "revenue": 21.5,
+        "pat": 1.9,
+        "netWorth": 17.6
+      }
+    ],
+    "subscriptionTotal": 1.48,
+    "subscriptionRetail": 2.54,
+    "subscriptionHNI": 0.34,
+    "subscriptionQIB": 0.0,
+    "listingPrice": 79.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "registrarUrl": "https://www.bigshareonline.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "",
+    "drhpPdfUrl": "https://www.bsesme.com/download/364960/SME_IPO%20InPrinciple/DP_SHFL_20250930175629.pdf",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "36",
+    "name": "Aditya Creative Ornaments",
+    "symbol": "ACOL",
+    "category": "SME",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 55.0,
+    "issuePriceMin": 101.0,
+    "issuePriceMax": 106.0,
+    "lotSize": 1200,
+    "openDate": "2026-12-09",
+    "closeDate": "2026-12-11",
+    "allotmentDate": "2026-12-14",
+    "listingDate": "2026-12-16",
+    "gmpAmount": 0.5,
+    "gmpPercent": 0.47,
+    "gmpHistory": [
+      {
+        "dateLabel": "08 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "09 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "10 Dec",
+        "amount": 2.0
+      },
+      {
+        "dateLabel": "11 Dec",
+        "amount": 2.0
+      },
+      {
+        "dateLabel": "12 Dec",
+        "amount": 0.5
+      },
+      {
+        "dateLabel": "15 Dec",
+        "amount": 0.5
+      },
+      {
+        "dateLabel": "16 Dec",
+        "amount": 0.5
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 52.28,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "SVK Finvalue Advisors Pvt.Ltd.",
+      "Integrated Registry Management Services Pvt.Ltd.",
+      "SKSE Securities Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 58.0,
+        "pat": 2.5,
+        "netWorth": 5.4
+      },
+      {
+        "year": "FY25",
+        "revenue": 70.6,
+        "pat": 8.0,
+        "netWorth": 17.6
+      },
+      {
+        "year": "FY26",
+        "revenue": 101.8,
+        "pat": 8.6,
+        "netWorth": 38.8
+      }
+    ],
+    "subscriptionTotal": 1.48,
+    "subscriptionRetail": 0.84,
+    "subscriptionHNI": 1.39,
+    "subscriptionQIB": 5.61,
+    "listingPrice": 105.9,
+    "listingGainPercent": 0.0,
+    "registrarName": "Integrated Registry Management Services Private Limited ",
+    "registrarUrl": "https://www.integratedregistry.in/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://www.svkfinvalue.com/wp-content/uploads/2026/08/Red_Herring_Prospectus.pdf",
     "drhpPdfUrl": "",
     "openNotified": false,
     "closeNotified": false
@@ -2967,7 +2967,7 @@
         "netWorth": 25.8
       }
     ],
-    "subscriptionTotal": 3.791,
+    "subscriptionTotal": 3.83,
     "subscriptionRetail": 3.45,
     "subscriptionHNI": 7.16,
     "subscriptionQIB": 1.8,
@@ -3060,7 +3060,7 @@
         "netWorth": 176.8
       }
     ],
-    "subscriptionTotal": 1.061,
+    "subscriptionTotal": 0.99,
     "subscriptionRetail": 0.34,
     "subscriptionHNI": 0.31,
     "subscriptionQIB": 2.87,
@@ -3130,7 +3130,7 @@
     "leadManagers": [],
     "anchorPortionCr": 0.0,
     "financials": [],
-    "subscriptionTotal": 83.031,
+    "subscriptionTotal": 81.75,
     "subscriptionRetail": 35.41,
     "subscriptionHNI": 227.9,
     "subscriptionQIB": 65.14,
@@ -3222,7 +3222,7 @@
         "netWorth": 41.0
       }
     ],
-    "subscriptionTotal": 7.699,
+    "subscriptionTotal": 7.6,
     "subscriptionRetail": 5.68,
     "subscriptionHNI": 17.84,
     "subscriptionQIB": 3.52,
@@ -3314,7 +3314,7 @@
         "netWorth": 148.9
       }
     ],
-    "subscriptionTotal": 2.989,
+    "subscriptionTotal": 2.94,
     "subscriptionRetail": 2.61,
     "subscriptionHNI": 5.9,
     "subscriptionQIB": 1.45,
@@ -3407,7 +3407,7 @@
         "netWorth": 45.2
       }
     ],
-    "subscriptionTotal": 1.759,
+    "subscriptionTotal": 1.8,
     "subscriptionRetail": 2.93,
     "subscriptionHNI": 0.56,
     "subscriptionQIB": 0.0,
@@ -3499,7 +3499,7 @@
         "netWorth": 23.9
       }
     ],
-    "subscriptionTotal": 21.149,
+    "subscriptionTotal": 21.17,
     "subscriptionRetail": 2.4,
     "subscriptionHNI": 77.01,
     "subscriptionQIB": 11.65,
@@ -3593,7 +3593,7 @@
         "netWorth": 3890.0
       }
     ],
-    "subscriptionTotal": 1.978,
+    "subscriptionTotal": 1.91,
     "subscriptionRetail": 2.0,
     "subscriptionHNI": 2.85,
     "subscriptionQIB": 1.52,
@@ -3686,7 +3686,7 @@
         "netWorth": 198.2
       }
     ],
-    "subscriptionTotal": 0.968,
+    "subscriptionTotal": 0.95,
     "subscriptionRetail": 0.81,
     "subscriptionHNI": 0.12,
     "subscriptionQIB": 1.42,
@@ -3778,7 +3778,7 @@
         "netWorth": 289.5
       }
     ],
-    "subscriptionTotal": 3.58,
+    "subscriptionTotal": 3.25,
     "subscriptionRetail": 5.35,
     "subscriptionHNI": 5.33,
     "subscriptionQIB": 1.98,
@@ -3861,7 +3861,7 @@
         "netWorth": 4.0
       }
     ],
-    "subscriptionTotal": 2.618,
+    "subscriptionTotal": 2.63,
     "subscriptionRetail": 4.59,
     "subscriptionHNI": 0.6,
     "subscriptionQIB": 21.15,
@@ -3954,7 +3954,7 @@
         "netWorth": 0.0
       }
     ],
-    "subscriptionTotal": 85.967,
+    "subscriptionTotal": 81.61,
     "subscriptionRetail": 8.31,
     "subscriptionHNI": 66.15,
     "subscriptionQIB": 237.95,
@@ -4043,7 +4043,7 @@
         "netWorth": 15.7
       }
     ],
-    "subscriptionTotal": 9.657,
+    "subscriptionTotal": 9.52,
     "subscriptionRetail": 8.82,
     "subscriptionHNI": 19.01,
     "subscriptionQIB": 3.57,
@@ -4132,7 +4132,7 @@
         "netWorth": 119.3
       }
     ],
-    "subscriptionTotal": 139.824,
+    "subscriptionTotal": 138.53,
     "subscriptionRetail": 87.35,
     "subscriptionHNI": 270.71,
     "subscriptionQIB": 133.27,
@@ -4224,7 +4224,7 @@
         "netWorth": 570.5
       }
     ],
-    "subscriptionTotal": 0.74,
+    "subscriptionTotal": 0.66,
     "subscriptionRetail": 0.3,
     "subscriptionHNI": 0.33,
     "subscriptionQIB": 1.69,
@@ -4315,7 +4315,7 @@
         "netWorth": 134.1
       }
     ],
-    "subscriptionTotal": 218.263,
+    "subscriptionTotal": 126.93,
     "subscriptionRetail": 115.63,
     "subscriptionHNI": 527.15,
     "subscriptionQIB": 166.19,
@@ -5570,7 +5570,7 @@
     "allotmentDate": "To Be Updated",
     "listingDate": "To Be Updated",
     "gmpAmount": 57.0,
-    "gmpPercent": 44.88,
+    "gmpPercent": 0.0,
     "gmpHistory": [
       {
         "dateLabel": "08 Dec",
