@@ -194,6 +194,16 @@
     "gmp": 550.0,
     "last_updated": "17 Dec"
   },
+  "anjalilabtech": {
+    "name": "Anjali Labtech",
+    "gmp": 303.0,
+    "last_updated": "17 Dec"
+  },
+  "aparadvertisers": {
+    "name": "Apar Advertisers",
+    "gmp": 0.0,
+    "last_updated": "17 Dec"
+  },
   "applcontainers": {
     "name": "Appl Containers",
     "gmp": 26.0,
@@ -249,14 +259,9 @@
     "gmp": 0.0,
     "last_updated": "17 Dec"
   },
-  "aparadvertisers": {
-    "name": "Apar Advertisers",
+  "ndrinvittrust": {
+    "name": "NDR InvIT Trust",
     "gmp": 0.0,
-    "last_updated": "17 Dec"
-  },
-  "anjalilabtech": {
-    "name": "Anjali Labtech",
-    "gmp": 303.0,
     "last_updated": "17 Dec"
   },
   "parleproducts": {
@@ -349,19 +354,24 @@
     "gmp": 0.0,
     "last_updated": "17 Dec"
   },
+  "navitechnologies": {
+    "name": "Navi Technologies",
+    "gmp": 7.0,
+    "last_updated": "17 Dec"
+  },
   "oravelstaysoyo": {
     "name": "Oravel Stays (OYO)",
     "gmp": 0.0,
     "last_updated": "17 Dec"
   },
-  "atombergtechnologies": {
-    "name": "Atomberg Technologies",
-    "gmp": 49.0,
-    "last_updated": "17 Dec"
-  },
   "govindahnutrition": {
     "name": "Govindah Nutrition",
     "gmp": 1.0,
+    "last_updated": "17 Dec"
+  },
+  "atombergtechnologies": {
+    "name": "Atomberg Technologies",
+    "gmp": 49.0,
     "last_updated": "17 Dec"
   },
   "lalbabaengineering": {
@@ -527,11 +537,6 @@
   "hgsindia": {
     "name": "HGS (India)",
     "gmp": 27.0,
-    "last_updated": "17 Dec"
-  },
-  "navitechnologies": {
-    "name": "Navi Technologies",
-    "gmp": 7.0,
     "last_updated": "17 Dec"
   },
   "wellnessforevermedicare": {
