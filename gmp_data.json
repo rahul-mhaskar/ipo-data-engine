@@ -1,12 +1,17 @@
 {
-  "sagardefenceengineeringu": {
-    "name": "Sagar Defence Engineering IPO U",
-    "gmp": 27.0,
+  "maharajapolyfabu": {
+    "name": "Maharaja Polyfab BSE SME U",
+    "gmp": 47.47,
     "last_updated": "17 Dec"
   },
-  "translinetechnologiesu": {
-    "name": "Transline Technologies IPO U",
-    "gmp": 7.0,
+  "krishnabuildspaceu": {
+    "name": "Krishna Buildspace IPO U",
+    "gmp": 134.64,
+    "last_updated": "17 Dec"
+  },
+  "sagardefenceengineeringu": {
+    "name": "Sagar Defence Engineering IPO U",
+    "gmp": 3409.29,
     "last_updated": "17 Dec"
   },
   "supreetchemicalsu": {
@@ -14,19 +19,14 @@
     "gmp": 400.0,
     "last_updated": "17 Dec"
   },
-  "neptuneholidaysu": {
-    "name": "Neptune Holidays BSE SME U",
-    "gmp": 33.18,
-    "last_updated": "17 Dec"
-  },
   "ecofuelsystemsindiau": {
     "name": "Ecofuel Systems India NSE SME U",
     "gmp": 64.83,
     "last_updated": "17 Dec"
   },
-  "anjalilabtechu": {
-    "name": "Anjali Labtech IPO U",
-    "gmp": 303.0,
+  "neptuneholidaysu": {
+    "name": "Neptune Holidays BSE SME U",
+    "gmp": 33.18,
     "last_updated": "17 Dec"
   },
   "aparadvertisersu": {
@@ -39,69 +39,74 @@
     "gmp": 750.0,
     "last_updated": "17 Dec"
   },
-  "carlsbergindiau": {
-    "name": "Carlsberg India IPO U",
-    "gmp": 90.0,
+  "anjalilabtechu": {
+    "name": "Anjali Labtech IPO U",
+    "gmp": 1100.0,
     "last_updated": "17 Dec"
   },
-  "ujinpharmau": {
-    "name": "Ujin Pharma IPO U",
-    "gmp": 5.0,
+  "carlsbergindiao": {
+    "name": "Carlsberg India IPO O",
+    "gmp": 3672.8,
     "last_updated": "17 Dec"
   },
-  "applcontainersu": {
-    "name": "Appl Containers IPO U",
-    "gmp": 26.0,
-    "last_updated": "17 Dec"
-  },
-  "hotelpolotowersu": {
-    "name": "Hotel Polo Towers IPO U",
+  "hotelpolotowerso": {
+    "name": "Hotel Polo Towers IPO O",
     "gmp": 418.0,
     "last_updated": "17 Dec"
   },
-  "haritu": {
-    "name": "Harit Industries NSE SME U",
+  "harito": {
+    "name": "Harit Industries NSE SME O",
     "gmp": 70.0,
     "last_updated": "17 Dec"
   },
-  "svatantramicrofino": {
-    "name": "Svatantra Microfin IPO O",
-    "gmp": 1.0,
+  "ujinpharmao": {
+    "name": "Ujin Pharma IPO O",
+    "gmp": 293.02,
+    "last_updated": "17 Dec"
+  },
+  "applcontainerso": {
+    "name": "Appl Containers IPO O",
+    "gmp": 306.72,
     "last_updated": "17 Dec"
   },
   "sillvertono": {
     "name": "Sillverton Industries IPO O",
-    "gmp": 6.0,
+    "gmp": 425.0,
     "last_updated": "17 Dec"
   },
-  "dasrahealthcareo": {
-    "name": "Dasra Healthcare NSE SME O",
-    "gmp": 25.0,
+  "svatantramicrofino": {
+    "name": "Svatantra Microfin IPO O",
+    "gmp": 2115.0,
     "last_updated": "17 Dec"
   },
-  "metatechventureso": {
-    "name": "Meta Tech Ventures BSE SME O",
-    "gmp": 8.0,
+  "metatechventuresct": {
+    "name": "Meta Tech Ventures BSE SME CT",
+    "gmp": 16.18,
     "last_updated": "17 Dec"
   },
-  "paptechcorpo": {
-    "name": "Paptech Corp BSE SME O",
+  "dasrahealthcarect": {
+    "name": "Dasra Healthcare NSE SME CT",
+    "gmp": 72.75,
+    "last_updated": "17 Dec"
+  },
+  "paptechcorpct": {
+    "name": "Paptech Corp BSE SME CT",
     "gmp": 39.96,
     "last_updated": "17 Dec"
   },
-  "alpsdigitaldeviceso": {
-    "name": "Alps Digital Devices NSE SME O",
+  "alpsdigitaldevicesct": {
+    "name": "Alps Digital Devices NSE SME CT",
     "gmp": 56.75,
     "last_updated": "17 Dec"
   },
   "govindahnutritionc": {
     "name": "Govindah Nutrition BSE SME C",
-    "gmp": 1.0,
+    "gmp": 72.08,
     "last_updated": "17 Dec"
   },
-  "atombergtechnologiesc": {
-    "name": "Atomberg Technologies IPO C",
-    "gmp": 49.0,
+  "atombergtechnologiescallotted": {
+    "name": "Atomberg Technologies IPO C Allotted",
+    "gmp": 1329.36,
     "last_updated": "17 Dec"
   },
   "oyoc": {
@@ -109,19 +114,24 @@
     "gmp": 3350.0,
     "last_updated": "17 Dec"
   },
-  "lalbabaengineeringcallotted": {
-    "name": "Lalbaba Engineering IPO C Allotted",
-    "gmp": 114.0,
+  "sobofilmsholdingsc": {
+    "name": "Sobo Films Holdings BSE SME C",
+    "gmp": 27.8,
     "last_updated": "17 Dec"
   },
-  "socialworthtechnologiescallotted": {
-    "name": "Social Worth Technologies IPO C Allotted",
-    "gmp": 3.0,
+  "lalbabaengineeringemailprotected256": {
+    "name": "Lalbaba Engineering IPO [email protected] (25.6%)",
+    "gmp": 967.0,
+    "last_updated": "17 Dec"
+  },
+  "socialworthtechnologiesemailprotected059": {
+    "name": "Social Worth Technologies IPO [email protected] (-0.59%)",
+    "gmp": 1418.39,
     "last_updated": "17 Dec"
   },
   "adityacreativeornamentsemailprotected009": {
     "name": "Aditya Creative Ornaments NSE SME [email protected] (-0.09%)",
-    "gmp": 0.5,
+    "gmp": 55.08,
     "last_updated": "17 Dec"
   },
   "veritasfinanceemailprotected741": {
@@ -134,14 +144,9 @@
     "gmp": 1494.05,
     "last_updated": "17 Dec"
   },
-  "sobofilmsholdingslt": {
-    "name": "Sobo Films Holdings BSE SME LT",
-    "gmp": 1.0,
-    "last_updated": "17 Dec"
-  },
-  "mehtahitechemailprotected125": {
-    "name": "Mehta Hitech IPO [email protected] (12.5%)",
-    "gmp": 26.0,
+  "milestonegearsemailprotected225": {
+    "name": "Milestone Gears IPO [email protected] (2.25%)",
+    "gmp": 975.0,
     "last_updated": "17 Dec"
   },
   "motheragrifoodemailprotected714": {
@@ -149,24 +154,24 @@
     "gmp": 26.57,
     "last_updated": "17 Dec"
   },
-  "milestonegearsemailprotected225": {
-    "name": "Milestone Gears IPO [email protected] (2.25%)",
-    "gmp": 6.0,
-    "last_updated": "17 Dec"
-  },
-  "yogirajpowertechemailprotected0": {
-    "name": "Yogiraj Powertech NSE SME [email protected] (0%)",
-    "gmp": 1.0,
+  "mehtahitechemailprotected125": {
+    "name": "Mehta Hitech IPO [email protected] (12.5%)",
+    "gmp": 153.24,
     "last_updated": "17 Dec"
   },
   "gujaratvictoryforgingemailprotected0": {
     "name": "Gujarat Victory Forging IPO [email protected] (0%)",
-    "gmp": 0.5,
+    "gmp": 281.2,
+    "last_updated": "17 Dec"
+  },
+  "yogirajpowertechemailprotected0": {
+    "name": "Yogiraj Powertech NSE SME [email protected] (0%)",
+    "gmp": 52.73,
     "last_updated": "17 Dec"
   },
   "shreyasfabtechemailprotected1421": {
     "name": "Shreyas Fabtech NSE SME [email protected] (14.21%)",
-    "gmp": 3.0,
+    "gmp": 40.4,
     "last_updated": "17 Dec"
   },
   "cloudinteriorsemailprotected455": {
@@ -174,24 +179,19 @@
     "gmp": 43.03,
     "last_updated": "17 Dec"
   },
-  "tmctransformersindiaemailprotected903": {
-    "name": "Tmc Transformers (India) IPO [email protected] (9.03%)",
-    "gmp": 14.0,
-    "last_updated": "17 Dec"
-  },
   "travelstacktechemailprotected063": {
     "name": "Travelstack Tech IPO [email protected] (-0.63%)",
     "gmp": 662.65,
     "last_updated": "17 Dec"
   },
-  "shreebalajeetapespackagingemailprotected0": {
-    "name": "Shree Balajee Tapes & Packaging NSE SME [email protected] (0%)",
-    "gmp": 16.54,
-    "last_updated": "17 Dec"
-  },
   "integrismedtechemailprotected169": {
     "name": "Integris Medtech IPO [email protected] (1.69%)",
-    "gmp": 12.0,
+    "gmp": 1112.6,
+    "last_updated": "17 Dec"
+  },
+  "tmctransformersindiaemailprotected903": {
+    "name": "Tmc Transformers (India) IPO [email protected] (9.03%)",
+    "gmp": 550.0,
     "last_updated": "17 Dec"
   },
   "applcontainers": {
@@ -202,6 +202,11 @@
   "carlsbergindia": {
     "name": "Carlsberg India",
     "gmp": 90.0,
+    "last_updated": "17 Dec"
+  },
+  "harit": {
+    "name": "Harit Industries",
+    "gmp": 0.0,
     "last_updated": "17 Dec"
   },
   "hotelpolotowers": {
@@ -252,11 +257,6 @@
   "anjalilabtech": {
     "name": "Anjali Labtech",
     "gmp": 303.0,
-    "last_updated": "17 Dec"
-  },
-  "harit": {
-    "name": "Harit Industries",
-    "gmp": 0.0,
     "last_updated": "17 Dec"
   },
   "parleproducts": {
@@ -344,14 +344,14 @@
     "gmp": 0.0,
     "last_updated": "17 Dec"
   },
-  "oravelstaysoyo": {
-    "name": "Oravel Stays (OYO)",
+  "boat": {
+    "name": "BoAt",
     "gmp": 0.0,
     "last_updated": "17 Dec"
   },
-  "govindahnutrition": {
-    "name": "Govindah Nutrition",
-    "gmp": 1.0,
+  "oravelstaysoyo": {
+    "name": "Oravel Stays (OYO)",
+    "gmp": 0.0,
     "last_updated": "17 Dec"
   },
   "atombergtechnologies": {
@@ -359,14 +359,19 @@
     "gmp": 49.0,
     "last_updated": "17 Dec"
   },
-  "socialworthtechnologies": {
-    "name": "Social Worth Technologies",
-    "gmp": 3.0,
+  "govindahnutrition": {
+    "name": "Govindah Nutrition",
+    "gmp": 1.0,
     "last_updated": "17 Dec"
   },
   "lalbabaengineering": {
     "name": "Lalbaba Engineering",
     "gmp": 114.0,
+    "last_updated": "17 Dec"
+  },
+  "socialworthtechnologies": {
+    "name": "Social Worth Technologies",
+    "gmp": 3.0,
     "last_updated": "17 Dec"
   },
   "veritasfinance": {
@@ -467,11 +472,6 @@
   "matangirubber": {
     "name": "Matangi Rubber",
     "gmp": 13.0,
-    "last_updated": "17 Dec"
-  },
-  "boat": {
-    "name": "BoAt",
-    "gmp": 0.0,
     "last_updated": "17 Dec"
   },
   "ajpackaging": {
