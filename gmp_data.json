@@ -204,6 +204,11 @@
     "gmp": 0.0,
     "last_updated": "17 Dec"
   },
+  "ndrinvittrust": {
+    "name": "NDR InvIT Trust",
+    "gmp": 0.0,
+    "last_updated": "17 Dec"
+  },
   "applcontainers": {
     "name": "Appl Containers",
     "gmp": 26.0,
@@ -237,31 +242,6 @@
   "svatantramicrofin": {
     "name": "Svatantra Microfin",
     "gmp": 1.0,
-    "last_updated": "17 Dec"
-  },
-  "alpsdigitaldevices": {
-    "name": "Alps Digital Devices",
-    "gmp": 0.0,
-    "last_updated": "17 Dec"
-  },
-  "dasrahealthcare": {
-    "name": "Dasra Healthcare",
-    "gmp": 25.0,
-    "last_updated": "17 Dec"
-  },
-  "metatechventures": {
-    "name": "Meta Tech Ventures",
-    "gmp": 8.0,
-    "last_updated": "17 Dec"
-  },
-  "paptechcorp": {
-    "name": "Paptech Corp",
-    "gmp": 0.0,
-    "last_updated": "17 Dec"
-  },
-  "ndrinvittrust": {
-    "name": "NDR InvIT Trust",
-    "gmp": 0.0,
     "last_updated": "17 Dec"
   },
   "parleproducts": {
@@ -357,6 +337,31 @@
   "navitechnologies": {
     "name": "Navi Technologies",
     "gmp": 7.0,
+    "last_updated": "17 Dec"
+  },
+  "wellnessforevermedicare": {
+    "name": "Wellness Forever Medicare",
+    "gmp": 0.0,
+    "last_updated": "17 Dec"
+  },
+  "alpsdigitaldevices": {
+    "name": "Alps Digital Devices",
+    "gmp": 0.0,
+    "last_updated": "17 Dec"
+  },
+  "paptechcorp": {
+    "name": "Paptech Corp",
+    "gmp": 0.0,
+    "last_updated": "17 Dec"
+  },
+  "metatechventures": {
+    "name": "Meta Tech Ventures",
+    "gmp": 8.0,
+    "last_updated": "17 Dec"
+  },
+  "dasrahealthcare": {
+    "name": "Dasra Healthcare",
+    "gmp": 25.0,
     "last_updated": "17 Dec"
   },
   "oravelstaysoyo": {
@@ -537,11 +542,6 @@
   "hgsindia": {
     "name": "HGS (India)",
     "gmp": 27.0,
-    "last_updated": "17 Dec"
-  },
-  "wellnessforevermedicare": {
-    "name": "Wellness Forever Medicare",
-    "gmp": 0.0,
     "last_updated": "17 Dec"
   },
   "johnsoncabelectricals": {
