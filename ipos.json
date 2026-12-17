@@ -250,7 +250,7 @@
         "netWorth": 96.7
       }
     ],
-    "subscriptionTotal": 3.2617,
+    "subscriptionTotal": 1.17,
     "subscriptionRetail": 0.31,
     "subscriptionHNI": 0.21,
     "subscriptionQIB": 10.71,
@@ -327,7 +327,7 @@
         "netWorth": 2458.7
       }
     ],
-    "subscriptionTotal": 0.817,
+    "subscriptionTotal": 0.56,
     "subscriptionRetail": 0.86,
     "subscriptionHNI": 1.46,
     "subscriptionQIB": 0.22,
@@ -399,7 +399,7 @@
         "netWorth": 70.4
       }
     ],
-    "subscriptionTotal": 1.3217,
+    "subscriptionTotal": 1.32,
     "subscriptionRetail": 0.09,
     "subscriptionHNI": 4.53,
     "subscriptionQIB": 12.93,
@@ -471,7 +471,7 @@
         "netWorth": 0.0
       }
     ],
-    "subscriptionTotal": 0.0517,
+    "subscriptionTotal": 0.04,
     "subscriptionRetail": 0.04,
     "subscriptionHNI": 0.16,
     "subscriptionQIB": 0.0,
@@ -543,7 +543,7 @@
         "netWorth": 204.6
       }
     ],
-    "subscriptionTotal": 0.4317,
+    "subscriptionTotal": 0.25,
     "subscriptionRetail": 0.2,
     "subscriptionHNI": 1.31,
     "subscriptionQIB": 0.17,
@@ -622,7 +622,7 @@
         "netWorth": 612.6
       }
     ],
-    "subscriptionTotal": 2.2717,
+    "subscriptionTotal": 1.74,
     "subscriptionRetail": 1.93,
     "subscriptionHNI": 3.92,
     "subscriptionQIB": 1.64,
@@ -705,7 +705,7 @@
         "netWorth": 3021.7
       }
     ],
-    "subscriptionTotal": 0.517,
+    "subscriptionTotal": 0.18,
     "subscriptionRetail": 0.27,
     "subscriptionHNI": 0.16,
     "subscriptionQIB": 1.14,
@@ -2336,7 +2336,7 @@
     "name": "Alps Digital Devices",
     "symbol": "ADD",
     "category": "SME",
-    "status": "OPEN",
+    "status": "CLOSED",
     "logoUrl": null,
     "issueSizeCr": 56.0,
     "issuePriceMin": 112.0,
@@ -2398,7 +2398,7 @@
         "netWorth": 54.8
       }
     ],
-    "subscriptionTotal": 21.9217,
+    "subscriptionTotal": 21.56,
     "subscriptionRetail": 15.15,
     "subscriptionHNI": 33.96,
     "subscriptionQIB": 24.72,
@@ -2417,7 +2417,7 @@
     "name": "Paptech Corp",
     "symbol": "PAPTECH",
     "category": "SME",
-    "status": "OPEN",
+    "status": "CLOSED",
     "logoUrl": null,
     "issueSizeCr": 39.0,
     "issuePriceMin": 95.0,
@@ -2478,7 +2478,7 @@
         "netWorth": 17.4
       }
     ],
-    "subscriptionTotal": 1.1417,
+    "subscriptionTotal": 1.18,
     "subscriptionRetail": 0.33,
     "subscriptionHNI": 1.97,
     "subscriptionQIB": 1.06,
@@ -2497,7 +2497,7 @@
     "name": "Meta Tech Ventures",
     "symbol": "METATECH",
     "category": "SME",
-    "status": "OPEN",
+    "status": "CLOSED",
     "logoUrl": null,
     "issueSizeCr": 16.0,
     "issuePriceMin": 77.0,
@@ -2558,7 +2558,7 @@
         "netWorth": 12.2
       }
     ],
-    "subscriptionTotal": 64.5217,
+    "subscriptionTotal": 63.45,
     "subscriptionRetail": 70.44,
     "subscriptionHNI": 58.6,
     "subscriptionQIB": 0.0,
@@ -2577,7 +2577,7 @@
     "name": "Dasra Healthcare",
     "symbol": "DASRA",
     "category": "SME",
-    "status": "OPEN",
+    "status": "CLOSED",
     "logoUrl": null,
     "issueSizeCr": 72.0,
     "issuePriceMin": 184.0,
@@ -2638,7 +2638,7 @@
         "netWorth": 44.1
       }
     ],
-    "subscriptionTotal": 2.1217,
+    "subscriptionTotal": 2.15,
     "subscriptionRetail": 2.1,
     "subscriptionHNI": 2.13,
     "subscriptionQIB": 3.76,
@@ -2708,7 +2708,7 @@
     "leadManagers": [],
     "anchorPortionCr": 0.0,
     "financials": [],
-    "subscriptionTotal": 1.8915,
+    "subscriptionTotal": 1.73,
     "subscriptionRetail": 2.88,
     "subscriptionHNI": 1.58,
     "subscriptionQIB": 1.71,
@@ -2792,7 +2792,7 @@
         "netWorth": 42.6
       }
     ],
-    "subscriptionTotal": 2.1815,
+    "subscriptionTotal": 2.23,
     "subscriptionRetail": 2.18,
     "subscriptionHNI": 2.12,
     "subscriptionQIB": 3.88,
@@ -2885,7 +2885,7 @@
         "netWorth": 222.0
       }
     ],
-    "subscriptionTotal": 132.6415,
+    "subscriptionTotal": 132.15,
     "subscriptionRetail": 82.54,
     "subscriptionHNI": 146.42,
     "subscriptionQIB": 143.64,
@@ -2978,7 +2978,7 @@
         "netWorth": 253.1
       }
     ],
-    "subscriptionTotal": 66.1614,
+    "subscriptionTotal": 62.36,
     "subscriptionRetail": 16.92,
     "subscriptionHNI": 70.77,
     "subscriptionQIB": 148.87,
@@ -3072,7 +3072,7 @@
         "netWorth": 2524.0
       }
     ],
-    "subscriptionTotal": 2.8514,
+    "subscriptionTotal": 2.76,
     "subscriptionRetail": 0.61,
     "subscriptionHNI": 2.15,
     "subscriptionQIB": 7.3,
@@ -3166,7 +3166,7 @@
         "netWorth": 3336.7
       }
     ],
-    "subscriptionTotal": 1.111,
+    "subscriptionTotal": 1.05,
     "subscriptionRetail": 0.17,
     "subscriptionHNI": 0.55,
     "subscriptionQIB": 3.13,
@@ -3261,7 +3261,7 @@
         "netWorth": 4706.0
       }
     ],
-    "subscriptionTotal": 4.511,
+    "subscriptionTotal": 4.34,
     "subscriptionRetail": 0.91,
     "subscriptionHNI": 1.82,
     "subscriptionQIB": 13.05,
@@ -3347,7 +3347,7 @@
         "netWorth": 17.6
       }
     ],
-    "subscriptionTotal": 1.4411,
+    "subscriptionTotal": 1.48,
     "subscriptionRetail": 2.54,
     "subscriptionHNI": 0.34,
     "subscriptionQIB": 0.0,
@@ -3440,7 +3440,7 @@
         "netWorth": 38.8
       }
     ],
-    "subscriptionTotal": 1.4311,
+    "subscriptionTotal": 1.48,
     "subscriptionRetail": 0.84,
     "subscriptionHNI": 1.39,
     "subscriptionQIB": 5.61,
@@ -3532,7 +3532,7 @@
         "netWorth": 25.8
       }
     ],
-    "subscriptionTotal": 3.791,
+    "subscriptionTotal": 3.83,
     "subscriptionRetail": 3.45,
     "subscriptionHNI": 7.16,
     "subscriptionQIB": 1.8,
@@ -3625,7 +3625,7 @@
         "netWorth": 176.8
       }
     ],
-    "subscriptionTotal": 1.061,
+    "subscriptionTotal": 0.99,
     "subscriptionRetail": 0.34,
     "subscriptionHNI": 0.31,
     "subscriptionQIB": 2.87,
@@ -3695,7 +3695,7 @@
     "leadManagers": [],
     "anchorPortionCr": 0.0,
     "financials": [],
-    "subscriptionTotal": 83.031,
+    "subscriptionTotal": 81.75,
     "subscriptionRetail": 35.41,
     "subscriptionHNI": 227.9,
     "subscriptionQIB": 65.14,
@@ -3787,7 +3787,7 @@
         "netWorth": 41.0
       }
     ],
-    "subscriptionTotal": 7.699,
+    "subscriptionTotal": 7.6,
     "subscriptionRetail": 5.68,
     "subscriptionHNI": 17.84,
     "subscriptionQIB": 3.52,
@@ -3879,7 +3879,7 @@
         "netWorth": 148.9
       }
     ],
-    "subscriptionTotal": 2.989,
+    "subscriptionTotal": 2.94,
     "subscriptionRetail": 2.61,
     "subscriptionHNI": 5.9,
     "subscriptionQIB": 1.45,
@@ -3972,7 +3972,7 @@
         "netWorth": 45.2
       }
     ],
-    "subscriptionTotal": 1.759,
+    "subscriptionTotal": 1.8,
     "subscriptionRetail": 2.93,
     "subscriptionHNI": 0.56,
     "subscriptionQIB": 0.0,
@@ -4064,7 +4064,7 @@
         "netWorth": 23.9
       }
     ],
-    "subscriptionTotal": 21.149,
+    "subscriptionTotal": 21.17,
     "subscriptionRetail": 2.4,
     "subscriptionHNI": 77.01,
     "subscriptionQIB": 11.65,
@@ -4158,7 +4158,7 @@
         "netWorth": 3890.0
       }
     ],
-    "subscriptionTotal": 1.978,
+    "subscriptionTotal": 1.91,
     "subscriptionRetail": 2.0,
     "subscriptionHNI": 2.85,
     "subscriptionQIB": 1.52,
@@ -4251,7 +4251,7 @@
         "netWorth": 198.2
       }
     ],
-    "subscriptionTotal": 0.968,
+    "subscriptionTotal": 0.95,
     "subscriptionRetail": 0.81,
     "subscriptionHNI": 0.12,
     "subscriptionQIB": 1.42,
@@ -4343,7 +4343,7 @@
         "netWorth": 289.5
       }
     ],
-    "subscriptionTotal": 3.58,
+    "subscriptionTotal": 3.25,
     "subscriptionRetail": 5.35,
     "subscriptionHNI": 5.33,
     "subscriptionQIB": 1.98,
