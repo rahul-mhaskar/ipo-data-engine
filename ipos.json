@@ -28,6 +28,10 @@
       {
         "dateLabel": "18 Dec",
         "amount": 303.0
+      },
+      {
+        "dateLabel": "19 Dec",
+        "amount": 303.0
       }
     ],
     "issueStructure": {
@@ -61,7 +65,7 @@
         "netWorth": 596.5
       }
     ],
-    "subscriptionTotal": 3.0918,
+    "subscriptionTotal": 1.93,
     "subscriptionRetail": 3.12,
     "subscriptionHNI": 7.12,
     "subscriptionQIB": 0.01,
@@ -132,7 +136,7 @@
         "netWorth": 18.7
       }
     ],
-    "subscriptionTotal": 1.6718,
+    "subscriptionTotal": 1.67,
     "subscriptionRetail": 1.67,
     "subscriptionHNI": 1.67,
     "subscriptionQIB": 1.68,
@@ -182,7 +186,7 @@
     "leadManagers": [],
     "anchorPortionCr": 0.0,
     "financials": [],
-    "subscriptionTotal": 0.0118,
+    "subscriptionTotal": 0.03,
     "subscriptionRetail": 0.0,
     "subscriptionHNI": 0.1,
     "subscriptionQIB": 0.0,
@@ -233,6 +237,10 @@
       {
         "dateLabel": "18 Dec",
         "amount": 26.0
+      },
+      {
+        "dateLabel": "19 Dec",
+        "amount": 26.0
       }
     ],
     "issueStructure": {
@@ -266,7 +274,7 @@
         "netWorth": 96.7
       }
     ],
-    "subscriptionTotal": 3.7318,
+    "subscriptionTotal": 1.45,
     "subscriptionRetail": 1.04,
     "subscriptionHNI": 0.71,
     "subscriptionQIB": 10.71,
@@ -313,6 +321,10 @@
       {
         "dateLabel": "18 Dec",
         "amount": 90.0
+      },
+      {
+        "dateLabel": "19 Dec",
+        "amount": 90.0
       }
     ],
     "issueStructure": {
@@ -347,7 +359,7 @@
         "netWorth": 2458.7
       }
     ],
-    "subscriptionTotal": 2.3218,
+    "subscriptionTotal": 1.68,
     "subscriptionRetail": 2.15,
     "subscriptionHNI": 5.44,
     "subscriptionQIB": 0.28,
@@ -423,7 +435,7 @@
         "netWorth": 70.4
       }
     ],
-    "subscriptionTotal": 1.6318,
+    "subscriptionTotal": 1.68,
     "subscriptionRetail": 0.15,
     "subscriptionHNI": 5.3,
     "subscriptionQIB": 19.0,
@@ -499,7 +511,7 @@
         "netWorth": 0.0
       }
     ],
-    "subscriptionTotal": 0.0918,
+    "subscriptionTotal": 0.06,
     "subscriptionRetail": 0.07,
     "subscriptionHNI": 0.25,
     "subscriptionQIB": 0.0,
@@ -542,6 +554,10 @@
       {
         "dateLabel": "18 Dec",
         "amount": 5.0
+      },
+      {
+        "dateLabel": "19 Dec",
+        "amount": 5.0
       }
     ],
     "issueStructure": {
@@ -575,7 +591,7 @@
         "netWorth": 204.6
       }
     ],
-    "subscriptionTotal": 1.4218,
+    "subscriptionTotal": 1.15,
     "subscriptionRetail": 0.46,
     "subscriptionHNI": 1.86,
     "subscriptionQIB": 2.76,
@@ -2194,6 +2210,10 @@
       {
         "dateLabel": "18 Dec",
         "amount": 1.0
+      },
+      {
+        "dateLabel": "19 Dec",
+        "amount": 1.0
       }
     ],
     "issueStructure": {
@@ -2230,7 +2250,7 @@
         "netWorth": 3021.7
       }
     ],
-    "subscriptionTotal": 2.4518,
+    "subscriptionTotal": 2.25,
     "subscriptionRetail": 1.14,
     "subscriptionHNI": 1.68,
     "subscriptionQIB": 5.36,
@@ -2281,6 +2301,10 @@
       {
         "dateLabel": "18 Dec",
         "amount": 6.0
+      },
+      {
+        "dateLabel": "19 Dec",
+        "amount": 6.0
       }
     ],
     "issueStructure": {
@@ -2313,7 +2337,7 @@
         "netWorth": 612.6
       }
     ],
-    "subscriptionTotal": 7.6618,
+    "subscriptionTotal": 7.32,
     "subscriptionRetail": 6.3,
     "subscriptionHNI": 16.75,
     "subscriptionQIB": 3.23,
@@ -2364,6 +2388,10 @@
       {
         "dateLabel": "18 Dec",
         "amount": 25.0
+      },
+      {
+        "dateLabel": "19 Dec",
+        "amount": 25.0
       }
     ],
     "issueStructure": {
@@ -2397,7 +2425,7 @@
         "netWorth": 44.1
       }
     ],
-    "subscriptionTotal": 2.1217,
+    "subscriptionTotal": 2.15,
     "subscriptionRetail": 2.1,
     "subscriptionHNI": 2.13,
     "subscriptionQIB": 3.76,
@@ -2482,7 +2510,7 @@
         "netWorth": 54.8
       }
     ],
-    "subscriptionTotal": 21.9217,
+    "subscriptionTotal": 21.56,
     "subscriptionRetail": 15.15,
     "subscriptionHNI": 33.96,
     "subscriptionQIB": 24.72,
@@ -2566,7 +2594,7 @@
         "netWorth": 17.4
       }
     ],
-    "subscriptionTotal": 1.1417,
+    "subscriptionTotal": 1.18,
     "subscriptionRetail": 0.33,
     "subscriptionHNI": 1.97,
     "subscriptionQIB": 1.06,
@@ -2617,6 +2645,10 @@
       {
         "dateLabel": "18 Dec",
         "amount": 8.0
+      },
+      {
+        "dateLabel": "19 Dec",
+        "amount": 8.0
       }
     ],
     "issueStructure": {
@@ -2650,7 +2682,7 @@
         "netWorth": 12.2
       }
     ],
-    "subscriptionTotal": 64.5217,
+    "subscriptionTotal": 63.45,
     "subscriptionRetail": 70.44,
     "subscriptionHNI": 58.6,
     "subscriptionQIB": 0.0,
@@ -2669,7 +2701,7 @@
     "name": "Oravel Stays (OYO)",
     "symbol": "PRISMOYO",
     "category": "Mainboard",
-    "status": "CLOSED",
+    "status": "LISTED",
     "logoUrl": null,
     "issueSizeCr": 3350.0,
     "issuePriceMin": 12.0,
@@ -2720,7 +2752,7 @@
     "leadManagers": [],
     "anchorPortionCr": 0.0,
     "financials": [],
-    "subscriptionTotal": 1.8915,
+    "subscriptionTotal": 1.73,
     "subscriptionRetail": 2.88,
     "subscriptionHNI": 1.58,
     "subscriptionQIB": 1.71,
@@ -2739,7 +2771,7 @@
     "name": "Atomberg Technologies",
     "symbol": "ATOMBERG",
     "category": "Mainboard",
-    "status": "CLOSED",
+    "status": "LISTED",
     "logoUrl": null,
     "issueSizeCr": 1329.0,
     "issuePriceMin": 120.0,
@@ -2813,7 +2845,7 @@
         "netWorth": 222.0
       }
     ],
-    "subscriptionTotal": 132.6415,
+    "subscriptionTotal": 132.15,
     "subscriptionRetail": 82.54,
     "subscriptionHNI": 146.42,
     "subscriptionQIB": 143.64,
@@ -2832,7 +2864,7 @@
     "name": "Govindah Nutrition",
     "symbol": "GOVIN",
     "category": "SME",
-    "status": "CLOSED",
+    "status": "LISTED",
     "logoUrl": null,
     "issueSizeCr": 72.0,
     "issuePriceMin": 169.0,
@@ -2901,7 +2933,7 @@
         "netWorth": 42.6
       }
     ],
-    "subscriptionTotal": 2.1815,
+    "subscriptionTotal": 2.23,
     "subscriptionRetail": 2.18,
     "subscriptionHNI": 2.12,
     "subscriptionQIB": 3.88,
@@ -2994,7 +3026,7 @@
         "netWorth": 253.1
       }
     ],
-    "subscriptionTotal": 66.1614,
+    "subscriptionTotal": 62.36,
     "subscriptionRetail": 16.92,
     "subscriptionHNI": 70.77,
     "subscriptionQIB": 148.87,
@@ -3088,7 +3120,7 @@
         "netWorth": 2524.0
       }
     ],
-    "subscriptionTotal": 2.8514,
+    "subscriptionTotal": 2.76,
     "subscriptionRetail": 0.61,
     "subscriptionHNI": 2.15,
     "subscriptionQIB": 7.3,
@@ -3182,7 +3214,7 @@
         "netWorth": 3336.7
       }
     ],
-    "subscriptionTotal": 1.111,
+    "subscriptionTotal": 1.05,
     "subscriptionRetail": 0.17,
     "subscriptionHNI": 0.55,
     "subscriptionQIB": 3.13,
@@ -3277,7 +3309,7 @@
         "netWorth": 4706.0
       }
     ],
-    "subscriptionTotal": 4.511,
+    "subscriptionTotal": 4.34,
     "subscriptionRetail": 0.91,
     "subscriptionHNI": 1.82,
     "subscriptionQIB": 13.05,
@@ -3363,7 +3395,7 @@
         "netWorth": 17.6
       }
     ],
-    "subscriptionTotal": 1.4411,
+    "subscriptionTotal": 1.48,
     "subscriptionRetail": 2.54,
     "subscriptionHNI": 0.34,
     "subscriptionQIB": 0.0,
@@ -3456,7 +3488,7 @@
         "netWorth": 38.8
       }
     ],
-    "subscriptionTotal": 1.4311,
+    "subscriptionTotal": 1.48,
     "subscriptionRetail": 0.84,
     "subscriptionHNI": 1.39,
     "subscriptionQIB": 5.61,
@@ -3548,7 +3580,7 @@
         "netWorth": 25.8
       }
     ],
-    "subscriptionTotal": 3.791,
+    "subscriptionTotal": 3.83,
     "subscriptionRetail": 3.45,
     "subscriptionHNI": 7.16,
     "subscriptionQIB": 1.8,
@@ -3641,7 +3673,7 @@
         "netWorth": 176.8
       }
     ],
-    "subscriptionTotal": 1.061,
+    "subscriptionTotal": 0.99,
     "subscriptionRetail": 0.34,
     "subscriptionHNI": 0.31,
     "subscriptionQIB": 2.87,
@@ -3711,7 +3743,7 @@
     "leadManagers": [],
     "anchorPortionCr": 0.0,
     "financials": [],
-    "subscriptionTotal": 83.031,
+    "subscriptionTotal": 81.75,
     "subscriptionRetail": 35.41,
     "subscriptionHNI": 227.9,
     "subscriptionQIB": 65.14,
@@ -3803,7 +3835,7 @@
         "netWorth": 41.0
       }
     ],
-    "subscriptionTotal": 7.699,
+    "subscriptionTotal": 7.6,
     "subscriptionRetail": 5.68,
     "subscriptionHNI": 17.84,
     "subscriptionQIB": 3.52,
@@ -3895,7 +3927,7 @@
         "netWorth": 148.9
       }
     ],
-    "subscriptionTotal": 2.989,
+    "subscriptionTotal": 2.94,
     "subscriptionRetail": 2.61,
     "subscriptionHNI": 5.9,
     "subscriptionQIB": 1.45,
@@ -3988,7 +4020,7 @@
         "netWorth": 45.2
       }
     ],
-    "subscriptionTotal": 1.759,
+    "subscriptionTotal": 1.8,
     "subscriptionRetail": 2.93,
     "subscriptionHNI": 0.56,
     "subscriptionQIB": 0.0,
@@ -4080,7 +4112,7 @@
         "netWorth": 23.9
       }
     ],
-    "subscriptionTotal": 21.149,
+    "subscriptionTotal": 21.17,
     "subscriptionRetail": 2.4,
     "subscriptionHNI": 77.01,
     "subscriptionQIB": 11.65,
@@ -4174,7 +4206,7 @@
         "netWorth": 3890.0
       }
     ],
-    "subscriptionTotal": 1.978,
+    "subscriptionTotal": 1.91,
     "subscriptionRetail": 2.0,
     "subscriptionHNI": 2.85,
     "subscriptionQIB": 1.52,
@@ -4267,7 +4299,7 @@
         "netWorth": 198.2
       }
     ],
-    "subscriptionTotal": 0.968,
+    "subscriptionTotal": 0.95,
     "subscriptionRetail": 0.81,
     "subscriptionHNI": 0.12,
     "subscriptionQIB": 1.42,
@@ -4359,7 +4391,7 @@
         "netWorth": 289.5
       }
     ],
-    "subscriptionTotal": 3.58,
+    "subscriptionTotal": 3.25,
     "subscriptionRetail": 5.35,
     "subscriptionHNI": 5.33,
     "subscriptionQIB": 1.98,
@@ -4779,10 +4811,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "10 Dec",
-        "amount": 29.0
-      },
-      {
         "dateLabel": "11 Dec",
         "amount": 40.0
       },
@@ -4804,6 +4832,10 @@
       },
       {
         "dateLabel": "18 Dec",
+        "amount": 7.0
+      },
+      {
+        "dateLabel": "19 Dec",
         "amount": 7.0
       }
     ],
