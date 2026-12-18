@@ -244,6 +244,36 @@
     "gmp": 1.0,
     "last_updated": "18 Dec"
   },
+  "sagardefenceengineering": {
+    "name": "Sagar Defence Engineering",
+    "gmp": 0.0,
+    "last_updated": "18 Dec"
+  },
+  "krishnabuildspace": {
+    "name": "Krishna Buildspace",
+    "gmp": 0.0,
+    "last_updated": "18 Dec"
+  },
+  "supreetchemicals": {
+    "name": "Supreet Chemicals",
+    "gmp": 0.0,
+    "last_updated": "18 Dec"
+  },
+  "maharajapolyfab": {
+    "name": "Maharaja Polyfab",
+    "gmp": 0.0,
+    "last_updated": "18 Dec"
+  },
+  "ecofuelsystemsindia": {
+    "name": "Ecofuel Systems India",
+    "gmp": 0.0,
+    "last_updated": "18 Dec"
+  },
+  "neptuneholidays": {
+    "name": "Neptune Holidays",
+    "gmp": 0.0,
+    "last_updated": "18 Dec"
+  },
   "parleproducts": {
     "name": "Parle Products",
     "gmp": 0.0,
@@ -314,44 +344,14 @@
     "gmp": 0.0,
     "last_updated": "18 Dec"
   },
-  "bharatfih": {
-    "name": "Bharat FIH",
-    "gmp": 0.0,
-    "last_updated": "18 Dec"
-  },
-  "fabindia": {
-    "name": "FabIndia",
-    "gmp": 0.0,
-    "last_updated": "18 Dec"
-  },
-  "ebixcash": {
-    "name": "EBIXCASH",
-    "gmp": 0.0,
-    "last_updated": "18 Dec"
-  },
-  "boat": {
-    "name": "BoAt",
-    "gmp": 0.0,
-    "last_updated": "18 Dec"
-  },
-  "navitechnologies": {
-    "name": "Navi Technologies",
-    "gmp": 7.0,
-    "last_updated": "18 Dec"
-  },
-  "wellnessforevermedicare": {
-    "name": "Wellness Forever Medicare",
-    "gmp": 0.0,
-    "last_updated": "18 Dec"
-  },
   "dasrahealthcare": {
     "name": "Dasra Healthcare",
     "gmp": 25.0,
     "last_updated": "18 Dec"
   },
-  "metatechventures": {
-    "name": "Meta Tech Ventures",
-    "gmp": 8.0,
+  "alpsdigitaldevices": {
+    "name": "Alps Digital Devices",
+    "gmp": 0.0,
     "last_updated": "18 Dec"
   },
   "paptechcorp": {
@@ -359,9 +359,9 @@
     "gmp": 0.0,
     "last_updated": "18 Dec"
   },
-  "alpsdigitaldevices": {
-    "name": "Alps Digital Devices",
-    "gmp": 0.0,
+  "metatechventures": {
+    "name": "Meta Tech Ventures",
+    "gmp": 8.0,
     "last_updated": "18 Dec"
   },
   "oravelstaysoyo": {
@@ -461,6 +461,36 @@
   },
   "shreebalajeetapespackaging": {
     "name": "Shree Balajee Tapes & Packaging",
+    "gmp": 0.0,
+    "last_updated": "18 Dec"
+  },
+  "bharatfih": {
+    "name": "Bharat FIH",
+    "gmp": 0.0,
+    "last_updated": "18 Dec"
+  },
+  "fabindia": {
+    "name": "FabIndia",
+    "gmp": 0.0,
+    "last_updated": "18 Dec"
+  },
+  "ebixcash": {
+    "name": "EBIXCASH",
+    "gmp": 0.0,
+    "last_updated": "18 Dec"
+  },
+  "boat": {
+    "name": "BoAt",
+    "gmp": 0.0,
+    "last_updated": "18 Dec"
+  },
+  "navitechnologies": {
+    "name": "Navi Technologies",
+    "gmp": 7.0,
+    "last_updated": "18 Dec"
+  },
+  "wellnessforevermedicare": {
+    "name": "Wellness Forever Medicare",
     "gmp": 0.0,
     "last_updated": "18 Dec"
   },
