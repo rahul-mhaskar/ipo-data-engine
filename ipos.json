@@ -61,7 +61,7 @@
         "netWorth": 596.5
       }
     ],
-    "subscriptionTotal": 3.0918,
+    "subscriptionTotal": 1.93,
     "subscriptionRetail": 3.12,
     "subscriptionHNI": 7.12,
     "subscriptionQIB": 0.01,
@@ -132,7 +132,7 @@
         "netWorth": 18.7
       }
     ],
-    "subscriptionTotal": 1.6718,
+    "subscriptionTotal": 1.67,
     "subscriptionRetail": 1.67,
     "subscriptionHNI": 1.67,
     "subscriptionQIB": 1.68,
@@ -182,7 +182,7 @@
     "leadManagers": [],
     "anchorPortionCr": 0.0,
     "financials": [],
-    "subscriptionTotal": 0.0118,
+    "subscriptionTotal": 0.03,
     "subscriptionRetail": 0.0,
     "subscriptionHNI": 0.1,
     "subscriptionQIB": 0.0,
@@ -266,7 +266,7 @@
         "netWorth": 96.7
       }
     ],
-    "subscriptionTotal": 3.7318,
+    "subscriptionTotal": 1.45,
     "subscriptionRetail": 1.04,
     "subscriptionHNI": 0.71,
     "subscriptionQIB": 10.71,
@@ -347,7 +347,7 @@
         "netWorth": 2458.7
       }
     ],
-    "subscriptionTotal": 2.3218,
+    "subscriptionTotal": 1.68,
     "subscriptionRetail": 2.15,
     "subscriptionHNI": 5.44,
     "subscriptionQIB": 0.28,
@@ -423,7 +423,7 @@
         "netWorth": 70.4
       }
     ],
-    "subscriptionTotal": 1.6318,
+    "subscriptionTotal": 1.68,
     "subscriptionRetail": 0.15,
     "subscriptionHNI": 5.3,
     "subscriptionQIB": 19.0,
@@ -499,7 +499,7 @@
         "netWorth": 0.0
       }
     ],
-    "subscriptionTotal": 0.0918,
+    "subscriptionTotal": 0.06,
     "subscriptionRetail": 0.07,
     "subscriptionHNI": 0.25,
     "subscriptionQIB": 0.0,
@@ -575,7 +575,7 @@
         "netWorth": 204.6
       }
     ],
-    "subscriptionTotal": 1.4218,
+    "subscriptionTotal": 1.15,
     "subscriptionRetail": 0.46,
     "subscriptionHNI": 1.86,
     "subscriptionQIB": 2.76,
@@ -591,176 +591,6 @@
   },
   {
     "id": "9",
-    "name": "Sillverton Industries",
-    "symbol": "SILLVERTON",
-    "category": "Mainboard",
-    "status": "OPEN",
-    "logoUrl": null,
-    "issueSizeCr": 425.0,
-    "issuePriceMin": 68.0,
-    "issuePriceMax": 72.0,
-    "lotSize": 208,
-    "openDate": "2026-12-16",
-    "closeDate": "2026-12-18",
-    "allotmentDate": "2026-12-21",
-    "listingDate": "2026-12-23",
-    "gmpAmount": 6.0,
-    "gmpPercent": 8.33,
-    "gmpHistory": [
-      {
-        "dateLabel": "12 Dec",
-        "amount": 10.0
-      },
-      {
-        "dateLabel": "15 Dec",
-        "amount": 8.5
-      },
-      {
-        "dateLabel": "16 Dec",
-        "amount": 10.0
-      },
-      {
-        "dateLabel": "17 Dec",
-        "amount": 6.0
-      },
-      {
-        "dateLabel": "18 Dec",
-        "amount": 6.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Pantomath Capital Advisors Pvt.Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 890.1,
-        "pat": 88.6,
-        "netWorth": 331.4
-      },
-      {
-        "year": "FY25",
-        "revenue": 1008.3,
-        "pat": 103.8,
-        "netWorth": 435.1
-      },
-      {
-        "year": "FY26",
-        "revenue": 646.4,
-        "pat": 75.5,
-        "netWorth": 612.6
-      }
-    ],
-    "subscriptionTotal": 7.6618,
-    "subscriptionRetail": 6.3,
-    "subscriptionHNI": 16.75,
-    "subscriptionQIB": 3.23,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "Bigshare Services Private Limited",
-    "registrarUrl": "https://www.bigshareonline.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://sillvertonindustries.com/assets/downloads/rhp/red-herring-prospectus.pdf",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "10",
-    "name": "Svatantra Microfin",
-    "symbol": "SVATANTRA",
-    "category": "Mainboard",
-    "status": "OPEN",
-    "logoUrl": null,
-    "issueSizeCr": 2116.0,
-    "issuePriceMin": 104.0,
-    "issuePriceMax": 110.0,
-    "lotSize": 136,
-    "openDate": "2026-12-16",
-    "closeDate": "2026-12-18",
-    "allotmentDate": "2026-12-21",
-    "listingDate": "2026-12-23",
-    "gmpAmount": 1.0,
-    "gmpPercent": 0.91,
-    "gmpHistory": [
-      {
-        "dateLabel": "12 Dec",
-        "amount": 6.0
-      },
-      {
-        "dateLabel": "15 Dec",
-        "amount": 6.0
-      },
-      {
-        "dateLabel": "16 Dec",
-        "amount": 2.0
-      },
-      {
-        "dateLabel": "17 Dec",
-        "amount": 1.0
-      },
-      {
-        "dateLabel": "18 Dec",
-        "amount": 1.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Axis Capital Ltd.",
-      "Avendus Capital Pvt.Ltd.",
-      "IIFL Capital Services Ltd.",
-      "Kotak Mahindra Capital Co.Ltd.",
-      "SBI Capital Markets Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 2465.2,
-        "pat": 345.1,
-        "netWorth": 2369.8
-      },
-      {
-        "year": "FY25",
-        "revenue": 3494.0,
-        "pat": 445.4,
-        "netWorth": 3569.7
-      },
-      {
-        "year": "FY26",
-        "revenue": 2808.2,
-        "pat": 695.3,
-        "netWorth": 3021.7
-      }
-    ],
-    "subscriptionTotal": 2.4518,
-    "subscriptionRetail": 1.14,
-    "subscriptionHNI": 1.68,
-    "subscriptionQIB": 5.36,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "MUFG Intime India Private Limited",
-    "registrarUrl": "https://in.mpms.mufg.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/svatantra-microfin-limited-rhp_106218.html",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "11",
     "name": "Sagar Defence Engineering",
     "symbol": "SAGARDE",
     "category": "Mainboard",
@@ -830,7 +660,7 @@
     "closeNotified": false
   },
   {
-    "id": "12",
+    "id": "10",
     "name": "Krishna Buildspace",
     "symbol": "KRISHNA",
     "category": "Mainboard",
@@ -898,7 +728,7 @@
     "closeNotified": false
   },
   {
-    "id": "13",
+    "id": "11",
     "name": "Supreet Chemicals",
     "symbol": "SUPREET",
     "category": "Mainboard",
@@ -966,7 +796,7 @@
     "closeNotified": false
   },
   {
-    "id": "14",
+    "id": "12",
     "name": "Maharaja Polyfab",
     "symbol": "MAHARAJ",
     "category": "SME",
@@ -1034,7 +864,7 @@
     "closeNotified": false
   },
   {
-    "id": "15",
+    "id": "13",
     "name": "Ecofuel Systems India",
     "symbol": "ECOFUEL",
     "category": "SME",
@@ -1102,7 +932,7 @@
     "closeNotified": false
   },
   {
-    "id": "16",
+    "id": "14",
     "name": "Neptune Holidays",
     "symbol": "NEPTUNE",
     "category": "SME",
@@ -1171,7 +1001,7 @@
     "closeNotified": false
   },
   {
-    "id": "17",
+    "id": "15",
     "name": "Parle Products",
     "symbol": "PARLEPR",
     "category": "Mainboard",
@@ -1241,7 +1071,7 @@
     "closeNotified": false
   },
   {
-    "id": "18",
+    "id": "16",
     "name": "Twinkle Papers",
     "symbol": "TWINKLE",
     "category": "SME",
@@ -1334,7 +1164,7 @@
     "closeNotified": false
   },
   {
-    "id": "19",
+    "id": "17",
     "name": "Sri Priyanka Geo Commex",
     "symbol": "SPGCL",
     "category": "SME",
@@ -1426,7 +1256,7 @@
     "closeNotified": false
   },
   {
-    "id": "20",
+    "id": "18",
     "name": "Flipkart",
     "symbol": "FLIPKAR",
     "category": "Mainboard",
@@ -1496,7 +1326,7 @@
     "closeNotified": false
   },
   {
-    "id": "21",
+    "id": "19",
     "name": "Prestige Hospitality Ventures",
     "symbol": "PRESTIG",
     "category": "Mainboard",
@@ -1590,7 +1420,7 @@
     "closeNotified": false
   },
   {
-    "id": "22",
+    "id": "20",
     "name": "Credila Financial Services",
     "symbol": "CREDILA",
     "category": "Mainboard",
@@ -1685,7 +1515,7 @@
     "closeNotified": false
   },
   {
-    "id": "23",
+    "id": "21",
     "name": "PhonePe",
     "symbol": "PHONEPE",
     "category": "Mainboard",
@@ -1783,7 +1613,7 @@
     "closeNotified": false
   },
   {
-    "id": "24",
+    "id": "22",
     "name": "Zepto",
     "symbol": "ZEPTO",
     "category": "Mainboard",
@@ -1880,7 +1710,7 @@
     "closeNotified": false
   },
   {
-    "id": "25",
+    "id": "23",
     "name": "Solar91 Cleantech",
     "symbol": "SOLAR91",
     "category": "SME",
@@ -1950,7 +1780,7 @@
     "closeNotified": false
   },
   {
-    "id": "26",
+    "id": "24",
     "name": "Hero FinCorp",
     "symbol": "HEROFIN",
     "category": "Mainboard",
@@ -2048,7 +1878,7 @@
     "closeNotified": false
   },
   {
-    "id": "27",
+    "id": "25",
     "name": "Deltatech Gaming",
     "symbol": "DELTATE",
     "category": "Mainboard",
@@ -2118,7 +1948,7 @@
     "closeNotified": false
   },
   {
-    "id": "28",
+    "id": "26",
     "name": "Biba Fashions",
     "symbol": "BIBAFAS",
     "category": "Mainboard",
@@ -2188,7 +2018,7 @@
     "closeNotified": false
   },
   {
-    "id": "29",
+    "id": "27",
     "name": "Droom Technology",
     "symbol": "DROOMTE",
     "category": "Mainboard",
@@ -2258,7 +2088,7 @@
     "closeNotified": false
   },
   {
-    "id": "30",
+    "id": "28",
     "name": "Puranik Builders",
     "symbol": "PURANIK",
     "category": "Mainboard",
@@ -2324,6 +2154,176 @@
     "isAllotmentDone": false,
     "rhpPdfUrl": "https://www.google.com/search?q=Puranik+Builders+IPO+RHP+file+SEBI",
     "drhpPdfUrl": "https://www.sebi.gov.in/web/?file=https://www.sebi.gov.in/sebi_data/attachdocs/sep-2022/1663916527724.pdf#page=1&zoom=page-width,-16,764",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "29",
+    "name": "Svatantra Microfin",
+    "symbol": "SVATANTRA",
+    "category": "Mainboard",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 2116.0,
+    "issuePriceMin": 104.0,
+    "issuePriceMax": 110.0,
+    "lotSize": 136,
+    "openDate": "2026-12-16",
+    "closeDate": "2026-12-18",
+    "allotmentDate": "2026-12-21",
+    "listingDate": "2026-12-23",
+    "gmpAmount": 1.0,
+    "gmpPercent": 0.91,
+    "gmpHistory": [
+      {
+        "dateLabel": "12 Dec",
+        "amount": 6.0
+      },
+      {
+        "dateLabel": "15 Dec",
+        "amount": 6.0
+      },
+      {
+        "dateLabel": "16 Dec",
+        "amount": 2.0
+      },
+      {
+        "dateLabel": "17 Dec",
+        "amount": 1.0
+      },
+      {
+        "dateLabel": "18 Dec",
+        "amount": 1.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "Axis Capital Ltd.",
+      "Avendus Capital Pvt.Ltd.",
+      "IIFL Capital Services Ltd.",
+      "Kotak Mahindra Capital Co.Ltd.",
+      "SBI Capital Markets Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 2465.2,
+        "pat": 345.1,
+        "netWorth": 2369.8
+      },
+      {
+        "year": "FY25",
+        "revenue": 3494.0,
+        "pat": 445.4,
+        "netWorth": 3569.7
+      },
+      {
+        "year": "FY26",
+        "revenue": 2808.2,
+        "pat": 695.3,
+        "netWorth": 3021.7
+      }
+    ],
+    "subscriptionTotal": 2.25,
+    "subscriptionRetail": 1.14,
+    "subscriptionHNI": 1.68,
+    "subscriptionQIB": 5.36,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "MUFG Intime India Private Limited",
+    "registrarUrl": "https://in.mpms.mufg.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/svatantra-microfin-limited-rhp_106218.html",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "30",
+    "name": "Sillverton Industries",
+    "symbol": "SILLVERTON",
+    "category": "Mainboard",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 425.0,
+    "issuePriceMin": 68.0,
+    "issuePriceMax": 72.0,
+    "lotSize": 208,
+    "openDate": "2026-12-16",
+    "closeDate": "2026-12-18",
+    "allotmentDate": "2026-12-21",
+    "listingDate": "2026-12-23",
+    "gmpAmount": 6.0,
+    "gmpPercent": 8.33,
+    "gmpHistory": [
+      {
+        "dateLabel": "12 Dec",
+        "amount": 10.0
+      },
+      {
+        "dateLabel": "15 Dec",
+        "amount": 8.5
+      },
+      {
+        "dateLabel": "16 Dec",
+        "amount": 10.0
+      },
+      {
+        "dateLabel": "17 Dec",
+        "amount": 6.0
+      },
+      {
+        "dateLabel": "18 Dec",
+        "amount": 6.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "Pantomath Capital Advisors Pvt.Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 890.1,
+        "pat": 88.6,
+        "netWorth": 331.4
+      },
+      {
+        "year": "FY25",
+        "revenue": 1008.3,
+        "pat": 103.8,
+        "netWorth": 435.1
+      },
+      {
+        "year": "FY26",
+        "revenue": 646.4,
+        "pat": 75.5,
+        "netWorth": 612.6
+      }
+    ],
+    "subscriptionTotal": 7.32,
+    "subscriptionRetail": 6.3,
+    "subscriptionHNI": 16.75,
+    "subscriptionQIB": 3.23,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "Bigshare Services Private Limited",
+    "registrarUrl": "https://www.bigshareonline.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://sillvertonindustries.com/assets/downloads/rhp/red-herring-prospectus.pdf",
+    "drhpPdfUrl": "",
     "openNotified": false,
     "closeNotified": false
   },
@@ -2397,7 +2397,7 @@
         "netWorth": 44.1
       }
     ],
-    "subscriptionTotal": 2.1217,
+    "subscriptionTotal": 2.15,
     "subscriptionRetail": 2.1,
     "subscriptionHNI": 2.13,
     "subscriptionQIB": 3.76,
@@ -2482,7 +2482,7 @@
         "netWorth": 54.8
       }
     ],
-    "subscriptionTotal": 21.9217,
+    "subscriptionTotal": 21.56,
     "subscriptionRetail": 15.15,
     "subscriptionHNI": 33.96,
     "subscriptionQIB": 24.72,
@@ -2566,7 +2566,7 @@
         "netWorth": 17.4
       }
     ],
-    "subscriptionTotal": 1.1417,
+    "subscriptionTotal": 1.18,
     "subscriptionRetail": 0.33,
     "subscriptionHNI": 1.97,
     "subscriptionQIB": 1.06,
@@ -2650,7 +2650,7 @@
         "netWorth": 12.2
       }
     ],
-    "subscriptionTotal": 64.5217,
+    "subscriptionTotal": 63.45,
     "subscriptionRetail": 70.44,
     "subscriptionHNI": 58.6,
     "subscriptionQIB": 0.0,
@@ -2720,7 +2720,7 @@
     "leadManagers": [],
     "anchorPortionCr": 0.0,
     "financials": [],
-    "subscriptionTotal": 1.8915,
+    "subscriptionTotal": 1.73,
     "subscriptionRetail": 2.88,
     "subscriptionHNI": 1.58,
     "subscriptionQIB": 1.71,
@@ -2813,7 +2813,7 @@
         "netWorth": 222.0
       }
     ],
-    "subscriptionTotal": 132.6415,
+    "subscriptionTotal": 132.15,
     "subscriptionRetail": 82.54,
     "subscriptionHNI": 146.42,
     "subscriptionQIB": 143.64,
@@ -2901,7 +2901,7 @@
         "netWorth": 42.6
       }
     ],
-    "subscriptionTotal": 2.1815,
+    "subscriptionTotal": 2.23,
     "subscriptionRetail": 2.18,
     "subscriptionHNI": 2.12,
     "subscriptionQIB": 3.88,
@@ -2994,7 +2994,7 @@
         "netWorth": 253.1
       }
     ],
-    "subscriptionTotal": 66.1614,
+    "subscriptionTotal": 62.36,
     "subscriptionRetail": 16.92,
     "subscriptionHNI": 70.77,
     "subscriptionQIB": 148.87,
@@ -3088,7 +3088,7 @@
         "netWorth": 2524.0
       }
     ],
-    "subscriptionTotal": 2.8514,
+    "subscriptionTotal": 2.76,
     "subscriptionRetail": 0.61,
     "subscriptionHNI": 2.15,
     "subscriptionQIB": 7.3,
@@ -3182,7 +3182,7 @@
         "netWorth": 3336.7
       }
     ],
-    "subscriptionTotal": 1.111,
+    "subscriptionTotal": 1.05,
     "subscriptionRetail": 0.17,
     "subscriptionHNI": 0.55,
     "subscriptionQIB": 3.13,
@@ -3277,7 +3277,7 @@
         "netWorth": 4706.0
       }
     ],
-    "subscriptionTotal": 4.511,
+    "subscriptionTotal": 4.34,
     "subscriptionRetail": 0.91,
     "subscriptionHNI": 1.82,
     "subscriptionQIB": 13.05,
@@ -3363,7 +3363,7 @@
         "netWorth": 17.6
       }
     ],
-    "subscriptionTotal": 1.4411,
+    "subscriptionTotal": 1.48,
     "subscriptionRetail": 2.54,
     "subscriptionHNI": 0.34,
     "subscriptionQIB": 0.0,
@@ -3456,7 +3456,7 @@
         "netWorth": 38.8
       }
     ],
-    "subscriptionTotal": 1.4311,
+    "subscriptionTotal": 1.48,
     "subscriptionRetail": 0.84,
     "subscriptionHNI": 1.39,
     "subscriptionQIB": 5.61,
@@ -3548,7 +3548,7 @@
         "netWorth": 25.8
       }
     ],
-    "subscriptionTotal": 3.791,
+    "subscriptionTotal": 3.83,
     "subscriptionRetail": 3.45,
     "subscriptionHNI": 7.16,
     "subscriptionQIB": 1.8,
@@ -3641,7 +3641,7 @@
         "netWorth": 176.8
       }
     ],
-    "subscriptionTotal": 1.061,
+    "subscriptionTotal": 0.99,
     "subscriptionRetail": 0.34,
     "subscriptionHNI": 0.31,
     "subscriptionQIB": 2.87,
@@ -3711,7 +3711,7 @@
     "leadManagers": [],
     "anchorPortionCr": 0.0,
     "financials": [],
-    "subscriptionTotal": 83.031,
+    "subscriptionTotal": 81.75,
     "subscriptionRetail": 35.41,
     "subscriptionHNI": 227.9,
     "subscriptionQIB": 65.14,
@@ -3803,7 +3803,7 @@
         "netWorth": 41.0
       }
     ],
-    "subscriptionTotal": 7.699,
+    "subscriptionTotal": 7.6,
     "subscriptionRetail": 5.68,
     "subscriptionHNI": 17.84,
     "subscriptionQIB": 3.52,
@@ -3895,7 +3895,7 @@
         "netWorth": 148.9
       }
     ],
-    "subscriptionTotal": 2.989,
+    "subscriptionTotal": 2.94,
     "subscriptionRetail": 2.61,
     "subscriptionHNI": 5.9,
     "subscriptionQIB": 1.45,
@@ -3988,7 +3988,7 @@
         "netWorth": 45.2
       }
     ],
-    "subscriptionTotal": 1.759,
+    "subscriptionTotal": 1.8,
     "subscriptionRetail": 2.93,
     "subscriptionHNI": 0.56,
     "subscriptionQIB": 0.0,
@@ -4080,7 +4080,7 @@
         "netWorth": 23.9
       }
     ],
-    "subscriptionTotal": 21.149,
+    "subscriptionTotal": 21.17,
     "subscriptionRetail": 2.4,
     "subscriptionHNI": 77.01,
     "subscriptionQIB": 11.65,
@@ -4174,7 +4174,7 @@
         "netWorth": 3890.0
       }
     ],
-    "subscriptionTotal": 1.978,
+    "subscriptionTotal": 1.91,
     "subscriptionRetail": 2.0,
     "subscriptionHNI": 2.85,
     "subscriptionQIB": 1.52,
@@ -4267,7 +4267,7 @@
         "netWorth": 198.2
       }
     ],
-    "subscriptionTotal": 0.968,
+    "subscriptionTotal": 0.95,
     "subscriptionRetail": 0.81,
     "subscriptionHNI": 0.12,
     "subscriptionQIB": 1.42,
@@ -4359,7 +4359,7 @@
         "netWorth": 289.5
       }
     ],
-    "subscriptionTotal": 3.58,
+    "subscriptionTotal": 3.25,
     "subscriptionRetail": 5.35,
     "subscriptionHNI": 5.33,
     "subscriptionQIB": 1.98,
