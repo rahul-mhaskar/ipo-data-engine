@@ -61,7 +61,7 @@
         "netWorth": 596.5
       }
     ],
-    "subscriptionTotal": 0.0,
+    "subscriptionTotal": 0.84,
     "subscriptionRetail": 0.0,
     "subscriptionHNI": 0.0,
     "subscriptionQIB": 0.0,
@@ -128,7 +128,7 @@
         "netWorth": 18.7
       }
     ],
-    "subscriptionTotal": 0.0,
+    "subscriptionTotal": 0.15,
     "subscriptionRetail": 0.0,
     "subscriptionHNI": 0.0,
     "subscriptionQIB": 0.0,
@@ -174,7 +174,7 @@
     "leadManagers": [],
     "anchorPortionCr": 0.0,
     "financials": [],
-    "subscriptionTotal": 0.0,
+    "subscriptionTotal": 0.01,
     "subscriptionRetail": 0.0,
     "subscriptionHNI": 0.0,
     "subscriptionQIB": 0.0,
@@ -258,7 +258,7 @@
         "netWorth": 96.7
       }
     ],
-    "subscriptionTotal": 1.17,
+    "subscriptionTotal": 1.28,
     "subscriptionRetail": 0.31,
     "subscriptionHNI": 0.21,
     "subscriptionQIB": 10.71,
@@ -339,7 +339,7 @@
         "netWorth": 2458.7
       }
     ],
-    "subscriptionTotal": 0.56,
+    "subscriptionTotal": 1.26,
     "subscriptionRetail": 0.86,
     "subscriptionHNI": 1.46,
     "subscriptionQIB": 0.22,
@@ -411,7 +411,7 @@
         "netWorth": 70.4
       }
     ],
-    "subscriptionTotal": 1.32,
+    "subscriptionTotal": 1.38,
     "subscriptionRetail": 0.09,
     "subscriptionHNI": 4.53,
     "subscriptionQIB": 12.93,
@@ -483,7 +483,7 @@
         "netWorth": 0.0
       }
     ],
-    "subscriptionTotal": 0.04,
+    "subscriptionTotal": 0.06,
     "subscriptionRetail": 0.04,
     "subscriptionHNI": 0.16,
     "subscriptionQIB": 0.0,
@@ -559,7 +559,7 @@
         "netWorth": 204.6
       }
     ],
-    "subscriptionTotal": 0.25,
+    "subscriptionTotal": 0.51,
     "subscriptionRetail": 0.2,
     "subscriptionHNI": 1.31,
     "subscriptionQIB": 0.17,
@@ -642,7 +642,7 @@
         "netWorth": 612.6
       }
     ],
-    "subscriptionTotal": 1.74,
+    "subscriptionTotal": 3.01,
     "subscriptionRetail": 1.93,
     "subscriptionHNI": 3.92,
     "subscriptionQIB": 1.64,
@@ -729,7 +729,7 @@
         "netWorth": 3021.7
       }
     ],
-    "subscriptionTotal": 0.18,
+    "subscriptionTotal": 0.63,
     "subscriptionRetail": 0.27,
     "subscriptionHNI": 0.16,
     "subscriptionQIB": 1.14,
@@ -2357,251 +2357,6 @@
   },
   {
     "id": "31",
-    "name": "Alps Digital Devices",
-    "symbol": "ADD",
-    "category": "SME",
-    "status": "CLOSED",
-    "logoUrl": null,
-    "issueSizeCr": 56.0,
-    "issuePriceMin": 112.0,
-    "issuePriceMax": 118.0,
-    "lotSize": 1200,
-    "openDate": "2026-12-15",
-    "closeDate": "2026-12-17",
-    "allotmentDate": "2026-12-18",
-    "listingDate": "2026-12-22",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "12 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "15 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "16 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "17 Dec",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Indcap Advisors Pvt.ltd.",
-      "Hem Finlease Pvt.Ltd.",
-      "Hem Securities Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 587.0,
-        "pat": 6.6,
-        "netWorth": 10.9
-      },
-      {
-        "year": "FY25",
-        "revenue": 684.9,
-        "pat": 7.8,
-        "netWorth": 19.6
-      },
-      {
-        "year": "FY26",
-        "revenue": 1010.7,
-        "pat": 18.6,
-        "netWorth": 54.8
-      }
-    ],
-    "subscriptionTotal": 21.56,
-    "subscriptionRetail": 15.15,
-    "subscriptionHNI": 33.96,
-    "subscriptionQIB": 24.72,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "CAMEO CORPORATE SERVICES LIMITED",
-    "registrarUrl": "https://cameoindia.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://hemadmin.hemsecurities.com/images/Files/offer/3274.pdf",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "32",
-    "name": "Paptech Corp",
-    "symbol": "PAPTECH",
-    "category": "SME",
-    "status": "CLOSED",
-    "logoUrl": null,
-    "issueSizeCr": 39.0,
-    "issuePriceMin": 95.0,
-    "issuePriceMax": 100.0,
-    "lotSize": 1200,
-    "openDate": "2026-12-15",
-    "closeDate": "2026-12-17",
-    "allotmentDate": "2026-12-18",
-    "listingDate": "2026-12-22",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "12 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "15 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "16 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "17 Dec",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Aryaman Financial Services Ltd.",
-      "Aryaman Capital Markets Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 72.3,
-        "pat": 0.8,
-        "netWorth": -0.1
-      },
-      {
-        "year": "FY25",
-        "revenue": 147.6,
-        "pat": 3.5,
-        "netWorth": 8.4
-      },
-      {
-        "year": "FY26",
-        "revenue": 70.2,
-        "pat": 1.8,
-        "netWorth": 17.4
-      }
-    ],
-    "subscriptionTotal": 1.18,
-    "subscriptionRetail": 0.33,
-    "subscriptionHNI": 1.97,
-    "subscriptionQIB": 1.06,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "MUFG Intime India Private Limited",
-    "registrarUrl": "https://in.mpms.mufg.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://www.afsl.co.in/pdfnew/Paptech%20RHP.pdf",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "33",
-    "name": "Meta Tech Ventures",
-    "symbol": "METATECH",
-    "category": "SME",
-    "status": "CLOSED",
-    "logoUrl": null,
-    "issueSizeCr": 16.0,
-    "issuePriceMin": 77.0,
-    "issuePriceMax": 77.0,
-    "lotSize": 1600,
-    "openDate": "2026-12-15",
-    "closeDate": "2026-12-17",
-    "allotmentDate": "2026-12-18",
-    "listingDate": "2026-12-22",
-    "gmpAmount": 8.0,
-    "gmpPercent": 10.39,
-    "gmpHistory": [
-      {
-        "dateLabel": "12 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "15 Dec",
-        "amount": 8.0
-      },
-      {
-        "dateLabel": "16 Dec",
-        "amount": 8.0
-      },
-      {
-        "dateLabel": "17 Dec",
-        "amount": 8.0
-      },
-      {
-        "dateLabel": "18 Dec",
-        "amount": 8.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Finshore Management Services Ltd.",
-      "Anant Securities Pvt.Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 5.7,
-        "pat": 0.1,
-        "netWorth": 5.6
-      },
-      {
-        "year": "FY25",
-        "revenue": 10.3,
-        "pat": 1.2,
-        "netWorth": 6.8
-      },
-      {
-        "year": "FY26",
-        "revenue": 3.4,
-        "pat": 1.4,
-        "netWorth": 12.2
-      }
-    ],
-    "subscriptionTotal": 63.45,
-    "subscriptionRetail": 70.44,
-    "subscriptionHNI": 58.6,
-    "subscriptionQIB": 0.0,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "KFIN TECHNOLOGIES LIMITED",
-    "registrarUrl": "https://www.kfintech.com",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "34",
     "name": "Dasra Healthcare",
     "symbol": "DASRA",
     "category": "SME",
@@ -2685,6 +2440,251 @@
     "closeNotified": false
   },
   {
+    "id": "32",
+    "name": "Meta Tech Ventures",
+    "symbol": "METATECH",
+    "category": "SME",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 16.0,
+    "issuePriceMin": 77.0,
+    "issuePriceMax": 77.0,
+    "lotSize": 1600,
+    "openDate": "2026-12-15",
+    "closeDate": "2026-12-17",
+    "allotmentDate": "2026-12-18",
+    "listingDate": "2026-12-22",
+    "gmpAmount": 8.0,
+    "gmpPercent": 10.39,
+    "gmpHistory": [
+      {
+        "dateLabel": "12 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "15 Dec",
+        "amount": 8.0
+      },
+      {
+        "dateLabel": "16 Dec",
+        "amount": 8.0
+      },
+      {
+        "dateLabel": "17 Dec",
+        "amount": 8.0
+      },
+      {
+        "dateLabel": "18 Dec",
+        "amount": 8.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "Finshore Management Services Ltd.",
+      "Anant Securities Pvt.Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 5.7,
+        "pat": 0.1,
+        "netWorth": 5.6
+      },
+      {
+        "year": "FY25",
+        "revenue": 10.3,
+        "pat": 1.2,
+        "netWorth": 6.8
+      },
+      {
+        "year": "FY26",
+        "revenue": 3.4,
+        "pat": 1.4,
+        "netWorth": 12.2
+      }
+    ],
+    "subscriptionTotal": 63.45,
+    "subscriptionRetail": 70.44,
+    "subscriptionHNI": 58.6,
+    "subscriptionQIB": 0.0,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "KFIN TECHNOLOGIES LIMITED",
+    "registrarUrl": "https://www.kfintech.com",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "33",
+    "name": "Paptech Corp",
+    "symbol": "PAPTECH",
+    "category": "SME",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 39.0,
+    "issuePriceMin": 95.0,
+    "issuePriceMax": 100.0,
+    "lotSize": 1200,
+    "openDate": "2026-12-15",
+    "closeDate": "2026-12-17",
+    "allotmentDate": "2026-12-18",
+    "listingDate": "2026-12-22",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "12 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "15 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "16 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "17 Dec",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "Aryaman Financial Services Ltd.",
+      "Aryaman Capital Markets Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 72.3,
+        "pat": 0.8,
+        "netWorth": -0.1
+      },
+      {
+        "year": "FY25",
+        "revenue": 147.6,
+        "pat": 3.5,
+        "netWorth": 8.4
+      },
+      {
+        "year": "FY26",
+        "revenue": 70.2,
+        "pat": 1.8,
+        "netWorth": 17.4
+      }
+    ],
+    "subscriptionTotal": 1.18,
+    "subscriptionRetail": 0.33,
+    "subscriptionHNI": 1.97,
+    "subscriptionQIB": 1.06,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "MUFG Intime India Private Limited",
+    "registrarUrl": "https://in.mpms.mufg.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://www.afsl.co.in/pdfnew/Paptech%20RHP.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "34",
+    "name": "Alps Digital Devices",
+    "symbol": "ADD",
+    "category": "SME",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 56.0,
+    "issuePriceMin": 112.0,
+    "issuePriceMax": 118.0,
+    "lotSize": 1200,
+    "openDate": "2026-12-15",
+    "closeDate": "2026-12-17",
+    "allotmentDate": "2026-12-18",
+    "listingDate": "2026-12-22",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "12 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "15 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "16 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "17 Dec",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "Indcap Advisors Pvt.ltd.",
+      "Hem Finlease Pvt.Ltd.",
+      "Hem Securities Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 587.0,
+        "pat": 6.6,
+        "netWorth": 10.9
+      },
+      {
+        "year": "FY25",
+        "revenue": 684.9,
+        "pat": 7.8,
+        "netWorth": 19.6
+      },
+      {
+        "year": "FY26",
+        "revenue": 1010.7,
+        "pat": 18.6,
+        "netWorth": 54.8
+      }
+    ],
+    "subscriptionTotal": 21.56,
+    "subscriptionRetail": 15.15,
+    "subscriptionHNI": 33.96,
+    "subscriptionQIB": 24.72,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "CAMEO CORPORATE SERVICES LIMITED",
+    "registrarUrl": "https://cameoindia.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://hemadmin.hemsecurities.com/images/Files/offer/3274.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
     "id": "35",
     "name": "Oravel Stays (OYO)",
     "symbol": "PRISMOYO",
@@ -2744,7 +2744,7 @@
     "subscriptionRetail": 2.88,
     "subscriptionHNI": 1.58,
     "subscriptionQIB": 1.71,
-    "listingPrice": 0.0,
+    "listingPrice": 13.5,
     "listingGainPercent": 0.0,
     "registrarName": "MUFG Intime India Private Limited",
     "registrarUrl": "https://in.mpms.mufg.com/",
@@ -2756,94 +2756,6 @@
   },
   {
     "id": "36",
-    "name": "Govindah Nutrition",
-    "symbol": "GOVIN",
-    "category": "SME",
-    "status": "CLOSED",
-    "logoUrl": null,
-    "issueSizeCr": 72.0,
-    "issuePriceMin": 169.0,
-    "issuePriceMax": 178.0,
-    "lotSize": 800,
-    "openDate": "2026-12-11",
-    "closeDate": "2026-12-15",
-    "allotmentDate": "2026-12-16",
-    "listingDate": "2026-12-18",
-    "gmpAmount": 1.0,
-    "gmpPercent": 0.56,
-    "gmpHistory": [
-      {
-        "dateLabel": "11 Dec",
-        "amount": 10.0
-      },
-      {
-        "dateLabel": "12 Dec",
-        "amount": 20.0
-      },
-      {
-        "dateLabel": "15 Dec",
-        "amount": 1.0
-      },
-      {
-        "dateLabel": "16 Dec",
-        "amount": 1.0
-      },
-      {
-        "dateLabel": "17 Dec",
-        "amount": 1.0
-      },
-      {
-        "dateLabel": "18 Dec",
-        "amount": 1.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Corpwis Advisors Pvt.ltd.",
-      "Giriraj Stock Broking Pvt.Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 139.6,
-        "pat": 3.3,
-        "netWorth": 8.9
-      },
-      {
-        "year": "FY25",
-        "revenue": 177.2,
-        "pat": 8.0,
-        "netWorth": 26.6
-      },
-      {
-        "year": "FY26",
-        "revenue": 64.5,
-        "pat": 4.3,
-        "netWorth": 42.6
-      }
-    ],
-    "subscriptionTotal": 2.23,
-    "subscriptionRetail": 2.18,
-    "subscriptionHNI": 2.12,
-    "subscriptionQIB": 3.88,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "Bigshare Services Private Limited ",
-    "registrarUrl": "https://www.bigshareonline.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/govindah-nutrition-limited_106135.html",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "37",
     "name": "Atomberg Technologies",
     "symbol": "ATOMBERG",
     "category": "Mainboard",
@@ -2925,12 +2837,100 @@
     "subscriptionRetail": 82.54,
     "subscriptionHNI": 146.42,
     "subscriptionQIB": 143.64,
-    "listingPrice": 0.0,
+    "listingPrice": 166.0,
     "listingGainPercent": 0.0,
     "registrarName": "MUFG Intime India Private Limited  ",
     "registrarUrl": "https://in.mpms.mufg.com/",
     "isAllotmentDone": false,
     "rhpPdfUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-rhp_91873.html",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "37",
+    "name": "Govindah Nutrition",
+    "symbol": "GOVIN",
+    "category": "SME",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 72.0,
+    "issuePriceMin": 169.0,
+    "issuePriceMax": 178.0,
+    "lotSize": 800,
+    "openDate": "2026-12-11",
+    "closeDate": "2026-12-15",
+    "allotmentDate": "2026-12-16",
+    "listingDate": "2026-12-18",
+    "gmpAmount": 1.0,
+    "gmpPercent": 0.56,
+    "gmpHistory": [
+      {
+        "dateLabel": "11 Dec",
+        "amount": 10.0
+      },
+      {
+        "dateLabel": "12 Dec",
+        "amount": 20.0
+      },
+      {
+        "dateLabel": "15 Dec",
+        "amount": 1.0
+      },
+      {
+        "dateLabel": "16 Dec",
+        "amount": 1.0
+      },
+      {
+        "dateLabel": "17 Dec",
+        "amount": 1.0
+      },
+      {
+        "dateLabel": "18 Dec",
+        "amount": 1.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "Corpwis Advisors Pvt.ltd.",
+      "Giriraj Stock Broking Pvt.Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 139.6,
+        "pat": 3.3,
+        "netWorth": 8.9
+      },
+      {
+        "year": "FY25",
+        "revenue": 177.2,
+        "pat": 8.0,
+        "netWorth": 26.6
+      },
+      {
+        "year": "FY26",
+        "revenue": 64.5,
+        "pat": 4.3,
+        "netWorth": 42.6
+      }
+    ],
+    "subscriptionTotal": 2.23,
+    "subscriptionRetail": 2.18,
+    "subscriptionHNI": 2.12,
+    "subscriptionQIB": 3.88,
+    "listingPrice": 142.4,
+    "listingGainPercent": 0.0,
+    "registrarName": "Bigshare Services Private Limited ",
+    "registrarUrl": "https://www.bigshareonline.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/govindah-nutrition-limited_106135.html",
     "drhpPdfUrl": "",
     "openNotified": false,
     "closeNotified": false

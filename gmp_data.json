@@ -29,18 +29,18 @@
     "gmp": 33.18,
     "last_updated": "18 Dec"
   },
-  "aparadvertisersu": {
-    "name": "Apar Advertisers BSE SME U",
+  "aparadvertiserso": {
+    "name": "Apar Advertisers BSE SME O",
     "gmp": 18.8,
     "last_updated": "18 Dec"
   },
-  "ndrinvittrustinvitu": {
-    "name": "NDR InvIT Trust InvIT IPO U",
+  "ndrinvittrustinvito": {
+    "name": "NDR InvIT Trust InvIT IPO O",
     "gmp": 750.0,
     "last_updated": "18 Dec"
   },
-  "anjalilabtechu": {
-    "name": "Anjali Labtech IPO U",
+  "anjalilabtecho": {
+    "name": "Anjali Labtech IPO O",
     "gmp": 1100.0,
     "last_updated": "18 Dec"
   },
@@ -69,13 +69,13 @@
     "gmp": 306.72,
     "last_updated": "18 Dec"
   },
-  "sillvertono": {
-    "name": "Sillverton Industries IPO O",
+  "sillvertonct": {
+    "name": "Sillverton Industries IPO CT",
     "gmp": 425.0,
     "last_updated": "18 Dec"
   },
-  "svatantramicrofino": {
-    "name": "Svatantra Microfin IPO O",
+  "svatantramicrofinct": {
+    "name": "Svatantra Microfin IPO CT",
     "gmp": 2115.0,
     "last_updated": "18 Dec"
   },
@@ -99,24 +99,24 @@
     "gmp": 56.75,
     "last_updated": "18 Dec"
   },
-  "govindahnutritionc": {
-    "name": "Govindah Nutrition BSE SME C",
+  "sobofilmsholdingscallotted": {
+    "name": "Sobo Films Holdings BSE SME C Allotted",
+    "gmp": 27.8,
+    "last_updated": "18 Dec"
+  },
+  "govindahnutritionemailprotected20": {
+    "name": "Govindah Nutrition BSE SME [email protected] (-20%)",
     "gmp": 72.08,
     "last_updated": "18 Dec"
   },
-  "atombergtechnologiescallotted": {
-    "name": "Atomberg Technologies IPO C Allotted",
+  "atombergtechnologiesemailprotected3071": {
+    "name": "Atomberg Technologies IPO [email protected] (30.71%)",
     "gmp": 1329.36,
     "last_updated": "18 Dec"
   },
-  "oyoc": {
-    "name": "OYO IPO C",
+  "oyoemailprotected385": {
+    "name": "OYO IPO [email protected] (3.85%)",
     "gmp": 3350.0,
-    "last_updated": "18 Dec"
-  },
-  "sobofilmsholdingsc": {
-    "name": "Sobo Films Holdings BSE SME C",
-    "gmp": 27.8,
     "last_updated": "18 Dec"
   },
   "lalbabaengineeringemailprotected256": {
@@ -344,14 +344,9 @@
     "gmp": 0.0,
     "last_updated": "18 Dec"
   },
-  "alpsdigitaldevices": {
-    "name": "Alps Digital Devices",
-    "gmp": 0.0,
-    "last_updated": "18 Dec"
-  },
-  "paptechcorp": {
-    "name": "Paptech Corp",
-    "gmp": 0.0,
+  "dasrahealthcare": {
+    "name": "Dasra Healthcare",
+    "gmp": 25.0,
     "last_updated": "18 Dec"
   },
   "metatechventures": {
@@ -359,9 +354,14 @@
     "gmp": 8.0,
     "last_updated": "18 Dec"
   },
-  "dasrahealthcare": {
-    "name": "Dasra Healthcare",
-    "gmp": 25.0,
+  "paptechcorp": {
+    "name": "Paptech Corp",
+    "gmp": 0.0,
+    "last_updated": "18 Dec"
+  },
+  "alpsdigitaldevices": {
+    "name": "Alps Digital Devices",
+    "gmp": 0.0,
     "last_updated": "18 Dec"
   },
   "oravelstaysoyo": {
@@ -369,14 +369,14 @@
     "gmp": 0.0,
     "last_updated": "18 Dec"
   },
-  "govindahnutrition": {
-    "name": "Govindah Nutrition",
-    "gmp": 1.0,
-    "last_updated": "18 Dec"
-  },
   "atombergtechnologies": {
     "name": "Atomberg Technologies",
     "gmp": 49.0,
+    "last_updated": "18 Dec"
+  },
+  "govindahnutrition": {
+    "name": "Govindah Nutrition",
+    "gmp": 1.0,
     "last_updated": "18 Dec"
   },
   "lalbabaengineering": {
