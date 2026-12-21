@@ -24,6 +24,10 @@
       {
         "dateLabel": "21 Dec",
         "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
       }
     ],
     "issueStructure": {
@@ -94,6 +98,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -166,6 +174,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -241,6 +253,10 @@
       {
         "dateLabel": "21 Dec",
         "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
       }
     ],
     "issueStructure": {
@@ -313,6 +329,10 @@
       {
         "dateLabel": "21 Dec",
         "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
       }
     ],
     "issueStructure": {
@@ -346,7 +366,7 @@
         "netWorth": 91.1
       }
     ],
-    "subscriptionTotal": 0.43,
+    "subscriptionTotal": 0.4421,
     "subscriptionRetail": 0.1,
     "subscriptionHNI": 0.97,
     "subscriptionQIB": 3.33,
@@ -385,6 +405,10 @@
       {
         "dateLabel": "21 Dec",
         "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
       }
     ],
     "issueStructure": {
@@ -419,7 +443,7 @@
         "netWorth": 33.8
       }
     ],
-    "subscriptionTotal": 0.01,
+    "subscriptionTotal": 0.0221,
     "subscriptionRetail": 0.02,
     "subscriptionHNI": 0.01,
     "subscriptionQIB": 0.0,
@@ -507,7 +531,7 @@
         "netWorth": 596.5
       }
     ],
-    "subscriptionTotal": 9.99,
+    "subscriptionTotal": 15.9221,
     "subscriptionRetail": 11.99,
     "subscriptionHNI": 46.01,
     "subscriptionQIB": 0.23,
@@ -550,6 +574,10 @@
       {
         "dateLabel": "21 Dec",
         "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
       }
     ],
     "issueStructure": {
@@ -582,7 +610,7 @@
         "netWorth": 18.7
       }
     ],
-    "subscriptionTotal": 3.19,
+    "subscriptionTotal": 3.1221,
     "subscriptionRetail": 3.28,
     "subscriptionHNI": 4.62,
     "subscriptionQIB": 1.68,
@@ -625,6 +653,10 @@
       {
         "dateLabel": "21 Dec",
         "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
       }
     ],
     "issueStructure": {
@@ -636,7 +668,7 @@
     "leadManagers": [],
     "anchorPortionCr": 0.0,
     "financials": [],
-    "subscriptionTotal": 0.07,
+    "subscriptionTotal": 0.0121,
     "subscriptionRetail": 0.0,
     "subscriptionHNI": 0.54,
     "subscriptionQIB": 0.0,
@@ -669,10 +701,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -694,6 +722,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -739,10 +771,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -764,6 +792,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -832,10 +864,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -857,6 +885,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -924,10 +956,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -949,6 +977,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -994,10 +1026,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -1019,6 +1047,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -1088,10 +1120,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -1113,6 +1141,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -1183,10 +1215,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -1208,6 +1236,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -1281,10 +1313,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -1306,6 +1334,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -1378,10 +1410,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -1403,6 +1431,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -1448,10 +1480,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -1473,6 +1501,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -1546,10 +1578,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -1571,6 +1599,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -1616,10 +1648,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -1641,6 +1669,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -1686,10 +1718,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -1711,6 +1739,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -1756,10 +1788,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -1781,6 +1809,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -1826,10 +1858,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -1851,6 +1879,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -1896,10 +1928,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -1921,6 +1949,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -1966,10 +1998,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -1991,6 +2019,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -2036,10 +2068,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -2061,6 +2089,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -2219,10 +2251,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -2244,6 +2272,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -2321,7 +2353,7 @@
     },
     "leadManagers": [
       "SMC Capitals Ltd.",
-      "Marwadi Chandarana Intermediaries Brokers Pvt.ltd."
+      "Marwadi Chandarana Intermediaries Brokers Pvt.Ltd."
     ],
     "anchorPortionCr": 0.0,
     "financials": [
@@ -2344,7 +2376,7 @@
         "netWorth": 204.6
       }
     ],
-    "subscriptionTotal": 9.5,
+    "subscriptionTotal": 9.6921,
     "subscriptionRetail": 4.15,
     "subscriptionHNI": 16.35,
     "subscriptionQIB": 14.38,
@@ -2391,6 +2423,10 @@
       {
         "dateLabel": "21 Dec",
         "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
       }
     ],
     "issueStructure": {
@@ -2424,7 +2460,7 @@
         "netWorth": 70.4
       }
     ],
-    "subscriptionTotal": 4.44,
+    "subscriptionTotal": 4.3921,
     "subscriptionRetail": 0.7,
     "subscriptionHNI": 13.07,
     "subscriptionQIB": 61.44,
@@ -2471,6 +2507,10 @@
       {
         "dateLabel": "21 Dec",
         "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
       }
     ],
     "issueStructure": {
@@ -2504,7 +2544,7 @@
         "netWorth": 0.0
       }
     ],
-    "subscriptionTotal": 1.08,
+    "subscriptionTotal": 1.1221,
     "subscriptionRetail": 0.36,
     "subscriptionHNI": 1.53,
     "subscriptionQIB": 2.14,
@@ -2597,7 +2637,7 @@
         "netWorth": 2458.7
       }
     ],
-    "subscriptionTotal": 43.48,
+    "subscriptionTotal": 64.7521,
     "subscriptionRetail": 7.84,
     "subscriptionHNI": 46.57,
     "subscriptionQIB": 178.0,
@@ -2689,7 +2729,7 @@
         "netWorth": 96.7
       }
     ],
-    "subscriptionTotal": 8.46,
+    "subscriptionTotal": 8.5521,
     "subscriptionRetail": 4.91,
     "subscriptionHNI": 11.86,
     "subscriptionQIB": 12.43,
@@ -2784,7 +2824,7 @@
         "netWorth": 3021.7
       }
     ],
-    "subscriptionTotal": 2.25,
+    "subscriptionTotal": 2.4518,
     "subscriptionRetail": 1.14,
     "subscriptionHNI": 1.68,
     "subscriptionQIB": 5.36,
@@ -2875,7 +2915,7 @@
         "netWorth": 612.6
       }
     ],
-    "subscriptionTotal": 7.32,
+    "subscriptionTotal": 7.6618,
     "subscriptionRetail": 6.3,
     "subscriptionHNI": 16.75,
     "subscriptionQIB": 3.23,
@@ -2967,7 +3007,7 @@
         "netWorth": 44.1
       }
     ],
-    "subscriptionTotal": 2.15,
+    "subscriptionTotal": 2.1217,
     "subscriptionRetail": 2.1,
     "subscriptionHNI": 2.13,
     "subscriptionQIB": 3.76,
@@ -3022,6 +3062,10 @@
       {
         "dateLabel": "21 Dec",
         "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
       }
     ],
     "issueStructure": {
@@ -3057,7 +3101,7 @@
         "netWorth": 54.8
       }
     ],
-    "subscriptionTotal": 21.56,
+    "subscriptionTotal": 21.9217,
     "subscriptionRetail": 15.15,
     "subscriptionHNI": 33.96,
     "subscriptionQIB": 24.72,
@@ -3112,6 +3156,10 @@
       {
         "dateLabel": "21 Dec",
         "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
       }
     ],
     "issueStructure": {
@@ -3145,7 +3193,7 @@
         "netWorth": 17.4
       }
     ],
-    "subscriptionTotal": 1.18,
+    "subscriptionTotal": 1.1417,
     "subscriptionRetail": 0.33,
     "subscriptionHNI": 1.97,
     "subscriptionQIB": 1.06,
@@ -3237,7 +3285,7 @@
         "netWorth": 12.2
       }
     ],
-    "subscriptionTotal": 63.45,
+    "subscriptionTotal": 64.5217,
     "subscriptionRetail": 70.44,
     "subscriptionHNI": 58.6,
     "subscriptionQIB": 0.0,
@@ -3270,10 +3318,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.6
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.45
       },
@@ -3296,6 +3340,10 @@
       {
         "dateLabel": "21 Dec",
         "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
       }
     ],
     "issueStructure": {
@@ -3307,7 +3355,7 @@
     "leadManagers": [],
     "anchorPortionCr": 0.0,
     "financials": [],
-    "subscriptionTotal": 1.73,
+    "subscriptionTotal": 1.8915,
     "subscriptionRetail": 2.88,
     "subscriptionHNI": 1.58,
     "subscriptionQIB": 1.71,
@@ -3340,10 +3388,6 @@
     "gmpPercent": 38.58,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 40.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 50.0
       },
@@ -3365,6 +3409,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 49.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 49.0
       }
     ],
@@ -3400,7 +3448,7 @@
         "netWorth": 222.0
       }
     ],
-    "subscriptionTotal": 132.15,
+    "subscriptionTotal": 132.6415,
     "subscriptionRetail": 82.54,
     "subscriptionHNI": 146.42,
     "subscriptionQIB": 143.64,
@@ -3433,10 +3481,6 @@
     "gmpPercent": 0.56,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 10.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 20.0
       },
@@ -3458,6 +3502,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 1.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 1.0
       }
     ],
@@ -3492,7 +3540,7 @@
         "netWorth": 42.6
       }
     ],
-    "subscriptionTotal": 2.23,
+    "subscriptionTotal": 2.1815,
     "subscriptionRetail": 2.18,
     "subscriptionHNI": 2.12,
     "subscriptionQIB": 3.88,
@@ -3525,10 +3573,6 @@
     "gmpPercent": 27.01,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 83.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 80.0
       },
@@ -3550,6 +3594,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 114.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 114.0
       }
     ],
@@ -3585,7 +3633,7 @@
         "netWorth": 253.1
       }
     ],
-    "subscriptionTotal": 62.36,
+    "subscriptionTotal": 66.1614,
     "subscriptionRetail": 16.92,
     "subscriptionHNI": 70.77,
     "subscriptionQIB": 148.87,
@@ -3618,10 +3666,6 @@
     "gmpPercent": 1.68,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 2.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 4.0
       },
@@ -3643,6 +3687,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 3.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 3.0
       }
     ],
@@ -3679,7 +3727,7 @@
         "netWorth": 2524.0
       }
     ],
-    "subscriptionTotal": 2.76,
+    "subscriptionTotal": 2.8514,
     "subscriptionRetail": 0.61,
     "subscriptionHNI": 2.15,
     "subscriptionQIB": 7.3,
@@ -3712,10 +3760,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 3.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -3737,6 +3781,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -3773,7 +3821,7 @@
         "netWorth": 3336.7
       }
     ],
-    "subscriptionTotal": 1.05,
+    "subscriptionTotal": 1.111,
     "subscriptionRetail": 0.17,
     "subscriptionHNI": 0.55,
     "subscriptionQIB": 3.13,
@@ -3868,7 +3916,7 @@
         "netWorth": 4706.0
       }
     ],
-    "subscriptionTotal": 4.34,
+    "subscriptionTotal": 4.511,
     "subscriptionRetail": 0.91,
     "subscriptionHNI": 1.82,
     "subscriptionQIB": 13.05,
@@ -3954,7 +4002,7 @@
         "netWorth": 17.6
       }
     ],
-    "subscriptionTotal": 1.48,
+    "subscriptionTotal": 1.4411,
     "subscriptionRetail": 2.54,
     "subscriptionHNI": 0.34,
     "subscriptionQIB": 0.0,
@@ -3987,10 +4035,6 @@
     "gmpPercent": 0.47,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 2.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.5
       },
@@ -4012,6 +4056,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.5
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.5
       }
     ],
@@ -4047,7 +4095,7 @@
         "netWorth": 38.8
       }
     ],
-    "subscriptionTotal": 1.48,
+    "subscriptionTotal": 1.4311,
     "subscriptionRetail": 0.84,
     "subscriptionHNI": 1.39,
     "subscriptionQIB": 5.61,
@@ -4080,10 +4128,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -4105,6 +4149,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -4139,7 +4187,7 @@
         "netWorth": 25.8
       }
     ],
-    "subscriptionTotal": 3.83,
+    "subscriptionTotal": 3.791,
     "subscriptionRetail": 3.45,
     "subscriptionHNI": 7.16,
     "subscriptionQIB": 1.8,
@@ -4172,10 +4220,6 @@
     "gmpPercent": 2.7,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 1.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.5
       },
@@ -4197,6 +4241,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 6.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 6.0
       }
     ],
@@ -4232,7 +4280,7 @@
         "netWorth": 176.8
       }
     ],
-    "subscriptionTotal": 0.99,
+    "subscriptionTotal": 1.061,
     "subscriptionRetail": 0.34,
     "subscriptionHNI": 0.31,
     "subscriptionQIB": 2.87,
@@ -4265,10 +4313,6 @@
     "gmpPercent": 10.83,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 21.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 24.0
       },
@@ -4291,6 +4335,10 @@
       {
         "dateLabel": "21 Dec",
         "amount": 26.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 26.0
       }
     ],
     "issueStructure": {
@@ -4302,7 +4350,7 @@
     "leadManagers": [],
     "anchorPortionCr": 0.0,
     "financials": [],
-    "subscriptionTotal": 81.75,
+    "subscriptionTotal": 83.031,
     "subscriptionRetail": 35.41,
     "subscriptionHNI": 227.9,
     "subscriptionQIB": 65.14,
@@ -4335,10 +4383,6 @@
     "gmpPercent": 4.29,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 3.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 2.0
       },
@@ -4360,6 +4404,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 3.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 3.0
       }
     ],
@@ -4394,7 +4442,7 @@
         "netWorth": 41.0
       }
     ],
-    "subscriptionTotal": 7.6,
+    "subscriptionTotal": 7.699,
     "subscriptionRetail": 5.68,
     "subscriptionHNI": 17.84,
     "subscriptionQIB": 3.52,
@@ -4427,10 +4475,6 @@
     "gmpPercent": 0.33,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.5
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.5
       },
@@ -4452,6 +4496,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.5
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.5
       }
     ],
@@ -4486,7 +4534,7 @@
         "netWorth": 148.9
       }
     ],
-    "subscriptionTotal": 2.94,
+    "subscriptionTotal": 2.989,
     "subscriptionRetail": 2.61,
     "subscriptionHNI": 5.9,
     "subscriptionQIB": 1.45,
@@ -4519,10 +4567,6 @@
     "gmpPercent": 1.23,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 1.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 1.0
       },
@@ -4544,6 +4588,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 1.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 1.0
       }
     ],
@@ -4579,7 +4627,7 @@
         "netWorth": 45.2
       }
     ],
-    "subscriptionTotal": 1.8,
+    "subscriptionTotal": 1.759,
     "subscriptionRetail": 2.93,
     "subscriptionHNI": 0.56,
     "subscriptionQIB": 0.0,
@@ -4612,10 +4660,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -4637,6 +4681,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -4671,7 +4719,7 @@
         "netWorth": 23.9
       }
     ],
-    "subscriptionTotal": 21.17,
+    "subscriptionTotal": 21.149,
     "subscriptionRetail": 2.4,
     "subscriptionHNI": 77.01,
     "subscriptionQIB": 11.65,
@@ -4704,10 +4752,6 @@
     "gmpPercent": 2.54,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 12.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 12.0
       },
@@ -4729,6 +4773,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 12.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 12.0
       }
     ],
@@ -4798,10 +4846,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -4823,6 +4867,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -4858,7 +4906,7 @@
         "netWorth": 198.2
       }
     ],
-    "subscriptionTotal": 0.95,
+    "subscriptionTotal": 0.968,
     "subscriptionRetail": 0.81,
     "subscriptionHNI": 0.12,
     "subscriptionQIB": 1.42,
@@ -4891,10 +4939,6 @@
     "gmpPercent": 2.18,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 14.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 14.0
       },
@@ -4916,6 +4960,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 14.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 14.0
       }
     ],
@@ -4950,7 +4998,7 @@
         "netWorth": 289.5
       }
     ],
-    "subscriptionTotal": 3.25,
+    "subscriptionTotal": 3.58,
     "subscriptionRetail": 5.35,
     "subscriptionHNI": 5.33,
     "subscriptionQIB": 1.98,
@@ -4983,10 +5031,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -5008,6 +5052,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -5066,10 +5114,6 @@
     "gmpPercent": 32.42,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 213.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 213.0
       },
@@ -5091,6 +5135,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 213.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 213.0
       }
     ],
@@ -5159,10 +5207,6 @@
     "gmpPercent": 2.78,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 2.5
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 2.5
       },
@@ -5184,6 +5228,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 2.5
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 2.5
       }
     ],
@@ -5248,10 +5296,6 @@
     "gmpPercent": 19.62,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 12.75
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 12.75
       },
@@ -5273,6 +5317,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 12.75
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 12.75
       }
     ],
@@ -5337,10 +5385,6 @@
     "gmpPercent": 1.17,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 1.3
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 1.3
       },
@@ -5362,6 +5406,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 1.3
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 1.3
       }
     ],
@@ -5429,10 +5477,6 @@
     "gmpPercent": 7.56,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 13.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 13.0
       },
@@ -5454,6 +5498,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 13.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 13.0
       }
     ],
@@ -5520,10 +5568,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -5545,6 +5589,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -5612,10 +5660,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -5637,6 +5681,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -5771,10 +5819,6 @@
     "gmpPercent": 0.7,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 1.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 1.0
       },
@@ -5796,6 +5840,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 1.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 1.0
       }
     ],
@@ -5864,10 +5912,6 @@
     "gmpPercent": 0.51,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.7
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.7
       },
@@ -5889,6 +5933,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.7
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.7
       }
     ],
@@ -5959,10 +6007,6 @@
     "gmpPercent": 9.39,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 23.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 23.0
       },
@@ -5984,6 +6028,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 23.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 23.0
       }
     ],
@@ -6050,10 +6098,6 @@
     "gmpPercent": 6.25,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 17.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 17.0
       },
@@ -6075,6 +6119,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 17.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 17.0
       }
     ],
@@ -6143,10 +6191,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -6168,6 +6212,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -6235,10 +6283,6 @@
     "gmpPercent": 1.06,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 1.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 1.0
       },
@@ -6260,6 +6304,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 1.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 1.0
       }
     ],
@@ -6327,10 +6375,6 @@
     "gmpPercent": 66.46,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 105.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 105.0
       },
@@ -6352,6 +6396,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 105.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 105.0
       }
     ],
@@ -6419,10 +6467,6 @@
     "gmpPercent": 22.5,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 27.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 27.0
       },
@@ -6444,6 +6488,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 27.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 27.0
       }
     ],
@@ -6511,10 +6559,6 @@
     "gmpPercent": 4.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 8.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 8.0
       },
@@ -6536,6 +6580,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 8.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 8.0
       }
     ],
@@ -6604,10 +6652,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -6629,6 +6673,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -6696,10 +6744,6 @@
     "gmpPercent": 9.76,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 8.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 8.0
       },
@@ -6721,6 +6765,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 8.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 8.0
       }
     ],
@@ -6766,10 +6814,6 @@
     "gmpPercent": 6.79,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 11.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 11.0
       },
@@ -6791,6 +6835,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 11.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 11.0
       }
     ],
@@ -6857,10 +6905,6 @@
     "gmpPercent": 5.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 4.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 4.0
       },
@@ -6882,6 +6926,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 4.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 4.0
       }
     ],
@@ -6949,10 +6997,6 @@
     "gmpPercent": 0.49,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 1.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 1.0
       },
@@ -6974,6 +7018,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 1.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 1.0
       }
     ],
@@ -7041,10 +7089,6 @@
     "gmpPercent": 46.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 69.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 69.0
       },
@@ -7066,6 +7110,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 69.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 69.0
       }
     ],
@@ -7132,10 +7180,6 @@
     "gmpPercent": 4.7,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 15.5
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 15.5
       },
@@ -7157,6 +7201,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 15.5
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 15.5
       }
     ],
@@ -7225,10 +7273,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.6
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.45
       },
@@ -7250,6 +7294,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -7323,10 +7371,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -7348,6 +7392,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -7403,10 +7451,6 @@
     "gmpPercent": 3.24,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 54.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 54.0
       },
@@ -7428,6 +7472,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 54.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 54.0
       }
     ],
@@ -7497,10 +7545,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -7522,6 +7566,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -7583,10 +7631,6 @@
     "gmpPercent": 22.34,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 250.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 250.0
       },
@@ -7608,6 +7652,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 250.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 250.0
       }
     ],
@@ -7672,10 +7720,6 @@
     "gmpPercent": 3.61,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -7697,6 +7741,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 25.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 25.0
       }
     ],
@@ -7765,10 +7813,6 @@
     "gmpPercent": 4.94,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 17.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 17.0
       },
@@ -7790,6 +7834,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 17.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 17.0
       }
     ],
@@ -7830,10 +7878,6 @@
     "gmpPercent": 64.57,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 452.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 452.0
       },
@@ -7855,6 +7899,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 452.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 452.0
       }
     ],
@@ -7914,10 +7962,6 @@
     "gmpPercent": 3.91,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 7.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 7.0
       },
@@ -7939,6 +7983,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 7.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 7.0
       }
     ],
@@ -7998,10 +8046,6 @@
     "gmpPercent": 0.79,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 1.2
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 1.2
       },
@@ -8023,6 +8067,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 1.2
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 1.2
       }
     ],
@@ -8063,10 +8111,6 @@
     "gmpPercent": 11.26,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 66.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 66.0
       },
@@ -8088,6 +8132,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 66.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 66.0
       }
     ],
@@ -8147,10 +8195,6 @@
     "gmpPercent": 0.89,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 1.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 1.0
       },
@@ -8172,6 +8216,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 1.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 1.0
       }
     ],
@@ -8231,10 +8279,6 @@
     "gmpPercent": 4.67,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 13.5
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 13.5
       },
@@ -8256,6 +8300,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 13.5
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 13.5
       }
     ],
@@ -8315,10 +8363,6 @@
     "gmpPercent": 25.83,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 70.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 70.0
       },
@@ -8340,6 +8384,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 70.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 70.0
       }
     ],
@@ -8380,10 +8428,6 @@
     "gmpPercent": 5.56,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 3.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 3.0
       },
@@ -8405,6 +8449,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 3.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 3.0
       }
     ],
@@ -8445,10 +8493,6 @@
     "gmpPercent": 1.83,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 1.5
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 1.5
       },
@@ -8470,6 +8514,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 1.5
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 1.5
       }
     ],
@@ -8510,10 +8558,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -8535,6 +8579,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -8575,10 +8623,6 @@
     "gmpPercent": 21.94,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 43.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 43.0
       },
@@ -8600,6 +8644,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 43.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 43.0
       }
     ],
@@ -8640,10 +8688,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -8665,6 +8709,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -8705,10 +8753,6 @@
     "gmpPercent": 7.55,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 4.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 4.0
       },
@@ -8730,6 +8774,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 4.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 4.0
       }
     ],
@@ -8770,10 +8818,6 @@
     "gmpPercent": 58.82,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 50.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 50.0
       },
@@ -8795,6 +8839,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 50.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 50.0
       }
     ],
@@ -8835,10 +8883,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -8860,6 +8904,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -8900,10 +8948,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -8925,6 +8969,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -8965,10 +9013,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -8990,6 +9034,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -9030,10 +9078,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -9055,6 +9099,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -9095,10 +9143,6 @@
     "gmpPercent": 18.18,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 10.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 10.0
       },
@@ -9120,6 +9164,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 10.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 10.0
       }
     ],
@@ -9159,10 +9207,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -9184,6 +9228,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -9220,10 +9268,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -9245,6 +9289,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -9281,10 +9329,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -9306,6 +9350,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -9342,10 +9390,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -9367,6 +9411,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -9403,10 +9451,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -9428,6 +9472,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -9464,10 +9512,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -9489,6 +9533,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -9525,10 +9573,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -9550,6 +9594,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -9618,10 +9666,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -9643,6 +9687,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ],
@@ -9693,10 +9741,6 @@
     "financials": [],
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -9718,6 +9762,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ]
@@ -9752,10 +9800,6 @@
     "financials": [],
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 43.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 43.0
       },
@@ -9777,6 +9821,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 43.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 43.0
       }
     ]
@@ -9811,10 +9859,6 @@
     "financials": [],
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -9836,6 +9880,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ]
@@ -9870,10 +9918,6 @@
     "financials": [],
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -9895,6 +9939,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ]
@@ -9929,10 +9977,6 @@
     "financials": [],
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -9954,6 +9998,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ]
@@ -9988,10 +10036,6 @@
     "financials": [],
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -10013,6 +10057,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ]
@@ -10047,10 +10095,6 @@
     "financials": [],
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -10072,6 +10116,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ]
@@ -10106,10 +10154,6 @@
     "financials": [],
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -10131,6 +10175,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ]
@@ -10165,10 +10213,6 @@
     "financials": [],
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -10190,6 +10234,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ]
@@ -10224,10 +10272,6 @@
     "financials": [],
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -10249,6 +10293,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ]
@@ -10283,10 +10331,6 @@
     "financials": [],
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -10308,6 +10352,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ]
@@ -10342,10 +10390,6 @@
     "financials": [],
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -10367,6 +10411,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ]
@@ -10401,10 +10449,6 @@
     "financials": [],
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -10426,6 +10470,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ]
@@ -10460,10 +10508,6 @@
     "financials": [],
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -10485,6 +10529,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ]
@@ -10519,10 +10567,6 @@
     "financials": [],
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -10544,6 +10588,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ]
@@ -10578,10 +10626,6 @@
     "financials": [],
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -10603,6 +10647,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ]
@@ -10637,10 +10685,6 @@
     "financials": [],
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -10662,6 +10706,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ]
@@ -10694,10 +10742,6 @@
     "financials": [],
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -10719,6 +10763,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ]
@@ -10751,10 +10799,6 @@
     "financials": [],
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -10776,6 +10820,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ]
@@ -10808,10 +10856,6 @@
     "financials": [],
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -10833,6 +10877,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ]
@@ -10865,10 +10913,6 @@
     "financials": [],
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -10890,6 +10934,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ]
@@ -10922,10 +10970,6 @@
     "financials": [],
     "gmpHistory": [
       {
-        "dateLabel": "11 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "12 Dec",
         "amount": 0.0
       },
@@ -10947,6 +10991,10 @@
       },
       {
         "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
         "amount": 0.0
       }
     ]
