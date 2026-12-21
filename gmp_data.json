@@ -244,26 +244,6 @@
     "gmp": 0.0,
     "last_updated": "21 Dec"
   },
-  "applcontainers": {
-    "name": "Appl Containers",
-    "gmp": 26.0,
-    "last_updated": "21 Dec"
-  },
-  "carlsbergindia": {
-    "name": "Carlsberg India",
-    "gmp": 90.0,
-    "last_updated": "21 Dec"
-  },
-  "hotelpolotowers": {
-    "name": "Hotel Polo Towers",
-    "gmp": 0.0,
-    "last_updated": "21 Dec"
-  },
-  "ujinpharma": {
-    "name": "Ujin Pharma",
-    "gmp": 5.0,
-    "last_updated": "21 Dec"
-  },
   "parleproducts": {
     "name": "Parle Products",
     "gmp": 0.0,
@@ -364,9 +344,29 @@
     "gmp": 0.0,
     "last_updated": "21 Dec"
   },
+  "ujinpharma": {
+    "name": "Ujin Pharma",
+    "gmp": 5.0,
+    "last_updated": "21 Dec"
+  },
   "harit": {
     "name": "Harit Industries",
     "gmp": 0.0,
+    "last_updated": "21 Dec"
+  },
+  "hotelpolotowers": {
+    "name": "Hotel Polo Towers",
+    "gmp": 0.0,
+    "last_updated": "21 Dec"
+  },
+  "carlsbergindia": {
+    "name": "Carlsberg India",
+    "gmp": 90.0,
+    "last_updated": "21 Dec"
+  },
+  "applcontainers": {
+    "name": "Appl Containers",
+    "gmp": 26.0,
     "last_updated": "21 Dec"
   },
   "svatantramicrofin": {

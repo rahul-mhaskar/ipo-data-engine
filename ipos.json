@@ -480,7 +480,7 @@
         "netWorth": 596.5
       }
     ],
-    "subscriptionTotal": 9.76,
+    "subscriptionTotal": 9.99,
     "subscriptionRetail": 3.12,
     "subscriptionHNI": 7.12,
     "subscriptionQIB": 0.01,
@@ -551,7 +551,7 @@
         "netWorth": 18.7
       }
     ],
-    "subscriptionTotal": 2.88,
+    "subscriptionTotal": 3.19,
     "subscriptionRetail": 1.67,
     "subscriptionHNI": 1.67,
     "subscriptionQIB": 1.68,
@@ -617,347 +617,6 @@
   },
   {
     "id": "10",
-    "name": "Appl Containers",
-    "symbol": "APPLCONTNR",
-    "category": "Mainboard",
-    "status": "OPEN",
-    "logoUrl": null,
-    "issueSizeCr": 306.0,
-    "issuePriceMin": 774.0,
-    "issuePriceMax": 819.0,
-    "lotSize": 18,
-    "openDate": "2026-12-17",
-    "closeDate": "2026-12-21",
-    "allotmentDate": "2026-12-22",
-    "listingDate": "2026-12-24",
-    "gmpAmount": 26.0,
-    "gmpPercent": 3.17,
-    "gmpHistory": [
-      {
-        "dateLabel": "12 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "15 Dec",
-        "amount": 24.0
-      },
-      {
-        "dateLabel": "16 Dec",
-        "amount": 24.0
-      },
-      {
-        "dateLabel": "17 Dec",
-        "amount": 26.0
-      },
-      {
-        "dateLabel": "18 Dec",
-        "amount": 26.0
-      },
-      {
-        "dateLabel": "19 Dec",
-        "amount": 26.0
-      },
-      {
-        "dateLabel": "21 Dec",
-        "amount": 26.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Cumulative Capital Pvt.Ltd.",
-      "Shannon Advisors Pvt.Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 244.8,
-        "pat": 26.2,
-        "netWorth": -27.4
-      },
-      {
-        "year": "FY25",
-        "revenue": 328.9,
-        "pat": 51.9,
-        "netWorth": 24.5
-      },
-      {
-        "year": "FY26",
-        "revenue": 28.9,
-        "pat": 3.3,
-        "netWorth": 96.7
-      }
-    ],
-    "subscriptionTotal": 8.46,
-    "subscriptionRetail": 1.04,
-    "subscriptionHNI": 0.71,
-    "subscriptionQIB": 10.71,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "Bigshare Services Private Limited",
-    "registrarUrl": "https://www.bigshareonline.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/appl-containers-limited-rhp_106220.html",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "11",
-    "name": "Carlsberg India",
-    "symbol": "CARLINDIA",
-    "category": "Mainboard",
-    "status": "OPEN",
-    "logoUrl": null,
-    "issueSizeCr": 3672.0,
-    "issuePriceMin": 404.0,
-    "issuePriceMax": 425.0,
-    "lotSize": 35,
-    "openDate": "2026-12-17",
-    "closeDate": "2026-12-21",
-    "allotmentDate": "2026-12-22",
-    "listingDate": "2026-12-24",
-    "gmpAmount": 90.0,
-    "gmpPercent": 21.18,
-    "gmpHistory": [
-      {
-        "dateLabel": "15 Dec",
-        "amount": 100.0
-      },
-      {
-        "dateLabel": "16 Dec",
-        "amount": 101.0
-      },
-      {
-        "dateLabel": "17 Dec",
-        "amount": 90.0
-      },
-      {
-        "dateLabel": "18 Dec",
-        "amount": 90.0
-      },
-      {
-        "dateLabel": "19 Dec",
-        "amount": 90.0
-      },
-      {
-        "dateLabel": "21 Dec",
-        "amount": 90.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Kotak Mahindra Capital Co.Ltd.",
-      "JP Morgan India Pvt.Ltd.",
-      "Citigroup Global Markets India Pvt.Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 8022.5,
-        "pat": 321.0,
-        "netWorth": 1823.5
-      },
-      {
-        "year": "FY25",
-        "revenue": 9018.1,
-        "pat": 437.9,
-        "netWorth": 2261.4
-      },
-      {
-        "year": "FY26",
-        "revenue": 5543.4,
-        "pat": 306.4,
-        "netWorth": 2458.7
-      }
-    ],
-    "subscriptionTotal": 43.48,
-    "subscriptionRetail": 2.15,
-    "subscriptionHNI": 5.44,
-    "subscriptionQIB": 0.28,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "MUFG Intime India Private Limited ",
-    "registrarUrl": "https://in.mpms.mufg.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://investmentbank.kotak.com//kib-cms/sites/default/files/offer-documets/Carlsberg%20India%20Limited%20-%20RHP.pdf",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "12",
-    "name": "Hotel Polo Towers",
-    "symbol": "HOTELPOLO",
-    "category": "Mainboard",
-    "status": "OPEN",
-    "logoUrl": null,
-    "issueSizeCr": 418.0,
-    "issuePriceMin": 255.0,
-    "issuePriceMax": 268.0,
-    "lotSize": 55,
-    "openDate": "2026-12-17",
-    "closeDate": "2026-12-21",
-    "allotmentDate": "2026-12-22",
-    "listingDate": "2026-12-24",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "16 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "17 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "18 Dec",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Equirus Capital Ltd.",
-      "Motilal Oswal Investment Advisors Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 96.8,
-        "pat": 12.0,
-        "netWorth": 101.8
-      },
-      {
-        "year": "FY25",
-        "revenue": 123.6,
-        "pat": 22.1,
-        "netWorth": 112.1
-      },
-      {
-        "year": "FY26",
-        "revenue": 40.4,
-        "pat": 9.6,
-        "netWorth": 0.0
-      }
-    ],
-    "subscriptionTotal": 1.08,
-    "subscriptionRetail": 0.07,
-    "subscriptionHNI": 0.25,
-    "subscriptionQIB": 0.0,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "MUFG Intime India Private Limited",
-    "registrarUrl": "https://in.mpms.mufg.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://cdn1.simplotel.com/generic_uploads/production/BXjNO7Xz/hotel_polo_towers_limited_red_herring_prospectus.pdf",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "13",
-    "name": "Ujin Pharma",
-    "symbol": "UJINPHARMA",
-    "category": "Mainboard",
-    "status": "OPEN",
-    "logoUrl": null,
-    "issueSizeCr": 293.0,
-    "issuePriceMin": 145.0,
-    "issuePriceMax": 153.0,
-    "lotSize": 90,
-    "openDate": "2026-12-17",
-    "closeDate": "2026-12-21",
-    "allotmentDate": "2026-12-22",
-    "listingDate": "2026-12-24",
-    "gmpAmount": 5.0,
-    "gmpPercent": 3.27,
-    "gmpHistory": [
-      {
-        "dateLabel": "16 Dec",
-        "amount": 5.0
-      },
-      {
-        "dateLabel": "17 Dec",
-        "amount": 5.0
-      },
-      {
-        "dateLabel": "18 Dec",
-        "amount": 5.0
-      },
-      {
-        "dateLabel": "19 Dec",
-        "amount": 5.0
-      },
-      {
-        "dateLabel": "21 Dec",
-        "amount": 5.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "SMC Capitals Ltd.",
-      "Marwadi Chandarana Intermediaries Brokers Pvt.ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 1497.3,
-        "pat": 16.0,
-        "netWorth": 108.6
-      },
-      {
-        "year": "FY25",
-        "revenue": 1636.1,
-        "pat": 14.3,
-        "netWorth": 132.3
-      },
-      {
-        "year": "FY26",
-        "revenue": 1188.1,
-        "pat": 27.1,
-        "netWorth": 204.6
-      }
-    ],
-    "subscriptionTotal": 9.5,
-    "subscriptionRetail": 0.46,
-    "subscriptionHNI": 1.86,
-    "subscriptionQIB": 2.76,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "KFin Technologies Limited",
-    "registrarUrl": "https://www.kfintech.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://www.smccapitals.com/uploads/compliancedocuments/7c299ef241434c41-uijnpharmarhp.pdf",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "14",
     "name": "Parle Products",
     "symbol": "PARLEPR",
     "category": "Mainboard",
@@ -1027,7 +686,7 @@
     "closeNotified": false
   },
   {
-    "id": "15",
+    "id": "11",
     "name": "Twinkle Papers",
     "symbol": "TWINKLE",
     "category": "SME",
@@ -1120,7 +779,7 @@
     "closeNotified": false
   },
   {
-    "id": "16",
+    "id": "12",
     "name": "Sri Priyanka Geo Commex",
     "symbol": "SPGCL",
     "category": "SME",
@@ -1212,7 +871,7 @@
     "closeNotified": false
   },
   {
-    "id": "17",
+    "id": "13",
     "name": "Flipkart",
     "symbol": "FLIPKAR",
     "category": "Mainboard",
@@ -1282,7 +941,7 @@
     "closeNotified": false
   },
   {
-    "id": "18",
+    "id": "14",
     "name": "Prestige Hospitality Ventures",
     "symbol": "PRESTIG",
     "category": "Mainboard",
@@ -1376,7 +1035,7 @@
     "closeNotified": false
   },
   {
-    "id": "19",
+    "id": "15",
     "name": "Credila Financial Services",
     "symbol": "CREDILA",
     "category": "Mainboard",
@@ -1471,7 +1130,7 @@
     "closeNotified": false
   },
   {
-    "id": "20",
+    "id": "16",
     "name": "PhonePe",
     "symbol": "PHONEPE",
     "category": "Mainboard",
@@ -1569,7 +1228,7 @@
     "closeNotified": false
   },
   {
-    "id": "21",
+    "id": "17",
     "name": "Zepto",
     "symbol": "ZEPTO",
     "category": "Mainboard",
@@ -1666,7 +1325,7 @@
     "closeNotified": false
   },
   {
-    "id": "22",
+    "id": "18",
     "name": "Solar91 Cleantech",
     "symbol": "SOLAR91",
     "category": "SME",
@@ -1736,7 +1395,7 @@
     "closeNotified": false
   },
   {
-    "id": "23",
+    "id": "19",
     "name": "Hero FinCorp",
     "symbol": "HEROFIN",
     "category": "Mainboard",
@@ -1834,7 +1493,7 @@
     "closeNotified": false
   },
   {
-    "id": "24",
+    "id": "20",
     "name": "Deltatech Gaming",
     "symbol": "DELTATE",
     "category": "Mainboard",
@@ -1904,7 +1563,7 @@
     "closeNotified": false
   },
   {
-    "id": "25",
+    "id": "21",
     "name": "Biba Fashions",
     "symbol": "BIBAFAS",
     "category": "Mainboard",
@@ -1974,7 +1633,7 @@
     "closeNotified": false
   },
   {
-    "id": "26",
+    "id": "22",
     "name": "Droom Technology",
     "symbol": "DROOMTE",
     "category": "Mainboard",
@@ -2044,7 +1703,7 @@
     "closeNotified": false
   },
   {
-    "id": "27",
+    "id": "23",
     "name": "Puranik Builders",
     "symbol": "PURANIK",
     "category": "Mainboard",
@@ -2114,7 +1773,7 @@
     "closeNotified": false
   },
   {
-    "id": "28",
+    "id": "24",
     "name": "Bharat FIH",
     "symbol": "BHARATF",
     "category": "Mainboard",
@@ -2184,7 +1843,7 @@
     "closeNotified": false
   },
   {
-    "id": "29",
+    "id": "25",
     "name": "FabIndia",
     "symbol": "FABINDI",
     "category": "Mainboard",
@@ -2254,7 +1913,7 @@
     "closeNotified": false
   },
   {
-    "id": "30",
+    "id": "26",
     "name": "EBIXCASH",
     "symbol": "EBIXCAS",
     "category": "Mainboard",
@@ -2324,7 +1983,7 @@
     "closeNotified": false
   },
   {
-    "id": "31",
+    "id": "27",
     "name": "BoAt",
     "symbol": "BOAT",
     "category": "Mainboard",
@@ -2418,7 +2077,7 @@
     "closeNotified": false
   },
   {
-    "id": "32",
+    "id": "28",
     "name": "Navi Technologies",
     "symbol": "NAVITEC",
     "category": "Mainboard",
@@ -2507,7 +2166,7 @@
     "closeNotified": false
   },
   {
-    "id": "33",
+    "id": "29",
     "name": "Wellness Forever Medicare",
     "symbol": "WELLNES",
     "category": "Mainboard",
@@ -2573,11 +2232,95 @@
     "closeNotified": false
   },
   {
-    "id": "34",
+    "id": "30",
+    "name": "Ujin Pharma",
+    "symbol": "UJINPHARMA",
+    "category": "Mainboard",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 293.0,
+    "issuePriceMin": 145.0,
+    "issuePriceMax": 153.0,
+    "lotSize": 90,
+    "openDate": "2026-12-17",
+    "closeDate": "2026-12-21",
+    "allotmentDate": "2026-12-22",
+    "listingDate": "2026-12-24",
+    "gmpAmount": 5.0,
+    "gmpPercent": 3.27,
+    "gmpHistory": [
+      {
+        "dateLabel": "16 Dec",
+        "amount": 5.0
+      },
+      {
+        "dateLabel": "17 Dec",
+        "amount": 5.0
+      },
+      {
+        "dateLabel": "18 Dec",
+        "amount": 5.0
+      },
+      {
+        "dateLabel": "19 Dec",
+        "amount": 5.0
+      },
+      {
+        "dateLabel": "21 Dec",
+        "amount": 5.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "SMC Capitals Ltd.",
+      "Marwadi Chandarana Intermediaries Brokers Pvt.ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 1497.3,
+        "pat": 16.0,
+        "netWorth": 108.6
+      },
+      {
+        "year": "FY25",
+        "revenue": 1636.1,
+        "pat": 14.3,
+        "netWorth": 132.3
+      },
+      {
+        "year": "FY26",
+        "revenue": 1188.1,
+        "pat": 27.1,
+        "netWorth": 204.6
+      }
+    ],
+    "subscriptionTotal": 9.5,
+    "subscriptionRetail": 0.46,
+    "subscriptionHNI": 1.86,
+    "subscriptionQIB": 2.76,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "KFin Technologies Limited",
+    "registrarUrl": "https://www.kfintech.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://www.smccapitals.com/uploads/compliancedocuments/7c299ef241434c41-uijnpharmarhp.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "31",
     "name": "Harit Industries",
     "symbol": "HARITIND",
     "category": "SME",
-    "status": "OPEN",
+    "status": "CLOSED",
     "logoUrl": null,
     "issueSizeCr": 70.0,
     "issuePriceMin": 114.0,
@@ -2644,6 +2387,263 @@
     "registrarUrl": "https://www.bigshareonline.com/",
     "isAllotmentDone": false,
     "rhpPdfUrl": "https://harit-pdfs.s3.us-east-1.amazonaws.com/pdf/1797101383087-rj837p.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "32",
+    "name": "Hotel Polo Towers",
+    "symbol": "HOTELPOLO",
+    "category": "Mainboard",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 418.0,
+    "issuePriceMin": 255.0,
+    "issuePriceMax": 268.0,
+    "lotSize": 55,
+    "openDate": "2026-12-17",
+    "closeDate": "2026-12-21",
+    "allotmentDate": "2026-12-22",
+    "listingDate": "2026-12-24",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "16 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "17 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "18 Dec",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "Equirus Capital Ltd.",
+      "Motilal Oswal Investment Advisors Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 96.8,
+        "pat": 12.0,
+        "netWorth": 101.8
+      },
+      {
+        "year": "FY25",
+        "revenue": 123.6,
+        "pat": 22.1,
+        "netWorth": 112.1
+      },
+      {
+        "year": "FY26",
+        "revenue": 40.4,
+        "pat": 9.6,
+        "netWorth": 0.0
+      }
+    ],
+    "subscriptionTotal": 1.08,
+    "subscriptionRetail": 0.07,
+    "subscriptionHNI": 0.25,
+    "subscriptionQIB": 0.0,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "MUFG Intime India Private Limited",
+    "registrarUrl": "https://in.mpms.mufg.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://cdn1.simplotel.com/generic_uploads/production/BXjNO7Xz/hotel_polo_towers_limited_red_herring_prospectus.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "33",
+    "name": "Carlsberg India",
+    "symbol": "CARLINDIA",
+    "category": "Mainboard",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 3672.0,
+    "issuePriceMin": 404.0,
+    "issuePriceMax": 425.0,
+    "lotSize": 35,
+    "openDate": "2026-12-17",
+    "closeDate": "2026-12-21",
+    "allotmentDate": "2026-12-22",
+    "listingDate": "2026-12-24",
+    "gmpAmount": 90.0,
+    "gmpPercent": 21.18,
+    "gmpHistory": [
+      {
+        "dateLabel": "15 Dec",
+        "amount": 100.0
+      },
+      {
+        "dateLabel": "16 Dec",
+        "amount": 101.0
+      },
+      {
+        "dateLabel": "17 Dec",
+        "amount": 90.0
+      },
+      {
+        "dateLabel": "18 Dec",
+        "amount": 90.0
+      },
+      {
+        "dateLabel": "19 Dec",
+        "amount": 90.0
+      },
+      {
+        "dateLabel": "21 Dec",
+        "amount": 90.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "Kotak Mahindra Capital Co.Ltd.",
+      "JP Morgan India Pvt.Ltd.",
+      "Citigroup Global Markets India Pvt.Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 8022.5,
+        "pat": 321.0,
+        "netWorth": 1823.5
+      },
+      {
+        "year": "FY25",
+        "revenue": 9018.1,
+        "pat": 437.9,
+        "netWorth": 2261.4
+      },
+      {
+        "year": "FY26",
+        "revenue": 5543.4,
+        "pat": 306.4,
+        "netWorth": 2458.7
+      }
+    ],
+    "subscriptionTotal": 43.48,
+    "subscriptionRetail": 2.15,
+    "subscriptionHNI": 5.44,
+    "subscriptionQIB": 0.28,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "MUFG Intime India Private Limited ",
+    "registrarUrl": "https://in.mpms.mufg.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://investmentbank.kotak.com//kib-cms/sites/default/files/offer-documets/Carlsberg%20India%20Limited%20-%20RHP.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "34",
+    "name": "Appl Containers",
+    "symbol": "APPLCONTNR",
+    "category": "Mainboard",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 306.0,
+    "issuePriceMin": 774.0,
+    "issuePriceMax": 819.0,
+    "lotSize": 18,
+    "openDate": "2026-12-17",
+    "closeDate": "2026-12-21",
+    "allotmentDate": "2026-12-22",
+    "listingDate": "2026-12-24",
+    "gmpAmount": 26.0,
+    "gmpPercent": 3.17,
+    "gmpHistory": [
+      {
+        "dateLabel": "12 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "15 Dec",
+        "amount": 24.0
+      },
+      {
+        "dateLabel": "16 Dec",
+        "amount": 24.0
+      },
+      {
+        "dateLabel": "17 Dec",
+        "amount": 26.0
+      },
+      {
+        "dateLabel": "18 Dec",
+        "amount": 26.0
+      },
+      {
+        "dateLabel": "19 Dec",
+        "amount": 26.0
+      },
+      {
+        "dateLabel": "21 Dec",
+        "amount": 26.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "Cumulative Capital Pvt.Ltd.",
+      "Shannon Advisors Pvt.Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 244.8,
+        "pat": 26.2,
+        "netWorth": -27.4
+      },
+      {
+        "year": "FY25",
+        "revenue": 328.9,
+        "pat": 51.9,
+        "netWorth": 24.5
+      },
+      {
+        "year": "FY26",
+        "revenue": 28.9,
+        "pat": 3.3,
+        "netWorth": 96.7
+      }
+    ],
+    "subscriptionTotal": 8.46,
+    "subscriptionRetail": 1.04,
+    "subscriptionHNI": 0.71,
+    "subscriptionQIB": 10.71,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "Bigshare Services Private Limited",
+    "registrarUrl": "https://www.bigshareonline.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/appl-containers-limited-rhp_106220.html",
     "drhpPdfUrl": "",
     "openNotified": false,
     "closeNotified": false
