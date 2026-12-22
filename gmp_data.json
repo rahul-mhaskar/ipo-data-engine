@@ -234,13 +234,28 @@
     "gmp": 303.0,
     "last_updated": "22 Dec"
   },
-  "aparadvertisers": {
-    "name": "Apar Advertisers",
+  "ndrinvittrust": {
+    "name": "NDR InvIT Trust",
     "gmp": 0.0,
     "last_updated": "22 Dec"
   },
-  "ndrinvittrust": {
-    "name": "NDR InvIT Trust",
+  "oswalcables": {
+    "name": "Oswal Cables",
+    "gmp": 0.0,
+    "last_updated": "22 Dec"
+  },
+  "shriramfood": {
+    "name": "Shriram Food Industry",
+    "gmp": 0.0,
+    "last_updated": "22 Dec"
+  },
+  "conceptiatechnologies": {
+    "name": "Conceptia Technologies",
+    "gmp": 0.0,
+    "last_updated": "22 Dec"
+  },
+  "translinetechnologies": {
+    "name": "Transline Technologies",
     "gmp": 0.0,
     "last_updated": "22 Dec"
   },
@@ -324,38 +339,13 @@
     "gmp": 0.0,
     "last_updated": "22 Dec"
   },
-  "ebixcash": {
-    "name": "EBIXCASH",
+  "aparadvertisers": {
+    "name": "Apar Advertisers",
     "gmp": 0.0,
     "last_updated": "22 Dec"
   },
-  "boat": {
-    "name": "BoAt",
-    "gmp": 0.0,
-    "last_updated": "22 Dec"
-  },
-  "navitechnologies": {
-    "name": "Navi Technologies",
-    "gmp": 7.0,
-    "last_updated": "22 Dec"
-  },
-  "wellnessforevermedicare": {
-    "name": "Wellness Forever Medicare",
-    "gmp": 0.0,
-    "last_updated": "22 Dec"
-  },
-  "applcontainers": {
-    "name": "Appl Containers",
-    "gmp": 26.0,
-    "last_updated": "22 Dec"
-  },
-  "carlsbergindia": {
-    "name": "Carlsberg India",
-    "gmp": 90.0,
-    "last_updated": "22 Dec"
-  },
-  "hotelpolotowers": {
-    "name": "Hotel Polo Towers",
+  "harit": {
+    "name": "Harit Industries",
     "gmp": 0.0,
     "last_updated": "22 Dec"
   },
@@ -364,9 +354,19 @@
     "gmp": 5.0,
     "last_updated": "22 Dec"
   },
-  "harit": {
-    "name": "Harit Industries",
+  "hotelpolotowers": {
+    "name": "Hotel Polo Towers",
     "gmp": 0.0,
+    "last_updated": "22 Dec"
+  },
+  "carlsbergindia": {
+    "name": "Carlsberg India",
+    "gmp": 90.0,
+    "last_updated": "22 Dec"
+  },
+  "applcontainers": {
+    "name": "Appl Containers",
+    "gmp": 26.0,
     "last_updated": "22 Dec"
   },
   "sillverton": {
@@ -476,6 +476,26 @@
   },
   "cloudinteriors": {
     "name": "Cloud Interiors",
+    "gmp": 0.0,
+    "last_updated": "22 Dec"
+  },
+  "ebixcash": {
+    "name": "EBIXCASH",
+    "gmp": 0.0,
+    "last_updated": "22 Dec"
+  },
+  "boat": {
+    "name": "BoAt",
+    "gmp": 0.0,
+    "last_updated": "22 Dec"
+  },
+  "navitechnologies": {
+    "name": "Navi Technologies",
+    "gmp": 7.0,
+    "last_updated": "22 Dec"
+  },
+  "wellnessforevermedicare": {
+    "name": "Wellness Forever Medicare",
     "gmp": 0.0,
     "last_updated": "22 Dec"
   },
