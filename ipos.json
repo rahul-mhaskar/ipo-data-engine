@@ -60,7 +60,7 @@
         "netWorth": 95.4
       }
     ],
-    "subscriptionTotal": 0.0,
+    "subscriptionTotal": 0.14,
     "subscriptionRetail": 0.0,
     "subscriptionHNI": 0.0,
     "subscriptionQIB": 0.0,
@@ -214,7 +214,7 @@
         "netWorth": 651.8
       }
     ],
-    "subscriptionTotal": 0.0,
+    "subscriptionTotal": 0.06,
     "subscriptionRetail": 0.0,
     "subscriptionHNI": 0.0,
     "subscriptionQIB": 0.0,
@@ -290,7 +290,7 @@
         "netWorth": 319.4
       }
     ],
-    "subscriptionTotal": 0.0,
+    "subscriptionTotal": 0.15,
     "subscriptionRetail": 0.0,
     "subscriptionHNI": 0.0,
     "subscriptionQIB": 0.0,
@@ -366,7 +366,7 @@
         "netWorth": 91.1
       }
     ],
-    "subscriptionTotal": 0.43,
+    "subscriptionTotal": 0.72,
     "subscriptionRetail": 0.1,
     "subscriptionHNI": 0.97,
     "subscriptionQIB": 3.33,
@@ -443,7 +443,7 @@
         "netWorth": 33.8
       }
     ],
-    "subscriptionTotal": 0.01,
+    "subscriptionTotal": 0.03,
     "subscriptionRetail": 0.02,
     "subscriptionHNI": 0.01,
     "subscriptionQIB": 0.0,
@@ -531,7 +531,7 @@
         "netWorth": 596.5
       }
     ],
-    "subscriptionTotal": 9.99,
+    "subscriptionTotal": 28.49,
     "subscriptionRetail": 11.99,
     "subscriptionHNI": 46.01,
     "subscriptionQIB": 0.23,
@@ -610,7 +610,7 @@
         "netWorth": 18.7
       }
     ],
-    "subscriptionTotal": 3.19,
+    "subscriptionTotal": 4.74,
     "subscriptionRetail": 3.28,
     "subscriptionHNI": 4.62,
     "subscriptionQIB": 1.68,
@@ -668,7 +668,7 @@
     "leadManagers": [],
     "anchorPortionCr": 0.0,
     "financials": [],
-    "subscriptionTotal": 0.07,
+    "subscriptionTotal": 0.21,
     "subscriptionRetail": 0.0,
     "subscriptionHNI": 0.54,
     "subscriptionQIB": 0.0,
@@ -2304,45 +2304,49 @@
   },
   {
     "id": "30",
-    "name": "Ujin Pharma",
-    "symbol": "UJINPHARMA",
+    "name": "Appl Containers",
+    "symbol": "APPLCONTNR",
     "category": "Mainboard",
     "status": "CLOSED",
     "logoUrl": null,
-    "issueSizeCr": 293.0,
-    "issuePriceMin": 145.0,
-    "issuePriceMax": 153.0,
-    "lotSize": 90,
+    "issueSizeCr": 306.0,
+    "issuePriceMin": 774.0,
+    "issuePriceMax": 819.0,
+    "lotSize": 18,
     "openDate": "2026-12-17",
     "closeDate": "2026-12-21",
     "allotmentDate": "2026-12-22",
     "listingDate": "2026-12-24",
-    "gmpAmount": 5.0,
-    "gmpPercent": 3.27,
+    "gmpAmount": 26.0,
+    "gmpPercent": 3.17,
     "gmpHistory": [
       {
+        "dateLabel": "15 Dec",
+        "amount": 24.0
+      },
+      {
         "dateLabel": "16 Dec",
-        "amount": 5.0
+        "amount": 24.0
       },
       {
         "dateLabel": "17 Dec",
-        "amount": 5.0
+        "amount": 26.0
       },
       {
         "dateLabel": "18 Dec",
-        "amount": 5.0
+        "amount": 26.0
       },
       {
         "dateLabel": "19 Dec",
-        "amount": 5.0
+        "amount": 26.0
       },
       {
         "dateLabel": "21 Dec",
-        "amount": 5.0
+        "amount": 26.0
       },
       {
         "dateLabel": "22 Dec",
-        "amount": 5.0
+        "amount": 26.0
       }
     ],
     "issueStructure": {
@@ -2352,214 +2356,46 @@
       "promoterHoldingPost": null
     },
     "leadManagers": [
-      "SMC Capitals Ltd.",
-      "Marwadi Chandarana Intermediaries Brokers Pvt.Ltd."
+      "Cumulative Capital Pvt.Ltd.",
+      "Shannon Advisors Pvt.Ltd."
     ],
     "anchorPortionCr": 0.0,
     "financials": [
       {
         "year": "FY24",
-        "revenue": 1497.3,
-        "pat": 16.0,
-        "netWorth": 108.6
+        "revenue": 244.8,
+        "pat": 26.2,
+        "netWorth": -27.4
       },
       {
         "year": "FY25",
-        "revenue": 1636.1,
-        "pat": 14.3,
-        "netWorth": 132.3
+        "revenue": 328.9,
+        "pat": 51.9,
+        "netWorth": 24.5
       },
       {
         "year": "FY26",
-        "revenue": 1188.1,
-        "pat": 27.1,
-        "netWorth": 204.6
+        "revenue": 28.9,
+        "pat": 3.3,
+        "netWorth": 96.7
       }
     ],
-    "subscriptionTotal": 9.5,
-    "subscriptionRetail": 4.15,
-    "subscriptionHNI": 16.35,
-    "subscriptionQIB": 14.38,
+    "subscriptionTotal": 8.46,
+    "subscriptionRetail": 4.91,
+    "subscriptionHNI": 11.86,
+    "subscriptionQIB": 12.43,
     "listingPrice": 0.0,
     "listingGainPercent": 0.0,
-    "registrarName": "KFin Technologies Limited",
-    "registrarUrl": "https://www.kfintech.com/",
+    "registrarName": "Bigshare Services Private Limited",
+    "registrarUrl": "https://www.bigshareonline.com/",
     "isAllotmentDone": false,
-    "rhpPdfUrl": "https://www.smccapitals.com/uploads/compliancedocuments/7c299ef241434c41-uijnpharmarhp.pdf",
+    "rhpPdfUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/appl-containers-limited-rhp_106220.html",
     "drhpPdfUrl": "",
     "openNotified": false,
     "closeNotified": false
   },
   {
     "id": "31",
-    "name": "Harit Industries",
-    "symbol": "HARITIND",
-    "category": "SME",
-    "status": "CLOSED",
-    "logoUrl": null,
-    "issueSizeCr": 70.0,
-    "issuePriceMin": 114.0,
-    "issuePriceMax": 120.0,
-    "lotSize": 1200,
-    "openDate": "2026-12-17",
-    "closeDate": "2026-12-21",
-    "allotmentDate": "2026-12-22",
-    "listingDate": "2026-12-24",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "16 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "17 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "18 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "21 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "22 Dec",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Indorient Financial Services Ltd.",
-      "Allwin Securities Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 119.1,
-        "pat": 7.3,
-        "netWorth": 27.0
-      },
-      {
-        "year": "FY25",
-        "revenue": 130.1,
-        "pat": 12.2,
-        "netWorth": 39.2
-      },
-      {
-        "year": "FY26",
-        "revenue": 65.8,
-        "pat": 6.7,
-        "netWorth": 70.4
-      }
-    ],
-    "subscriptionTotal": 4.44,
-    "subscriptionRetail": 0.7,
-    "subscriptionHNI": 13.07,
-    "subscriptionQIB": 61.44,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "BIGSHARE SERVICES PRIVATE LIMITED",
-    "registrarUrl": "https://www.bigshareonline.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://harit-pdfs.s3.us-east-1.amazonaws.com/pdf/1797101383087-rj837p.pdf",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "32",
-    "name": "Hotel Polo Towers",
-    "symbol": "HOTELPOLO",
-    "category": "Mainboard",
-    "status": "CLOSED",
-    "logoUrl": null,
-    "issueSizeCr": 418.0,
-    "issuePriceMin": 255.0,
-    "issuePriceMax": 268.0,
-    "lotSize": 55,
-    "openDate": "2026-12-17",
-    "closeDate": "2026-12-21",
-    "allotmentDate": "2026-12-22",
-    "listingDate": "2026-12-24",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "16 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "17 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "18 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "21 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "22 Dec",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Equirus Capital Ltd.",
-      "Motilal Oswal Investment Advisors Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 96.8,
-        "pat": 12.0,
-        "netWorth": 101.8
-      },
-      {
-        "year": "FY25",
-        "revenue": 123.6,
-        "pat": 22.1,
-        "netWorth": 112.1
-      },
-      {
-        "year": "FY26",
-        "revenue": 40.4,
-        "pat": 9.6,
-        "netWorth": 0.0
-      }
-    ],
-    "subscriptionTotal": 1.08,
-    "subscriptionRetail": 0.36,
-    "subscriptionHNI": 1.53,
-    "subscriptionQIB": 2.14,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "MUFG Intime India Private Limited",
-    "registrarUrl": "https://in.mpms.mufg.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://cdn1.simplotel.com/generic_uploads/production/BXjNO7Xz/hotel_polo_towers_limited_red_herring_prospectus.pdf",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "33",
     "name": "Carlsberg India",
     "symbol": "CARLINDIA",
     "category": "Mainboard",
@@ -2652,50 +2488,42 @@
     "closeNotified": false
   },
   {
-    "id": "34",
-    "name": "Appl Containers",
-    "symbol": "APPLCONTNR",
+    "id": "32",
+    "name": "Hotel Polo Towers",
+    "symbol": "HOTELPOLO",
     "category": "Mainboard",
     "status": "CLOSED",
     "logoUrl": null,
-    "issueSizeCr": 306.0,
-    "issuePriceMin": 774.0,
-    "issuePriceMax": 819.0,
-    "lotSize": 18,
+    "issueSizeCr": 418.0,
+    "issuePriceMin": 255.0,
+    "issuePriceMax": 268.0,
+    "lotSize": 55,
     "openDate": "2026-12-17",
     "closeDate": "2026-12-21",
     "allotmentDate": "2026-12-22",
     "listingDate": "2026-12-24",
-    "gmpAmount": 26.0,
-    "gmpPercent": 3.17,
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "15 Dec",
-        "amount": 24.0
-      },
-      {
         "dateLabel": "16 Dec",
-        "amount": 24.0
+        "amount": 0.0
       },
       {
         "dateLabel": "17 Dec",
-        "amount": 26.0
+        "amount": 0.0
       },
       {
         "dateLabel": "18 Dec",
-        "amount": 26.0
-      },
-      {
-        "dateLabel": "19 Dec",
-        "amount": 26.0
+        "amount": 0.0
       },
       {
         "dateLabel": "21 Dec",
-        "amount": 26.0
+        "amount": 0.0
       },
       {
         "dateLabel": "22 Dec",
-        "amount": 26.0
+        "amount": 0.0
       }
     ],
     "issueStructure": {
@@ -2705,46 +2533,309 @@
       "promoterHoldingPost": null
     },
     "leadManagers": [
-      "Cumulative Capital Pvt.Ltd.",
-      "Shannon Advisors Pvt.Ltd."
+      "Equirus Capital Ltd.",
+      "Motilal Oswal Investment Advisors Ltd."
     ],
     "anchorPortionCr": 0.0,
     "financials": [
       {
         "year": "FY24",
-        "revenue": 244.8,
-        "pat": 26.2,
-        "netWorth": -27.4
+        "revenue": 96.8,
+        "pat": 12.0,
+        "netWorth": 101.8
       },
       {
         "year": "FY25",
-        "revenue": 328.9,
-        "pat": 51.9,
-        "netWorth": 24.5
+        "revenue": 123.6,
+        "pat": 22.1,
+        "netWorth": 112.1
       },
       {
         "year": "FY26",
-        "revenue": 28.9,
-        "pat": 3.3,
-        "netWorth": 96.7
+        "revenue": 40.4,
+        "pat": 9.6,
+        "netWorth": 0.0
       }
     ],
-    "subscriptionTotal": 8.46,
-    "subscriptionRetail": 4.91,
-    "subscriptionHNI": 11.86,
-    "subscriptionQIB": 12.43,
+    "subscriptionTotal": 1.08,
+    "subscriptionRetail": 0.36,
+    "subscriptionHNI": 1.53,
+    "subscriptionQIB": 2.14,
     "listingPrice": 0.0,
     "listingGainPercent": 0.0,
-    "registrarName": "Bigshare Services Private Limited",
+    "registrarName": "MUFG Intime India Private Limited",
+    "registrarUrl": "https://in.mpms.mufg.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://cdn1.simplotel.com/generic_uploads/production/BXjNO7Xz/hotel_polo_towers_limited_red_herring_prospectus.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "33",
+    "name": "Ujin Pharma",
+    "symbol": "UJINPHARMA",
+    "category": "Mainboard",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 293.0,
+    "issuePriceMin": 145.0,
+    "issuePriceMax": 153.0,
+    "lotSize": 90,
+    "openDate": "2026-12-17",
+    "closeDate": "2026-12-21",
+    "allotmentDate": "2026-12-22",
+    "listingDate": "2026-12-24",
+    "gmpAmount": 5.0,
+    "gmpPercent": 3.27,
+    "gmpHistory": [
+      {
+        "dateLabel": "16 Dec",
+        "amount": 5.0
+      },
+      {
+        "dateLabel": "17 Dec",
+        "amount": 5.0
+      },
+      {
+        "dateLabel": "18 Dec",
+        "amount": 5.0
+      },
+      {
+        "dateLabel": "19 Dec",
+        "amount": 5.0
+      },
+      {
+        "dateLabel": "21 Dec",
+        "amount": 5.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 5.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "SMC Capitals Ltd.",
+      "Marwadi Chandarana Intermediaries Brokers Pvt.Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 1497.3,
+        "pat": 16.0,
+        "netWorth": 108.6
+      },
+      {
+        "year": "FY25",
+        "revenue": 1636.1,
+        "pat": 14.3,
+        "netWorth": 132.3
+      },
+      {
+        "year": "FY26",
+        "revenue": 1188.1,
+        "pat": 27.1,
+        "netWorth": 204.6
+      }
+    ],
+    "subscriptionTotal": 9.5,
+    "subscriptionRetail": 4.15,
+    "subscriptionHNI": 16.35,
+    "subscriptionQIB": 14.38,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "KFin Technologies Limited",
+    "registrarUrl": "https://www.kfintech.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://www.smccapitals.com/uploads/compliancedocuments/7c299ef241434c41-uijnpharmarhp.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "34",
+    "name": "Harit Industries",
+    "symbol": "HARITIND",
+    "category": "SME",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 70.0,
+    "issuePriceMin": 114.0,
+    "issuePriceMax": 120.0,
+    "lotSize": 1200,
+    "openDate": "2026-12-17",
+    "closeDate": "2026-12-21",
+    "allotmentDate": "2026-12-22",
+    "listingDate": "2026-12-24",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "16 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "17 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "18 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "Indorient Financial Services Ltd.",
+      "Allwin Securities Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 119.1,
+        "pat": 7.3,
+        "netWorth": 27.0
+      },
+      {
+        "year": "FY25",
+        "revenue": 130.1,
+        "pat": 12.2,
+        "netWorth": 39.2
+      },
+      {
+        "year": "FY26",
+        "revenue": 65.8,
+        "pat": 6.7,
+        "netWorth": 70.4
+      }
+    ],
+    "subscriptionTotal": 4.44,
+    "subscriptionRetail": 0.7,
+    "subscriptionHNI": 13.07,
+    "subscriptionQIB": 61.44,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "BIGSHARE SERVICES PRIVATE LIMITED",
     "registrarUrl": "https://www.bigshareonline.com/",
     "isAllotmentDone": false,
-    "rhpPdfUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/appl-containers-limited-rhp_106220.html",
+    "rhpPdfUrl": "https://harit-pdfs.s3.us-east-1.amazonaws.com/pdf/1797101383087-rj837p.pdf",
     "drhpPdfUrl": "",
     "openNotified": false,
     "closeNotified": false
   },
   {
     "id": "35",
+    "name": "Sillverton Industries",
+    "symbol": "SILLVERTON",
+    "category": "Mainboard",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 425.0,
+    "issuePriceMin": 68.0,
+    "issuePriceMax": 72.0,
+    "lotSize": 208,
+    "openDate": "2026-12-16",
+    "closeDate": "2026-12-18",
+    "allotmentDate": "2026-12-21",
+    "listingDate": "2026-12-23",
+    "gmpAmount": 6.0,
+    "gmpPercent": 8.33,
+    "gmpHistory": [
+      {
+        "dateLabel": "15 Dec",
+        "amount": 8.5
+      },
+      {
+        "dateLabel": "16 Dec",
+        "amount": 10.0
+      },
+      {
+        "dateLabel": "17 Dec",
+        "amount": 6.0
+      },
+      {
+        "dateLabel": "18 Dec",
+        "amount": 6.0
+      },
+      {
+        "dateLabel": "19 Dec",
+        "amount": 6.0
+      },
+      {
+        "dateLabel": "21 Dec",
+        "amount": 6.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 6.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "Pantomath Capital Advisors Pvt.Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 890.1,
+        "pat": 88.6,
+        "netWorth": 331.4
+      },
+      {
+        "year": "FY25",
+        "revenue": 1008.3,
+        "pat": 103.8,
+        "netWorth": 435.1
+      },
+      {
+        "year": "FY26",
+        "revenue": 646.4,
+        "pat": 75.5,
+        "netWorth": 612.6
+      }
+    ],
+    "subscriptionTotal": 7.32,
+    "subscriptionRetail": 6.3,
+    "subscriptionHNI": 16.75,
+    "subscriptionQIB": 3.23,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "Bigshare Services Private Limited",
+    "registrarUrl": "https://www.bigshareonline.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://sillvertonindustries.com/assets/downloads/rhp/red-herring-prospectus.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "36",
     "name": "Svatantra Microfin",
     "symbol": "SVATANTRA",
     "category": "Mainboard",
@@ -2839,97 +2930,6 @@
     "closeNotified": false
   },
   {
-    "id": "36",
-    "name": "Sillverton Industries",
-    "symbol": "SILLVERTON",
-    "category": "Mainboard",
-    "status": "CLOSED",
-    "logoUrl": null,
-    "issueSizeCr": 425.0,
-    "issuePriceMin": 68.0,
-    "issuePriceMax": 72.0,
-    "lotSize": 208,
-    "openDate": "2026-12-16",
-    "closeDate": "2026-12-18",
-    "allotmentDate": "2026-12-21",
-    "listingDate": "2026-12-23",
-    "gmpAmount": 6.0,
-    "gmpPercent": 8.33,
-    "gmpHistory": [
-      {
-        "dateLabel": "15 Dec",
-        "amount": 8.5
-      },
-      {
-        "dateLabel": "16 Dec",
-        "amount": 10.0
-      },
-      {
-        "dateLabel": "17 Dec",
-        "amount": 6.0
-      },
-      {
-        "dateLabel": "18 Dec",
-        "amount": 6.0
-      },
-      {
-        "dateLabel": "19 Dec",
-        "amount": 6.0
-      },
-      {
-        "dateLabel": "21 Dec",
-        "amount": 6.0
-      },
-      {
-        "dateLabel": "22 Dec",
-        "amount": 6.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Pantomath Capital Advisors Pvt.Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 890.1,
-        "pat": 88.6,
-        "netWorth": 331.4
-      },
-      {
-        "year": "FY25",
-        "revenue": 1008.3,
-        "pat": 103.8,
-        "netWorth": 435.1
-      },
-      {
-        "year": "FY26",
-        "revenue": 646.4,
-        "pat": 75.5,
-        "netWorth": 612.6
-      }
-    ],
-    "subscriptionTotal": 7.32,
-    "subscriptionRetail": 6.3,
-    "subscriptionHNI": 16.75,
-    "subscriptionQIB": 3.23,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "Bigshare Services Private Limited",
-    "registrarUrl": "https://www.bigshareonline.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://sillvertonindustries.com/assets/downloads/rhp/red-herring-prospectus.pdf",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
     "id": "37",
     "name": "Dasra Healthcare",
     "symbol": "DASRA",
@@ -3011,7 +3011,7 @@
     "subscriptionRetail": 2.1,
     "subscriptionHNI": 2.13,
     "subscriptionQIB": 3.76,
-    "listingPrice": 0.0,
+    "listingPrice": 180.0,
     "listingGainPercent": 0.0,
     "registrarName": "Bigshare Services Private Limited",
     "registrarUrl": "https://www.bigshareonline.com/",
@@ -3023,49 +3023,49 @@
   },
   {
     "id": "38",
-    "name": "Alps Digital Devices",
-    "symbol": "ADD",
+    "name": "Meta Tech Ventures",
+    "symbol": "METATECH",
     "category": "SME",
     "status": "CLOSED",
     "logoUrl": null,
-    "issueSizeCr": 56.0,
-    "issuePriceMin": 112.0,
-    "issuePriceMax": 118.0,
-    "lotSize": 1200,
+    "issueSizeCr": 16.0,
+    "issuePriceMin": 77.0,
+    "issuePriceMax": 77.0,
+    "lotSize": 1600,
     "openDate": "2026-12-15",
     "closeDate": "2026-12-17",
     "allotmentDate": "2026-12-18",
     "listingDate": "2026-12-22",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
+    "gmpAmount": 8.0,
+    "gmpPercent": 10.39,
     "gmpHistory": [
       {
-        "dateLabel": "12 Dec",
-        "amount": 0.0
-      },
-      {
         "dateLabel": "15 Dec",
-        "amount": 0.0
+        "amount": 8.0
       },
       {
         "dateLabel": "16 Dec",
-        "amount": 0.0
+        "amount": 8.0
       },
       {
         "dateLabel": "17 Dec",
-        "amount": 0.0
+        "amount": 8.0
       },
       {
         "dateLabel": "18 Dec",
-        "amount": 0.0
+        "amount": 8.0
+      },
+      {
+        "dateLabel": "19 Dec",
+        "amount": 8.0
       },
       {
         "dateLabel": "21 Dec",
-        "amount": 0.0
+        "amount": 8.0
       },
       {
         "dateLabel": "22 Dec",
-        "amount": 0.0
+        "amount": 8.0
       }
     ],
     "issueStructure": {
@@ -3075,42 +3075,40 @@
       "promoterHoldingPost": null
     },
     "leadManagers": [
-      "Indcap Advisors Pvt.ltd.",
-      "Hem Finlease Pvt.Ltd.",
-      "Indcap Advisors Pvt.Ltd.",
-      "Hem Securities Ltd."
+      "Finshore Management Services Ltd.",
+      "Anant Securities Pvt.Ltd."
     ],
     "anchorPortionCr": 0.0,
     "financials": [
       {
         "year": "FY24",
-        "revenue": 587.0,
-        "pat": 6.6,
-        "netWorth": 10.9
+        "revenue": 5.7,
+        "pat": 0.1,
+        "netWorth": 5.6
       },
       {
         "year": "FY25",
-        "revenue": 684.9,
-        "pat": 7.8,
-        "netWorth": 19.6
+        "revenue": 10.3,
+        "pat": 1.2,
+        "netWorth": 6.8
       },
       {
         "year": "FY26",
-        "revenue": 1010.7,
-        "pat": 18.6,
-        "netWorth": 54.8
+        "revenue": 3.4,
+        "pat": 1.4,
+        "netWorth": 12.2
       }
     ],
-    "subscriptionTotal": 21.56,
-    "subscriptionRetail": 15.15,
-    "subscriptionHNI": 33.96,
-    "subscriptionQIB": 24.72,
-    "listingPrice": 0.0,
+    "subscriptionTotal": 63.45,
+    "subscriptionRetail": 70.44,
+    "subscriptionHNI": 58.6,
+    "subscriptionQIB": 0.0,
+    "listingPrice": 61.6,
     "listingGainPercent": 0.0,
-    "registrarName": "CAMEO CORPORATE SERVICES LIMITED",
-    "registrarUrl": "https://cameoindia.com/",
+    "registrarName": "KFIN TECHNOLOGIES LIMITED",
+    "registrarUrl": "https://www.kfintech.com",
     "isAllotmentDone": false,
-    "rhpPdfUrl": "https://hemadmin.hemsecurities.com/images/Files/offer/3274.pdf",
+    "rhpPdfUrl": "",
     "drhpPdfUrl": "",
     "openNotified": false,
     "closeNotified": false
@@ -3197,7 +3195,7 @@
     "subscriptionRetail": 0.33,
     "subscriptionHNI": 1.97,
     "subscriptionQIB": 1.06,
-    "listingPrice": 0.0,
+    "listingPrice": 100.08,
     "listingGainPercent": 0.0,
     "registrarName": "MUFG Intime India Private Limited",
     "registrarUrl": "https://in.mpms.mufg.com/",
@@ -3209,49 +3207,49 @@
   },
   {
     "id": "40",
-    "name": "Meta Tech Ventures",
-    "symbol": "METATECH",
+    "name": "Alps Digital Devices",
+    "symbol": "ADD",
     "category": "SME",
     "status": "CLOSED",
     "logoUrl": null,
-    "issueSizeCr": 16.0,
-    "issuePriceMin": 77.0,
-    "issuePriceMax": 77.0,
-    "lotSize": 1600,
+    "issueSizeCr": 56.0,
+    "issuePriceMin": 112.0,
+    "issuePriceMax": 118.0,
+    "lotSize": 1200,
     "openDate": "2026-12-15",
     "closeDate": "2026-12-17",
     "allotmentDate": "2026-12-18",
     "listingDate": "2026-12-22",
-    "gmpAmount": 8.0,
-    "gmpPercent": 10.39,
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
     "gmpHistory": [
       {
+        "dateLabel": "12 Dec",
+        "amount": 0.0
+      },
+      {
         "dateLabel": "15 Dec",
-        "amount": 8.0
+        "amount": 0.0
       },
       {
         "dateLabel": "16 Dec",
-        "amount": 8.0
+        "amount": 0.0
       },
       {
         "dateLabel": "17 Dec",
-        "amount": 8.0
+        "amount": 0.0
       },
       {
         "dateLabel": "18 Dec",
-        "amount": 8.0
-      },
-      {
-        "dateLabel": "19 Dec",
-        "amount": 8.0
+        "amount": 0.0
       },
       {
         "dateLabel": "21 Dec",
-        "amount": 8.0
+        "amount": 0.0
       },
       {
         "dateLabel": "22 Dec",
-        "amount": 8.0
+        "amount": 0.0
       }
     ],
     "issueStructure": {
@@ -3261,40 +3259,42 @@
       "promoterHoldingPost": null
     },
     "leadManagers": [
-      "Finshore Management Services Ltd.",
-      "Anant Securities Pvt.Ltd."
+      "Indcap Advisors Pvt.ltd.",
+      "Hem Finlease Pvt.Ltd.",
+      "Indcap Advisors Pvt.Ltd.",
+      "Hem Securities Ltd."
     ],
     "anchorPortionCr": 0.0,
     "financials": [
       {
         "year": "FY24",
-        "revenue": 5.7,
-        "pat": 0.1,
-        "netWorth": 5.6
+        "revenue": 587.0,
+        "pat": 6.6,
+        "netWorth": 10.9
       },
       {
         "year": "FY25",
-        "revenue": 10.3,
-        "pat": 1.2,
-        "netWorth": 6.8
+        "revenue": 684.9,
+        "pat": 7.8,
+        "netWorth": 19.6
       },
       {
         "year": "FY26",
-        "revenue": 3.4,
-        "pat": 1.4,
-        "netWorth": 12.2
+        "revenue": 1010.7,
+        "pat": 18.6,
+        "netWorth": 54.8
       }
     ],
-    "subscriptionTotal": 63.45,
-    "subscriptionRetail": 70.44,
-    "subscriptionHNI": 58.6,
-    "subscriptionQIB": 0.0,
-    "listingPrice": 0.0,
+    "subscriptionTotal": 21.56,
+    "subscriptionRetail": 15.15,
+    "subscriptionHNI": 33.96,
+    "subscriptionQIB": 24.72,
+    "listingPrice": 118.0,
     "listingGainPercent": 0.0,
-    "registrarName": "KFIN TECHNOLOGIES LIMITED",
-    "registrarUrl": "https://www.kfintech.com",
+    "registrarName": "CAMEO CORPORATE SERVICES LIMITED",
+    "registrarUrl": "https://cameoindia.com/",
     "isAllotmentDone": false,
-    "rhpPdfUrl": "",
+    "rhpPdfUrl": "https://hemadmin.hemsecurities.com/images/Files/offer/3274.pdf",
     "drhpPdfUrl": "",
     "openNotified": false,
     "closeNotified": false
