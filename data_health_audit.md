@@ -1,7 +1,7 @@
 # IPO Pipeline Data Health Audit
 
-**Last Sync (UTC):** 2026-12-23 06:56:02 UTC
+**Last Sync (UTC):** 2026-12-23 10:58:43 UTC
 
 **Primary Active Source:** UPSTOX_OFFICIAL
-**Total Records Ingested:** 145
+**Total Records Ingested:** 146
 **Live GMP Records Attached:** 7

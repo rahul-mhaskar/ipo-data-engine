@@ -224,13 +224,8 @@
     "gmp": 0.0,
     "last_updated": "23 Dec"
   },
-  "ecofuelsystemsindia": {
-    "name": "Ecofuel Systems India",
-    "gmp": 0.0,
-    "last_updated": "23 Dec"
-  },
-  "neptuneholidays": {
-    "name": "Neptune Holidays",
+  "utazzo": {
+    "name": "Utazzo Services",
     "gmp": 0.0,
     "last_updated": "23 Dec"
   },
@@ -329,8 +324,13 @@
     "gmp": 0.0,
     "last_updated": "23 Dec"
   },
-  "ebixcash": {
-    "name": "EBIXCASH",
+  "ecofuelsystemsindia": {
+    "name": "Ecofuel Systems India",
+    "gmp": 0.0,
+    "last_updated": "23 Dec"
+  },
+  "neptuneholidays": {
+    "name": "Neptune Holidays",
     "gmp": 0.0,
     "last_updated": "23 Dec"
   },
@@ -472,6 +472,11 @@
   "gujaratvictoryforging": {
     "name": "Gujarat Victory Forging",
     "gmp": 0.5,
+    "last_updated": "23 Dec"
+  },
+  "ebixcash": {
+    "name": "EBIXCASH",
+    "gmp": 0.0,
     "last_updated": "23 Dec"
   },
   "yogirajpowertech": {
