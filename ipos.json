@@ -128,7 +128,7 @@
         "netWorth": 95.4
       }
     ],
-    "subscriptionTotal": 0.95,
+    "subscriptionTotal": 1.01,
     "subscriptionRetail": 0.51,
     "subscriptionHNI": 0.27,
     "subscriptionQIB": 0.74,
@@ -204,7 +204,7 @@
         "netWorth": 27.7
       }
     ],
-    "subscriptionTotal": 0.99,
+    "subscriptionTotal": 1.1,
     "subscriptionRetail": 0.4,
     "subscriptionHNI": 0.33,
     "subscriptionQIB": 0.0,
@@ -282,7 +282,7 @@
         "netWorth": 651.8
       }
     ],
-    "subscriptionTotal": 0.23,
+    "subscriptionTotal": 0.25,
     "subscriptionRetail": 0.43,
     "subscriptionHNI": 0.1,
     "subscriptionQIB": 0.0,
@@ -357,7 +357,7 @@
         "netWorth": 319.4
       }
     ],
-    "subscriptionTotal": 2.1,
+    "subscriptionTotal": 2.44,
     "subscriptionRetail": 0.51,
     "subscriptionHNI": 0.68,
     "subscriptionQIB": 1.42,
@@ -1914,7 +1914,7 @@
     "name": "Ecofuel Systems India",
     "symbol": "ECOFUEL",
     "category": "SME",
-    "status": "OPEN",
+    "status": "CLOSED",
     "logoUrl": null,
     "issueSizeCr": 64.0,
     "issuePriceMin": 102.0,
@@ -1971,7 +1971,7 @@
         "netWorth": 91.1
       }
     ],
-    "subscriptionTotal": 3.82,
+    "subscriptionTotal": 3.88,
     "subscriptionRetail": 0.78,
     "subscriptionHNI": 1.26,
     "subscriptionQIB": 4.35,
@@ -1990,7 +1990,7 @@
     "name": "Neptune Holidays",
     "symbol": "NEP",
     "category": "SME",
-    "status": "OPEN",
+    "status": "CLOSED",
     "logoUrl": null,
     "issueSizeCr": 33.0,
     "issuePriceMin": 68.0,
