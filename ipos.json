@@ -307,7 +307,7 @@
   {
     "id": "5",
     "name": "Utazzo Services",
-    "symbol": "UTAZZOS",
+    "symbol": "UTAZZO",
     "category": "SME",
     "status": "UPCOMING",
     "logoUrl": null,
@@ -1928,6 +1928,76 @@
   },
   {
     "id": "25",
+    "name": "Wellness Forever Medicare",
+    "symbol": "WELLNES",
+    "category": "Mainboard",
+    "status": "UPCOMING",
+    "logoUrl": null,
+    "issueSizeCr": 0.0,
+    "issuePriceMin": 0.0,
+    "issuePriceMax": 0.0,
+    "lotSize": 0,
+    "openDate": "To Be Updated",
+    "closeDate": "To Be Updated",
+    "allotmentDate": "To Be Updated",
+    "listingDate": "To Be Updated",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "16 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "17 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "18 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "23 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "24 Dec",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [],
+    "anchorPortionCr": 0.0,
+    "financials": [],
+    "subscriptionTotal": 0.0,
+    "subscriptionRetail": 0.0,
+    "subscriptionHNI": 0.0,
+    "subscriptionQIB": 0.0,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "Link Intime India Private Limited",
+    "registrarUrl": "www.linkintime.co.in",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "",
+    "drhpPdfUrl": "https://www.sebi.gov.in/web/?file=https://www.sebi.gov.in/sebi_data/attachdocs/oct-2021/1633066313151.pdf#page=1&zoom=page-width,-16,379",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "26",
     "name": "Maharaja Polyfab",
     "symbol": "MAHARAJA",
     "category": "SME",
@@ -1996,7 +2066,7 @@
         "netWorth": 27.7
       }
     ],
-    "subscriptionTotal": 1.3224,
+    "subscriptionTotal": 1.41,
     "subscriptionRetail": 1.83,
     "subscriptionHNI": 0.8,
     "subscriptionQIB": 0.0,
@@ -2011,7 +2081,7 @@
     "closeNotified": false
   },
   {
-    "id": "26",
+    "id": "27",
     "name": "Supreet Chemicals",
     "symbol": "SUPREET",
     "category": "Mainboard",
@@ -2079,7 +2149,7 @@
         "netWorth": 319.4
       }
     ],
-    "subscriptionTotal": 45.2424,
+    "subscriptionTotal": 41.85,
     "subscriptionRetail": 20.07,
     "subscriptionHNI": 125.59,
     "subscriptionQIB": 29.01,
@@ -2094,7 +2164,7 @@
     "closeNotified": false
   },
   {
-    "id": "27",
+    "id": "28",
     "name": "Krishna Buildspace",
     "symbol": "KBUILD",
     "category": "Mainboard",
@@ -2162,7 +2232,7 @@
         "netWorth": 95.4
       }
     ],
-    "subscriptionTotal": 6.5224,
+    "subscriptionTotal": 6.23,
     "subscriptionRetail": 7.65,
     "subscriptionHNI": 10.03,
     "subscriptionQIB": 1.9,
@@ -2177,7 +2247,7 @@
     "closeNotified": false
   },
   {
-    "id": "28",
+    "id": "29",
     "name": "Sagar Defence Engineering",
     "symbol": "SDE",
     "category": "Mainboard",
@@ -2248,7 +2318,7 @@
         "netWorth": 651.8
       }
     ],
-    "subscriptionTotal": 1.8424,
+    "subscriptionTotal": 1.71,
     "subscriptionRetail": 2.98,
     "subscriptionHNI": 1.82,
     "subscriptionQIB": 1.47,
@@ -2263,7 +2333,7 @@
     "closeNotified": false
   },
   {
-    "id": "29",
+    "id": "30",
     "name": "Neptune Holidays",
     "symbol": "NEP",
     "category": "SME",
@@ -2333,7 +2403,7 @@
         "netWorth": 33.8
       }
     ],
-    "subscriptionTotal": 1.1223,
+    "subscriptionTotal": 1.2,
     "subscriptionRetail": 0.24,
     "subscriptionHNI": 3.66,
     "subscriptionQIB": 2.46,
@@ -2348,7 +2418,7 @@
     "closeNotified": false
   },
   {
-    "id": "30",
+    "id": "31",
     "name": "Ecofuel Systems India",
     "symbol": "ECOFUEL",
     "category": "SME",
@@ -2417,7 +2487,7 @@
         "netWorth": 91.1
       }
     ],
-    "subscriptionTotal": 3.8923,
+    "subscriptionTotal": 3.88,
     "subscriptionRetail": 4.46,
     "subscriptionHNI": 2.84,
     "subscriptionQIB": 4.35,
@@ -2432,7 +2502,7 @@
     "closeNotified": false
   },
   {
-    "id": "31",
+    "id": "32",
     "name": "Anjali Labtech",
     "symbol": "ANJALILAB",
     "category": "Mainboard",
@@ -2509,7 +2579,7 @@
         "netWorth": 596.5
       }
     ],
-    "subscriptionTotal": 108.7222,
+    "subscriptionTotal": 102.94,
     "subscriptionRetail": 26.53,
     "subscriptionHNI": 127.41,
     "subscriptionQIB": 238.53,
@@ -2524,7 +2594,7 @@
     "closeNotified": false
   },
   {
-    "id": "32",
+    "id": "33",
     "name": "Apar Advertisers",
     "symbol": "APARADVT",
     "category": "SME",
@@ -2596,7 +2666,7 @@
         "netWorth": 18.7
       }
     ],
-    "subscriptionTotal": 10.0822,
+    "subscriptionTotal": 9.97,
     "subscriptionRetail": 10.62,
     "subscriptionHNI": 15.65,
     "subscriptionQIB": 4.93,
@@ -2611,7 +2681,7 @@
     "closeNotified": false
   },
   {
-    "id": "33",
+    "id": "34",
     "name": "NDR InvIT Trust",
     "symbol": "NDRINVIT",
     "category": "Mainboard",
@@ -2662,7 +2732,7 @@
     "leadManagers": [],
     "anchorPortionCr": 0.0,
     "financials": [],
-    "subscriptionTotal": 0.0122,
+    "subscriptionTotal": 0.55,
     "subscriptionRetail": 0.0,
     "subscriptionHNI": 0.81,
     "subscriptionQIB": 1.69,
@@ -2677,7 +2747,7 @@
     "closeNotified": false
   },
   {
-    "id": "34",
+    "id": "35",
     "name": "Appl Containers",
     "symbol": "APPLCONTNR",
     "category": "Mainboard",
@@ -2754,7 +2824,7 @@
         "netWorth": 96.7
       }
     ],
-    "subscriptionTotal": 8.5521,
+    "subscriptionTotal": 8.46,
     "subscriptionRetail": 4.91,
     "subscriptionHNI": 11.86,
     "subscriptionQIB": 12.43,
@@ -2769,7 +2839,7 @@
     "closeNotified": false
   },
   {
-    "id": "35",
+    "id": "36",
     "name": "Carlsberg India",
     "symbol": "CARLINDIA",
     "category": "Mainboard",
@@ -2847,7 +2917,7 @@
         "netWorth": 2458.7
       }
     ],
-    "subscriptionTotal": 64.7521,
+    "subscriptionTotal": 43.48,
     "subscriptionRetail": 7.84,
     "subscriptionHNI": 46.57,
     "subscriptionQIB": 178.0,
@@ -2862,7 +2932,7 @@
     "closeNotified": false
   },
   {
-    "id": "36",
+    "id": "37",
     "name": "Hotel Polo Towers",
     "symbol": "HOTELPOLO",
     "category": "Mainboard",
@@ -2939,7 +3009,7 @@
         "netWorth": 0.0
       }
     ],
-    "subscriptionTotal": 1.1221,
+    "subscriptionTotal": 1.08,
     "subscriptionRetail": 0.36,
     "subscriptionHNI": 1.53,
     "subscriptionQIB": 2.14,
@@ -2954,7 +3024,7 @@
     "closeNotified": false
   },
   {
-    "id": "37",
+    "id": "38",
     "name": "Ujin Pharma",
     "symbol": "UJINPHARMA",
     "category": "Mainboard",
@@ -3031,7 +3101,7 @@
         "netWorth": 204.6
       }
     ],
-    "subscriptionTotal": 9.6921,
+    "subscriptionTotal": 9.5,
     "subscriptionRetail": 4.15,
     "subscriptionHNI": 16.35,
     "subscriptionQIB": 14.38,
@@ -3046,7 +3116,7 @@
     "closeNotified": false
   },
   {
-    "id": "38",
+    "id": "39",
     "name": "Harit Industries",
     "symbol": "HARITIND",
     "category": "SME",
@@ -3123,7 +3193,7 @@
         "netWorth": 70.4
       }
     ],
-    "subscriptionTotal": 4.3921,
+    "subscriptionTotal": 4.44,
     "subscriptionRetail": 0.7,
     "subscriptionHNI": 13.07,
     "subscriptionQIB": 61.44,
@@ -3138,7 +3208,7 @@
     "closeNotified": false
   },
   {
-    "id": "39",
+    "id": "40",
     "name": "Sillverton Industries",
     "symbol": "SILLVERTON",
     "category": "Mainboard",
@@ -3214,7 +3284,7 @@
         "netWorth": 612.6
       }
     ],
-    "subscriptionTotal": 7.6618,
+    "subscriptionTotal": 7.32,
     "subscriptionRetail": 6.3,
     "subscriptionHNI": 16.75,
     "subscriptionQIB": 3.23,
@@ -3229,7 +3299,7 @@
     "closeNotified": false
   },
   {
-    "id": "40",
+    "id": "41",
     "name": "Svatantra Microfin",
     "symbol": "SVATANTRA",
     "category": "Mainboard",
@@ -3309,7 +3379,7 @@
         "netWorth": 3021.7
       }
     ],
-    "subscriptionTotal": 2.4518,
+    "subscriptionTotal": 2.25,
     "subscriptionRetail": 1.14,
     "subscriptionHNI": 1.68,
     "subscriptionQIB": 5.36,
@@ -3324,7 +3394,7 @@
     "closeNotified": false
   },
   {
-    "id": "41",
+    "id": "42",
     "name": "Dasra Healthcare",
     "symbol": "DASRA",
     "category": "SME",
@@ -3401,7 +3471,7 @@
         "netWorth": 44.1
       }
     ],
-    "subscriptionTotal": 2.1217,
+    "subscriptionTotal": 2.15,
     "subscriptionRetail": 2.1,
     "subscriptionHNI": 2.13,
     "subscriptionQIB": 3.76,
@@ -3416,7 +3486,7 @@
     "closeNotified": false
   },
   {
-    "id": "42",
+    "id": "43",
     "name": "Meta Tech Ventures",
     "symbol": "METATECH",
     "category": "SME",
@@ -3493,7 +3563,7 @@
         "netWorth": 12.2
       }
     ],
-    "subscriptionTotal": 64.5217,
+    "subscriptionTotal": 63.45,
     "subscriptionRetail": 70.44,
     "subscriptionHNI": 58.6,
     "subscriptionQIB": 0.0,
@@ -3508,7 +3578,7 @@
     "closeNotified": false
   },
   {
-    "id": "43",
+    "id": "44",
     "name": "Paptech Corp",
     "symbol": "PAPTECH",
     "category": "SME",
@@ -3585,7 +3655,7 @@
         "netWorth": 17.4
       }
     ],
-    "subscriptionTotal": 1.1417,
+    "subscriptionTotal": 1.18,
     "subscriptionRetail": 0.33,
     "subscriptionHNI": 1.97,
     "subscriptionQIB": 1.06,
@@ -3600,7 +3670,7 @@
     "closeNotified": false
   },
   {
-    "id": "44",
+    "id": "45",
     "name": "Alps Digital Devices",
     "symbol": "ADD",
     "category": "SME",
@@ -3678,7 +3748,7 @@
         "netWorth": 54.8
       }
     ],
-    "subscriptionTotal": 21.9217,
+    "subscriptionTotal": 21.56,
     "subscriptionRetail": 15.15,
     "subscriptionHNI": 33.96,
     "subscriptionQIB": 24.72,
@@ -3693,7 +3763,7 @@
     "closeNotified": false
   },
   {
-    "id": "45",
+    "id": "46",
     "name": "Oravel Stays (OYO)",
     "symbol": "PRISMOYO",
     "category": "Mainboard",
@@ -3748,7 +3818,7 @@
     "leadManagers": [],
     "anchorPortionCr": 0.0,
     "financials": [],
-    "subscriptionTotal": 1.8915,
+    "subscriptionTotal": 1.73,
     "subscriptionRetail": 2.88,
     "subscriptionHNI": 1.58,
     "subscriptionQIB": 1.71,
@@ -3763,7 +3833,7 @@
     "closeNotified": false
   },
   {
-    "id": "46",
+    "id": "47",
     "name": "Atomberg Technologies",
     "symbol": "ATOMBERG",
     "category": "Mainboard",
@@ -3841,7 +3911,7 @@
         "netWorth": 222.0
       }
     ],
-    "subscriptionTotal": 132.6415,
+    "subscriptionTotal": 132.15,
     "subscriptionRetail": 82.54,
     "subscriptionHNI": 146.42,
     "subscriptionQIB": 143.64,
@@ -3856,7 +3926,7 @@
     "closeNotified": false
   },
   {
-    "id": "47",
+    "id": "48",
     "name": "Govindah Nutrition",
     "symbol": "GOVIN",
     "category": "SME",
@@ -3933,7 +4003,7 @@
         "netWorth": 42.6
       }
     ],
-    "subscriptionTotal": 2.1815,
+    "subscriptionTotal": 2.23,
     "subscriptionRetail": 2.18,
     "subscriptionHNI": 2.12,
     "subscriptionQIB": 3.88,
@@ -3948,7 +4018,7 @@
     "closeNotified": false
   },
   {
-    "id": "48",
+    "id": "49",
     "name": "Lalbaba Engineering",
     "symbol": "LALBABA",
     "category": "Mainboard",
@@ -4026,7 +4096,7 @@
         "netWorth": 253.1
       }
     ],
-    "subscriptionTotal": 66.1614,
+    "subscriptionTotal": 62.36,
     "subscriptionRetail": 16.92,
     "subscriptionHNI": 70.77,
     "subscriptionQIB": 148.87,
@@ -4041,7 +4111,7 @@
     "closeNotified": false
   },
   {
-    "id": "49",
+    "id": "50",
     "name": "Social Worth Technologies",
     "symbol": "FIBE",
     "category": "Mainboard",
@@ -4120,7 +4190,7 @@
         "netWorth": 2524.0
       }
     ],
-    "subscriptionTotal": 2.8514,
+    "subscriptionTotal": 2.76,
     "subscriptionRetail": 0.61,
     "subscriptionHNI": 2.15,
     "subscriptionQIB": 7.3,
@@ -4135,7 +4205,7 @@
     "closeNotified": false
   },
   {
-    "id": "50",
+    "id": "51",
     "name": "Veritas Finance",
     "symbol": "VERITASFIN",
     "category": "Mainboard",
@@ -4214,7 +4284,7 @@
         "netWorth": 3336.7
       }
     ],
-    "subscriptionTotal": 1.111,
+    "subscriptionTotal": 1.05,
     "subscriptionRetail": 0.17,
     "subscriptionHNI": 0.55,
     "subscriptionQIB": 3.13,
@@ -4229,7 +4299,7 @@
     "closeNotified": false
   },
   {
-    "id": "51",
+    "id": "52",
     "name": "InCred Holdings",
     "symbol": "INCRDFIN",
     "category": "Mainboard",
@@ -4309,7 +4379,7 @@
         "netWorth": 4706.0
       }
     ],
-    "subscriptionTotal": 4.511,
+    "subscriptionTotal": 4.34,
     "subscriptionRetail": 0.91,
     "subscriptionHNI": 1.82,
     "subscriptionQIB": 13.05,
@@ -4324,7 +4394,7 @@
     "closeNotified": false
   },
   {
-    "id": "52",
+    "id": "53",
     "name": "Sobo Films Holdings",
     "symbol": "SOBO",
     "category": "SME",
@@ -4395,7 +4465,7 @@
         "netWorth": 17.6
       }
     ],
-    "subscriptionTotal": 1.4411,
+    "subscriptionTotal": 1.48,
     "subscriptionRetail": 2.54,
     "subscriptionHNI": 0.34,
     "subscriptionQIB": 0.0,
@@ -4410,7 +4480,7 @@
     "closeNotified": false
   },
   {
-    "id": "53",
+    "id": "54",
     "name": "Aditya Creative Ornaments",
     "symbol": "ACOL",
     "category": "SME",
@@ -4488,7 +4558,7 @@
         "netWorth": 38.8
       }
     ],
-    "subscriptionTotal": 1.4311,
+    "subscriptionTotal": 1.48,
     "subscriptionRetail": 0.84,
     "subscriptionHNI": 1.39,
     "subscriptionQIB": 5.61,
@@ -4503,7 +4573,7 @@
     "closeNotified": false
   },
   {
-    "id": "54",
+    "id": "55",
     "name": "Mother Agri Food",
     "symbol": "MOTHERAGRI",
     "category": "SME",
@@ -4595,7 +4665,7 @@
     "closeNotified": false
   },
   {
-    "id": "55",
+    "id": "56",
     "name": "Milestone Gears",
     "symbol": "MILEGEARS",
     "category": "Mainboard",
@@ -4688,7 +4758,7 @@
     "closeNotified": false
   },
   {
-    "id": "56",
+    "id": "57",
     "name": "Mehta Hitech Industries",
     "symbol": "MEHTAHITEC",
     "category": "Mainboard",
@@ -4758,7 +4828,7 @@
     "closeNotified": false
   },
   {
-    "id": "57",
+    "id": "58",
     "name": "Shreyas Fabtech",
     "symbol": "SFABTECH",
     "category": "SME",
@@ -4850,7 +4920,7 @@
     "closeNotified": false
   },
   {
-    "id": "58",
+    "id": "59",
     "name": "Gujarat Victory Forging",
     "symbol": "GUJVICTORY",
     "category": "Mainboard",
@@ -4942,7 +5012,7 @@
     "closeNotified": false
   },
   {
-    "id": "59",
+    "id": "60",
     "name": "Yogiraj Powertech",
     "symbol": "YOGIRAJ",
     "category": "SME",
@@ -5035,7 +5105,7 @@
     "closeNotified": false
   },
   {
-    "id": "60",
+    "id": "61",
     "name": "Cloud Interiors",
     "symbol": "CLOUD",
     "category": "SME",
@@ -5123,76 +5193,6 @@
     "isAllotmentDone": false,
     "rhpPdfUrl": "https://cloudinteriors.in/Offer%20Documents/RHP_Cloud_01.12.2026.pdf",
     "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "61",
-    "name": "Wellness Forever Medicare",
-    "symbol": "WELLNES",
-    "category": "Mainboard",
-    "status": "UPCOMING",
-    "logoUrl": null,
-    "issueSizeCr": 0.0,
-    "issuePriceMin": 0.0,
-    "issuePriceMax": 0.0,
-    "lotSize": 0,
-    "openDate": "To Be Updated",
-    "closeDate": "To Be Updated",
-    "allotmentDate": "To Be Updated",
-    "listingDate": "To Be Updated",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "16 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "17 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "18 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "21 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "22 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "23 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "24 Dec",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [],
-    "anchorPortionCr": 0.0,
-    "financials": [],
-    "subscriptionTotal": 0.0,
-    "subscriptionRetail": 0.0,
-    "subscriptionHNI": 0.0,
-    "subscriptionQIB": 0.0,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "Link Intime India Private Limited",
-    "registrarUrl": "www.linkintime.co.in",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "",
-    "drhpPdfUrl": "https://www.sebi.gov.in/web/?file=https://www.sebi.gov.in/sebi_data/attachdocs/oct-2021/1633066313151.pdf#page=1&zoom=page-width,-16,379",
     "openNotified": false,
     "closeNotified": false
   },
