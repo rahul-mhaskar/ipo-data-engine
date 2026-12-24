@@ -199,6 +199,11 @@
     "gmp": 40.4,
     "last_updated": "24 Dec"
   },
+  "conceptiatechnologies": {
+    "name": "Conceptia Technologies",
+    "gmp": 0.0,
+    "last_updated": "24 Dec"
+  },
   "oswalcables": {
     "name": "Oswal Cables",
     "gmp": 0.0,
@@ -219,11 +224,6 @@
     "gmp": 0.0,
     "last_updated": "24 Dec"
   },
-  "maharajapolyfab": {
-    "name": "Maharaja Polyfab",
-    "gmp": 0.0,
-    "last_updated": "24 Dec"
-  },
   "sagardefenceengineering": {
     "name": "Sagar Defence Engineering",
     "gmp": 0.0,
@@ -236,11 +236,6 @@
   },
   "utazzo": {
     "name": "Utazzo Services",
-    "gmp": 0.0,
-    "last_updated": "24 Dec"
-  },
-  "conceptiatechnologies": {
-    "name": "Conceptia Technologies",
     "gmp": 0.0,
     "last_updated": "24 Dec"
   },
@@ -331,6 +326,16 @@
   },
   "boat": {
     "name": "BoAt",
+    "gmp": 0.0,
+    "last_updated": "24 Dec"
+  },
+  "navitechnologies": {
+    "name": "Navi Technologies",
+    "gmp": 7.0,
+    "last_updated": "24 Dec"
+  },
+  "maharajapolyfab": {
+    "name": "Maharaja Polyfab",
     "gmp": 0.0,
     "last_updated": "24 Dec"
   },
@@ -492,11 +497,6 @@
   "cloudinteriors": {
     "name": "Cloud Interiors",
     "gmp": 0.0,
-    "last_updated": "24 Dec"
-  },
-  "navitechnologies": {
-    "name": "Navi Technologies",
-    "gmp": 7.0,
     "last_updated": "24 Dec"
   },
   "wellnessforevermedicare": {
