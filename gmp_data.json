@@ -219,21 +219,6 @@
     "gmp": 0.0,
     "last_updated": "24 Dec"
   },
-  "krishnabuildspace": {
-    "name": "Krishna Buildspace",
-    "gmp": 0.0,
-    "last_updated": "24 Dec"
-  },
-  "sagardefenceengineering": {
-    "name": "Sagar Defence Engineering",
-    "gmp": 0.0,
-    "last_updated": "24 Dec"
-  },
-  "supreetchemicals": {
-    "name": "Supreet Chemicals",
-    "gmp": 0.0,
-    "last_updated": "24 Dec"
-  },
   "utazzo": {
     "name": "Utazzo Services",
     "gmp": 0.0,
@@ -336,6 +321,21 @@
   },
   "maharajapolyfab": {
     "name": "Maharaja Polyfab",
+    "gmp": 0.0,
+    "last_updated": "24 Dec"
+  },
+  "supreetchemicals": {
+    "name": "Supreet Chemicals",
+    "gmp": 0.0,
+    "last_updated": "24 Dec"
+  },
+  "krishnabuildspace": {
+    "name": "Krishna Buildspace",
+    "gmp": 0.0,
+    "last_updated": "24 Dec"
+  },
+  "sagardefenceengineering": {
+    "name": "Sagar Defence Engineering",
     "gmp": 0.0,
     "last_updated": "24 Dec"
   },

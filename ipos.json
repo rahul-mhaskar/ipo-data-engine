@@ -290,246 +290,6 @@
   },
   {
     "id": "5",
-    "name": "Krishna Buildspace",
-    "symbol": "KBUILD",
-    "category": "Mainboard",
-    "status": "OPEN",
-    "logoUrl": null,
-    "issueSizeCr": 134.0,
-    "issuePriceMin": 129.0,
-    "issuePriceMax": 136.0,
-    "lotSize": 110,
-    "openDate": "2026-12-22",
-    "closeDate": "2026-12-24",
-    "allotmentDate": "2026-12-28",
-    "listingDate": "2026-12-30",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "18 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "21 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "22 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "23 Dec",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Mefcom Capital Markets Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 172.8,
-        "pat": 11.3,
-        "netWorth": 29.8
-      },
-      {
-        "year": "FY25",
-        "revenue": 184.5,
-        "pat": 15.1,
-        "netWorth": 46.1
-      },
-      {
-        "year": "FY26",
-        "revenue": 159.1,
-        "pat": 14.0,
-        "netWorth": 95.4
-      }
-    ],
-    "subscriptionTotal": 5.93,
-    "subscriptionRetail": 1.18,
-    "subscriptionHNI": 0.61,
-    "subscriptionQIB": 1.0,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "MUFG Intime India Private Limited ",
-    "registrarUrl": "https://in.mpms.mufg.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/krishna-buildspace-limited-rhp_106295.html",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "6",
-    "name": "Sagar Defence Engineering",
-    "symbol": "SDE",
-    "category": "Mainboard",
-    "status": "OPEN",
-    "logoUrl": null,
-    "issueSizeCr": 3409.0,
-    "issuePriceMin": 93.0,
-    "issuePriceMax": 98.0,
-    "lotSize": 153,
-    "openDate": "2026-12-22",
-    "closeDate": "2026-12-24",
-    "allotmentDate": "2026-12-28",
-    "listingDate": "2026-12-30",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "18 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "21 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "22 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "23 Dec",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "JM Financial Ltd.",
-      "IIFL Capital Services Ltd.",
-      "Kotak Mahindra Capital Co.Ltd.",
-      "UBS Securities India Pvt.Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 40.1,
-        "pat": -6.3,
-        "netWorth": -1.4
-      },
-      {
-        "year": "FY25",
-        "revenue": 119.0,
-        "pat": 30.9,
-        "netWorth": 268.0
-      },
-      {
-        "year": "FY26",
-        "revenue": 231.3,
-        "pat": 101.6,
-        "netWorth": 651.8
-      }
-    ],
-    "subscriptionTotal": 1.68,
-    "subscriptionRetail": 1.01,
-    "subscriptionHNI": 0.31,
-    "subscriptionQIB": 0.0,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "MUFG Intime India Private Limited",
-    "registrarUrl": "https://in.mpms.mufg.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/sagar-defence-engineering-limite-rhp_106311.html",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "7",
-    "name": "Supreet Chemicals",
-    "symbol": "SUPREET",
-    "category": "Mainboard",
-    "status": "OPEN",
-    "logoUrl": null,
-    "issueSizeCr": 400.0,
-    "issuePriceMin": 134.0,
-    "issuePriceMax": 142.0,
-    "lotSize": 105,
-    "openDate": "2026-12-22",
-    "closeDate": "2026-12-24",
-    "allotmentDate": "2026-12-28",
-    "listingDate": "2026-12-30",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "18 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "21 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "22 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "23 Dec",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "IIFL Capital Services Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 243.3,
-        "pat": 25.6,
-        "netWorth": 186.5
-      },
-      {
-        "year": "FY25",
-        "revenue": 369.1,
-        "pat": 51.9,
-        "netWorth": 237.2
-      },
-      {
-        "year": "FY26",
-        "revenue": 106.8,
-        "pat": 25.2,
-        "netWorth": 319.4
-      }
-    ],
-    "subscriptionTotal": 40.84,
-    "subscriptionRetail": 2.03,
-    "subscriptionHNI": 4.65,
-    "subscriptionQIB": 2.03,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "MUFG Intime India Private Limited",
-    "registrarUrl": "https://in.mpms.mufg.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/supreet-chemicals-limited-rhp_106294.html",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "8",
     "name": "Utazzo Services",
     "symbol": "UTAZZOS",
     "category": "SME",
@@ -597,7 +357,7 @@
     "closeNotified": false
   },
   {
-    "id": "9",
+    "id": "6",
     "name": "Parle Products",
     "symbol": "PARLEPR",
     "category": "Mainboard",
@@ -667,7 +427,7 @@
     "closeNotified": false
   },
   {
-    "id": "10",
+    "id": "7",
     "name": "Twinkle Papers",
     "symbol": "TWINKLE",
     "category": "SME",
@@ -760,7 +520,7 @@
     "closeNotified": false
   },
   {
-    "id": "11",
+    "id": "8",
     "name": "Sri Priyanka Geo Commex",
     "symbol": "SPGCL",
     "category": "SME",
@@ -852,7 +612,7 @@
     "closeNotified": false
   },
   {
-    "id": "12",
+    "id": "9",
     "name": "Flipkart",
     "symbol": "FLIPKAR",
     "category": "Mainboard",
@@ -922,7 +682,7 @@
     "closeNotified": false
   },
   {
-    "id": "13",
+    "id": "10",
     "name": "Prestige Hospitality Ventures",
     "symbol": "PRESTIG",
     "category": "Mainboard",
@@ -1016,7 +776,7 @@
     "closeNotified": false
   },
   {
-    "id": "14",
+    "id": "11",
     "name": "Credila Financial Services",
     "symbol": "CREDILA",
     "category": "Mainboard",
@@ -1111,7 +871,7 @@
     "closeNotified": false
   },
   {
-    "id": "15",
+    "id": "12",
     "name": "PhonePe",
     "symbol": "PHONEPE",
     "category": "Mainboard",
@@ -1209,7 +969,7 @@
     "closeNotified": false
   },
   {
-    "id": "16",
+    "id": "13",
     "name": "Zepto",
     "symbol": "ZEPTO",
     "category": "Mainboard",
@@ -1306,7 +1066,7 @@
     "closeNotified": false
   },
   {
-    "id": "17",
+    "id": "14",
     "name": "Solar91 Cleantech",
     "symbol": "SOLAR91",
     "category": "SME",
@@ -1376,7 +1136,7 @@
     "closeNotified": false
   },
   {
-    "id": "18",
+    "id": "15",
     "name": "Hero FinCorp",
     "symbol": "HEROFIN",
     "category": "Mainboard",
@@ -1474,7 +1234,7 @@
     "closeNotified": false
   },
   {
-    "id": "19",
+    "id": "16",
     "name": "Deltatech Gaming",
     "symbol": "DELTATE",
     "category": "Mainboard",
@@ -1544,7 +1304,7 @@
     "closeNotified": false
   },
   {
-    "id": "20",
+    "id": "17",
     "name": "Biba Fashions",
     "symbol": "BIBAFAS",
     "category": "Mainboard",
@@ -1614,7 +1374,7 @@
     "closeNotified": false
   },
   {
-    "id": "21",
+    "id": "18",
     "name": "Droom Technology",
     "symbol": "DROOMTE",
     "category": "Mainboard",
@@ -1684,7 +1444,7 @@
     "closeNotified": false
   },
   {
-    "id": "22",
+    "id": "19",
     "name": "Puranik Builders",
     "symbol": "PURANIK",
     "category": "Mainboard",
@@ -1754,7 +1514,7 @@
     "closeNotified": false
   },
   {
-    "id": "23",
+    "id": "20",
     "name": "Bharat FIH",
     "symbol": "BHARATF",
     "category": "Mainboard",
@@ -1824,7 +1584,7 @@
     "closeNotified": false
   },
   {
-    "id": "24",
+    "id": "21",
     "name": "FabIndia",
     "symbol": "FABINDI",
     "category": "Mainboard",
@@ -1894,7 +1654,7 @@
     "closeNotified": false
   },
   {
-    "id": "25",
+    "id": "22",
     "name": "EBIXCASH",
     "symbol": "EBIXCAS",
     "category": "Mainboard",
@@ -1964,7 +1724,7 @@
     "closeNotified": false
   },
   {
-    "id": "26",
+    "id": "23",
     "name": "BoAt",
     "symbol": "BOAT",
     "category": "Mainboard",
@@ -2058,7 +1818,7 @@
     "closeNotified": false
   },
   {
-    "id": "27",
+    "id": "24",
     "name": "Navi Technologies",
     "symbol": "NAVITEC",
     "category": "Mainboard",
@@ -2147,11 +1907,11 @@
     "closeNotified": false
   },
   {
-    "id": "28",
+    "id": "25",
     "name": "Maharaja Polyfab",
     "symbol": "MAHARAJA",
     "category": "SME",
-    "status": "OPEN",
+    "status": "CLOSED",
     "logoUrl": null,
     "issueSizeCr": 47.0,
     "issuePriceMin": 84.0,
@@ -2223,6 +1983,246 @@
     "isAllotmentDone": false,
     "rhpPdfUrl": "",
     "drhpPdfUrl": "https://www.bsesme.com/download/315375/SME_IPO%20InPrinciple/DPMPL12092026_20260912185453.pdf",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "26",
+    "name": "Supreet Chemicals",
+    "symbol": "SUPREET",
+    "category": "Mainboard",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 400.0,
+    "issuePriceMin": 134.0,
+    "issuePriceMax": 142.0,
+    "lotSize": 105,
+    "openDate": "2026-12-22",
+    "closeDate": "2026-12-24",
+    "allotmentDate": "2026-12-28",
+    "listingDate": "2026-12-30",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "18 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "23 Dec",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "IIFL Capital Services Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 243.3,
+        "pat": 25.6,
+        "netWorth": 186.5
+      },
+      {
+        "year": "FY25",
+        "revenue": 369.1,
+        "pat": 51.9,
+        "netWorth": 237.2
+      },
+      {
+        "year": "FY26",
+        "revenue": 106.8,
+        "pat": 25.2,
+        "netWorth": 319.4
+      }
+    ],
+    "subscriptionTotal": 41.85,
+    "subscriptionRetail": 2.03,
+    "subscriptionHNI": 4.65,
+    "subscriptionQIB": 2.03,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "MUFG Intime India Private Limited",
+    "registrarUrl": "https://in.mpms.mufg.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/supreet-chemicals-limited-rhp_106294.html",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "27",
+    "name": "Krishna Buildspace",
+    "symbol": "KBUILD",
+    "category": "Mainboard",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 134.0,
+    "issuePriceMin": 129.0,
+    "issuePriceMax": 136.0,
+    "lotSize": 110,
+    "openDate": "2026-12-22",
+    "closeDate": "2026-12-24",
+    "allotmentDate": "2026-12-28",
+    "listingDate": "2026-12-30",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "18 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "23 Dec",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "Mefcom Capital Markets Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 172.8,
+        "pat": 11.3,
+        "netWorth": 29.8
+      },
+      {
+        "year": "FY25",
+        "revenue": 184.5,
+        "pat": 15.1,
+        "netWorth": 46.1
+      },
+      {
+        "year": "FY26",
+        "revenue": 159.1,
+        "pat": 14.0,
+        "netWorth": 95.4
+      }
+    ],
+    "subscriptionTotal": 6.23,
+    "subscriptionRetail": 1.18,
+    "subscriptionHNI": 0.61,
+    "subscriptionQIB": 1.0,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "MUFG Intime India Private Limited ",
+    "registrarUrl": "https://in.mpms.mufg.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/krishna-buildspace-limited-rhp_106295.html",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "28",
+    "name": "Sagar Defence Engineering",
+    "symbol": "SDE",
+    "category": "Mainboard",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 3409.0,
+    "issuePriceMin": 93.0,
+    "issuePriceMax": 98.0,
+    "lotSize": 153,
+    "openDate": "2026-12-22",
+    "closeDate": "2026-12-24",
+    "allotmentDate": "2026-12-28",
+    "listingDate": "2026-12-30",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "18 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "23 Dec",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "JM Financial Ltd.",
+      "IIFL Capital Services Ltd.",
+      "Kotak Mahindra Capital Co.Ltd.",
+      "UBS Securities India Pvt.Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 40.1,
+        "pat": -6.3,
+        "netWorth": -1.4
+      },
+      {
+        "year": "FY25",
+        "revenue": 119.0,
+        "pat": 30.9,
+        "netWorth": 268.0
+      },
+      {
+        "year": "FY26",
+        "revenue": 231.3,
+        "pat": 101.6,
+        "netWorth": 651.8
+      }
+    ],
+    "subscriptionTotal": 1.71,
+    "subscriptionRetail": 1.01,
+    "subscriptionHNI": 0.31,
+    "subscriptionQIB": 0.0,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "MUFG Intime India Private Limited",
+    "registrarUrl": "https://in.mpms.mufg.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/sagar-defence-engineering-limite-rhp_106311.html",
+    "drhpPdfUrl": "",
     "openNotified": false,
     "closeNotified": false
   },
