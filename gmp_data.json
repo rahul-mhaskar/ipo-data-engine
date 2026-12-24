@@ -24,23 +24,23 @@
     "gmp": 17.49,
     "last_updated": "24 Dec"
   },
-  "supreetchemicalso": {
-    "name": "Supreet Chemicals IPO O",
+  "supreetchemicalsct": {
+    "name": "Supreet Chemicals IPO CT",
     "gmp": 400.0,
     "last_updated": "24 Dec"
   },
-  "maharajapolyfabo": {
-    "name": "Maharaja Polyfab BSE SME O",
+  "maharajapolyfabct": {
+    "name": "Maharaja Polyfab BSE SME CT",
     "gmp": 47.47,
     "last_updated": "24 Dec"
   },
-  "krishnabuildspaceo": {
-    "name": "Krishna Buildspace IPO O",
+  "krishnabuildspacect": {
+    "name": "Krishna Buildspace IPO CT",
     "gmp": 134.64,
     "last_updated": "24 Dec"
   },
-  "sagardefenceengineeringo": {
-    "name": "Sagar Defence Engineering IPO O",
+  "sagardefenceengineeringct": {
+    "name": "Sagar Defence Engineering IPO CT",
     "gmp": 3409.29,
     "last_updated": "24 Dec"
   },
@@ -69,34 +69,34 @@
     "gmp": 1100.0,
     "last_updated": "24 Dec"
   },
-  "applcontainersc": {
-    "name": "Appl Containers IPO C",
-    "gmp": 306.72,
-    "last_updated": "24 Dec"
-  },
-  "hotelpolotowerscallotted": {
-    "name": "Hotel Polo Towers IPO C Allotted",
-    "gmp": 418.0,
-    "last_updated": "24 Dec"
-  },
-  "carlsbergindiacallotted": {
-    "name": "Carlsberg India IPO C Allotted",
-    "gmp": 3672.8,
-    "last_updated": "24 Dec"
-  },
-  "haritc": {
-    "name": "Harit Industries NSE SME C",
-    "gmp": 70.0,
-    "last_updated": "24 Dec"
-  },
-  "ujinpharmac": {
-    "name": "Ujin Pharma IPO C",
-    "gmp": 293.02,
-    "last_updated": "24 Dec"
-  },
   "sobofilmsholdingscallotted": {
     "name": "Sobo Films Holdings BSE SME C Allotted",
     "gmp": 27.8,
+    "last_updated": "24 Dec"
+  },
+  "applcontainersemailprotected379": {
+    "name": "Appl Containers IPO [email protected] (3.79%)",
+    "gmp": 306.72,
+    "last_updated": "24 Dec"
+  },
+  "hotelpolotowersemailprotected1045": {
+    "name": "Hotel Polo Towers IPO [email protected] (-10.45%)",
+    "gmp": 418.0,
+    "last_updated": "24 Dec"
+  },
+  "carlsbergindiaemailprotected1976": {
+    "name": "Carlsberg India IPO [email protected] (19.76%)",
+    "gmp": 3672.8,
+    "last_updated": "24 Dec"
+  },
+  "haritemailprotected5": {
+    "name": "Harit Industries NSE SME [email protected] (-5%)",
+    "gmp": 70.0,
+    "last_updated": "24 Dec"
+  },
+  "ujinpharmaemailprotected85": {
+    "name": "Ujin Pharma IPO [email protected] (8.5%)",
+    "gmp": 293.02,
     "last_updated": "24 Dec"
   },
   "svatantramicrofinemailprotected182": {
@@ -199,6 +199,16 @@
     "gmp": 40.4,
     "last_updated": "24 Dec"
   },
+  "oswalcables": {
+    "name": "Oswal Cables",
+    "gmp": 0.0,
+    "last_updated": "24 Dec"
+  },
+  "shriramfood": {
+    "name": "Shriram Food Industry",
+    "gmp": 0.0,
+    "last_updated": "24 Dec"
+  },
   "translinetechnologies": {
     "name": "Transline Technologies",
     "gmp": 0.0,
@@ -226,16 +236,6 @@
   },
   "utazzo": {
     "name": "Utazzo Services",
-    "gmp": 0.0,
-    "last_updated": "24 Dec"
-  },
-  "oswalcables": {
-    "name": "Oswal Cables",
-    "gmp": 0.0,
-    "last_updated": "24 Dec"
-  },
-  "shriramfood": {
-    "name": "Shriram Food Industry",
     "gmp": 0.0,
     "last_updated": "24 Dec"
   },
@@ -324,8 +324,13 @@
     "gmp": 0.0,
     "last_updated": "24 Dec"
   },
-  "ecofuelsystemsindia": {
-    "name": "Ecofuel Systems India",
+  "ebixcash": {
+    "name": "EBIXCASH",
+    "gmp": 0.0,
+    "last_updated": "24 Dec"
+  },
+  "boat": {
+    "name": "BoAt",
     "gmp": 0.0,
     "last_updated": "24 Dec"
   },
@@ -334,13 +339,8 @@
     "gmp": 0.0,
     "last_updated": "24 Dec"
   },
-  "ndrinvittrust": {
-    "name": "NDR InvIT Trust",
-    "gmp": 0.0,
-    "last_updated": "24 Dec"
-  },
-  "aparadvertisers": {
-    "name": "Apar Advertisers",
+  "ecofuelsystemsindia": {
+    "name": "Ecofuel Systems India",
     "gmp": 0.0,
     "last_updated": "24 Dec"
   },
@@ -349,13 +349,28 @@
     "gmp": 303.0,
     "last_updated": "24 Dec"
   },
+  "aparadvertisers": {
+    "name": "Apar Advertisers",
+    "gmp": 0.0,
+    "last_updated": "24 Dec"
+  },
+  "ndrinvittrust": {
+    "name": "NDR InvIT Trust",
+    "gmp": 0.0,
+    "last_updated": "24 Dec"
+  },
   "applcontainers": {
     "name": "Appl Containers",
     "gmp": 26.0,
     "last_updated": "24 Dec"
   },
-  "harit": {
-    "name": "Harit Industries",
+  "carlsbergindia": {
+    "name": "Carlsberg India",
+    "gmp": 90.0,
+    "last_updated": "24 Dec"
+  },
+  "hotelpolotowers": {
+    "name": "Hotel Polo Towers",
     "gmp": 0.0,
     "last_updated": "24 Dec"
   },
@@ -364,14 +379,9 @@
     "gmp": 5.0,
     "last_updated": "24 Dec"
   },
-  "hotelpolotowers": {
-    "name": "Hotel Polo Towers",
+  "harit": {
+    "name": "Harit Industries",
     "gmp": 0.0,
-    "last_updated": "24 Dec"
-  },
-  "carlsbergindia": {
-    "name": "Carlsberg India",
-    "gmp": 90.0,
     "last_updated": "24 Dec"
   },
   "sillverton": {
@@ -474,11 +484,6 @@
     "gmp": 0.5,
     "last_updated": "24 Dec"
   },
-  "ebixcash": {
-    "name": "EBIXCASH",
-    "gmp": 0.0,
-    "last_updated": "24 Dec"
-  },
   "yogirajpowertech": {
     "name": "Yogiraj Powertech",
     "gmp": 1.0,
@@ -486,11 +491,6 @@
   },
   "cloudinteriors": {
     "name": "Cloud Interiors",
-    "gmp": 0.0,
-    "last_updated": "24 Dec"
-  },
-  "boat": {
-    "name": "BoAt",
     "gmp": 0.0,
     "last_updated": "24 Dec"
   },

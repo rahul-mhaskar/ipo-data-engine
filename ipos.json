@@ -1,6 +1,150 @@
 [
   {
     "id": "1",
+    "name": "Oswal Cables",
+    "symbol": "OSWALCABLE",
+    "category": "Mainboard",
+    "status": "UPCOMING",
+    "logoUrl": null,
+    "issueSizeCr": 435.0,
+    "issuePriceMin": 100.0,
+    "issuePriceMax": 106.0,
+    "lotSize": 141,
+    "openDate": "2026-12-28",
+    "closeDate": "2026-12-30",
+    "allotmentDate": "2026-12-31",
+    "listingDate": "2027-01-04",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "23 Dec",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "Pantomath Capital Advisors Pvt.Ltd.",
+      "IPO Alert: Oswal Cables IPO Opens Dec 28, 2026 to Raise ₹435.00 Crore"
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 504.5,
+        "pat": 26.7,
+        "netWorth": 79.0
+      },
+      {
+        "year": "FY25",
+        "revenue": 638.9,
+        "pat": 29.8,
+        "netWorth": 108.6
+      },
+      {
+        "year": "FY26",
+        "revenue": 657.1,
+        "pat": 44.2,
+        "netWorth": 181.8
+      }
+    ],
+    "subscriptionTotal": 0.0,
+    "subscriptionRetail": 0.0,
+    "subscriptionHNI": 0.0,
+    "subscriptionQIB": 0.0,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "MUFG Intime India Private Limited",
+    "registrarUrl": "https://in.mpms.mufg.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://oswalcables.com/wp-content/uploads/2026/12/RHP.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "2",
+    "name": "Shriram Food Industry",
+    "symbol": "SFIL",
+    "category": "Mainboard",
+    "status": "UPCOMING",
+    "logoUrl": null,
+    "issueSizeCr": 150.0,
+    "issuePriceMin": 52.0,
+    "issuePriceMax": 57.0,
+    "lotSize": 260,
+    "openDate": "2026-12-28",
+    "closeDate": "2026-12-30",
+    "allotmentDate": "2026-12-31",
+    "listingDate": "2027-01-04",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "23 Dec",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "Choice Capital Advisors Pvt.Ltd.",
+      "IPO Alert: Shriram Food Industry IPO Opens Dec 28, 2026 to Raise ₹150.43 Crore"
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 674.1,
+        "pat": 14.5,
+        "netWorth": 103.0
+      },
+      {
+        "year": "FY25",
+        "revenue": 1370.7,
+        "pat": 42.8,
+        "netWorth": 145.7
+      },
+      {
+        "year": "FY26",
+        "revenue": 508.2,
+        "pat": 13.8,
+        "netWorth": 191.4
+      }
+    ],
+    "subscriptionTotal": 0.0,
+    "subscriptionRetail": 0.0,
+    "subscriptionHNI": 0.0,
+    "subscriptionQIB": 0.0,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "MUFG Intime India Private Limited",
+    "registrarUrl": "https://in.mpms.mufg.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://cmsapi.choiceindia.com/assets/e30ec02b-13e8-4a8c-bba7-d97fffbbe6e9",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "3",
     "name": "Transline Technologies",
     "symbol": "TRANSLINE",
     "category": "Mainboard",
@@ -72,7 +216,7 @@
     "closeNotified": false
   },
   {
-    "id": "2",
+    "id": "4",
     "name": "Krishna Buildspace",
     "symbol": "KBUILD",
     "category": "Mainboard",
@@ -136,7 +280,7 @@
         "netWorth": 95.4
       }
     ],
-    "subscriptionTotal": 0.6,
+    "subscriptionTotal": 2.1,
     "subscriptionRetail": 1.18,
     "subscriptionHNI": 0.61,
     "subscriptionQIB": 1.0,
@@ -151,7 +295,7 @@
     "closeNotified": false
   },
   {
-    "id": "3",
+    "id": "5",
     "name": "Maharaja Polyfab",
     "symbol": "MAHARAJA",
     "category": "SME",
@@ -216,7 +360,7 @@
         "netWorth": 27.7
       }
     ],
-    "subscriptionTotal": 1.1,
+    "subscriptionTotal": 1.21,
     "subscriptionRetail": 1.28,
     "subscriptionHNI": 0.7,
     "subscriptionQIB": 0.0,
@@ -231,7 +375,7 @@
     "closeNotified": false
   },
   {
-    "id": "4",
+    "id": "6",
     "name": "Sagar Defence Engineering",
     "symbol": "SDE",
     "category": "Mainboard",
@@ -298,7 +442,7 @@
         "netWorth": 651.8
       }
     ],
-    "subscriptionTotal": 0.15,
+    "subscriptionTotal": 0.49,
     "subscriptionRetail": 1.01,
     "subscriptionHNI": 0.31,
     "subscriptionQIB": 0.0,
@@ -313,7 +457,7 @@
     "closeNotified": false
   },
   {
-    "id": "5",
+    "id": "7",
     "name": "Supreet Chemicals",
     "symbol": "SUPREET",
     "category": "Mainboard",
@@ -377,7 +521,7 @@
         "netWorth": 319.4
       }
     ],
-    "subscriptionTotal": 1.44,
+    "subscriptionTotal": 7.56,
     "subscriptionRetail": 2.03,
     "subscriptionHNI": 4.65,
     "subscriptionQIB": 2.03,
@@ -392,7 +536,7 @@
     "closeNotified": false
   },
   {
-    "id": "6",
+    "id": "8",
     "name": "Utazzo Services",
     "symbol": "UTAZZOS",
     "category": "SME",
@@ -455,150 +599,6 @@
     "registrarUrl": "https://www.masserv.com/",
     "isAllotmentDone": false,
     "rhpPdfUrl": "",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "7",
-    "name": "Oswal Cables",
-    "symbol": "OSWALCA",
-    "category": "Mainboard",
-    "status": "UPCOMING",
-    "logoUrl": null,
-    "issueSizeCr": 435.0,
-    "issuePriceMin": 100.0,
-    "issuePriceMax": 106.0,
-    "lotSize": 141,
-    "openDate": "2026-12-28",
-    "closeDate": "2026-12-30",
-    "allotmentDate": "2026-12-31",
-    "listingDate": "2027-01-04",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "22 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "23 Dec",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Pantomath Capital Advisors Pvt.Ltd.",
-      "IPO Alert: Oswal Cables IPO Opens Dec 28, 2026 to Raise ₹435.00 Crore"
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 504.5,
-        "pat": 26.7,
-        "netWorth": 79.0
-      },
-      {
-        "year": "FY25",
-        "revenue": 638.9,
-        "pat": 29.8,
-        "netWorth": 108.6
-      },
-      {
-        "year": "FY26",
-        "revenue": 657.1,
-        "pat": 44.2,
-        "netWorth": 181.8
-      }
-    ],
-    "subscriptionTotal": 0.0,
-    "subscriptionRetail": 0.0,
-    "subscriptionHNI": 0.0,
-    "subscriptionQIB": 0.0,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "MUFG Intime India Private Limited",
-    "registrarUrl": "https://in.mpms.mufg.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://oswalcables.com/wp-content/uploads/2026/12/RHP.pdf",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "8",
-    "name": "Shriram Food Industry",
-    "symbol": "SHRIRAM",
-    "category": "Mainboard",
-    "status": "UPCOMING",
-    "logoUrl": null,
-    "issueSizeCr": 150.0,
-    "issuePriceMin": 52.0,
-    "issuePriceMax": 57.0,
-    "lotSize": 260,
-    "openDate": "2026-12-28",
-    "closeDate": "2026-12-30",
-    "allotmentDate": "2026-12-31",
-    "listingDate": "2027-01-04",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "22 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "23 Dec",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Choice Capital Advisors Pvt.Ltd.",
-      "IPO Alert: Shriram Food Industry IPO Opens Dec 28, 2026 to Raise ₹150.43 Crore"
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 674.1,
-        "pat": 14.5,
-        "netWorth": 103.0
-      },
-      {
-        "year": "FY25",
-        "revenue": 1370.7,
-        "pat": 42.8,
-        "netWorth": 145.7
-      },
-      {
-        "year": "FY26",
-        "revenue": 508.2,
-        "pat": 13.8,
-        "netWorth": 191.4
-      }
-    ],
-    "subscriptionTotal": 0.0,
-    "subscriptionRetail": 0.0,
-    "subscriptionHNI": 0.0,
-    "subscriptionQIB": 0.0,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "MUFG Intime India Private Limited",
-    "registrarUrl": "https://in.mpms.mufg.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://cmsapi.choiceindia.com/assets/e30ec02b-13e8-4a8c-bba7-d97fffbbe6e9",
     "drhpPdfUrl": "",
     "openNotified": false,
     "closeNotified": false
@@ -1975,22 +1975,104 @@
   },
   {
     "id": "26",
-    "name": "Ecofuel Systems India",
-    "symbol": "ECOFUEL",
-    "category": "SME",
-    "status": "CLOSED",
+    "name": "EBIXCASH",
+    "symbol": "EBIXCAS",
+    "category": "Mainboard",
+    "status": "UPCOMING",
     "logoUrl": null,
-    "issueSizeCr": 64.0,
-    "issuePriceMin": 102.0,
-    "issuePriceMax": 108.0,
-    "lotSize": 1200,
-    "openDate": "2026-12-21",
-    "closeDate": "2026-12-23",
-    "allotmentDate": "2026-12-24",
-    "listingDate": "2026-12-29",
+    "issueSizeCr": 0.0,
+    "issuePriceMin": 0.0,
+    "issuePriceMax": 0.0,
+    "lotSize": 0,
+    "openDate": "To Be Updated",
+    "closeDate": "To Be Updated",
+    "allotmentDate": "To Be Updated",
+    "listingDate": "To Be Updated",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
     "gmpHistory": [
+      {
+        "dateLabel": "15 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "16 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "17 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "18 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "23 Dec",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [],
+    "anchorPortionCr": 0.0,
+    "financials": [],
+    "subscriptionTotal": 0.0,
+    "subscriptionRetail": 0.0,
+    "subscriptionHNI": 0.0,
+    "subscriptionQIB": 0.0,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "Link Intime India Private Limited",
+    "registrarUrl": "www.linkintime.co.in",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "",
+    "drhpPdfUrl": "https://www.sebi.gov.in/web/?file=https://www.sebi.gov.in/sebi_data/attachdocs/oct-2021/1633066313151.pdf#page=1&zoom=page-width,-16,379",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "27",
+    "name": "BoAt",
+    "symbol": "BOAT",
+    "category": "Mainboard",
+    "status": "UPCOMING",
+    "logoUrl": null,
+    "issueSizeCr": 0.0,
+    "issuePriceMin": 0.0,
+    "issuePriceMax": 0.0,
+    "lotSize": 0,
+    "openDate": "To Be Updated",
+    "closeDate": "To Be Updated",
+    "allotmentDate": "To Be Updated",
+    "listingDate": "To Be Updated",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "15 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "16 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "17 Dec",
+        "amount": 0.0
+      },
       {
         "dateLabel": "18 Dec",
         "amount": 0.0
@@ -2015,46 +2097,48 @@
       "promoterHoldingPost": null
     },
     "leadManagers": [
-      "Arihant Capital Markets Ltd.",
-      "Nikunj Stock Brokers Ltd."
+      "ICICI Securities Ltd.",
+      "Goldman Sachs (India) Securities Pvt.Ltd.",
+      "JM Financial Ltd.",
+      "Nomura Financial Advisory & Securities (India) Pvt.Ltd."
     ],
     "anchorPortionCr": 0.0,
     "financials": [
       {
+        "year": "FY23",
+        "revenue": 3403.2,
+        "pat": -129.4,
+        "netWorth": 454.6
+      },
+      {
         "year": "FY24",
-        "revenue": 76.3,
-        "pat": 7.4,
-        "netWorth": 58.8
+        "revenue": 572.4,
+        "pat": -31.1,
+        "netWorth": 345.1
       },
       {
         "year": "FY25",
-        "revenue": 81.6,
-        "pat": 12.3,
-        "netWorth": 71.1
-      },
-      {
-        "year": "FY26",
-        "revenue": 74.9,
-        "pat": 7.5,
-        "netWorth": 91.1
+        "revenue": 638.4,
+        "pat": 21.4,
+        "netWorth": 452.8
       }
     ],
-    "subscriptionTotal": 3.88,
-    "subscriptionRetail": 4.46,
-    "subscriptionHNI": 2.84,
-    "subscriptionQIB": 4.35,
+    "subscriptionTotal": 0.0,
+    "subscriptionRetail": 0.0,
+    "subscriptionHNI": 0.0,
+    "subscriptionQIB": 0.0,
     "listingPrice": 0.0,
     "listingGainPercent": 0.0,
-    "registrarName": "Skyline Financial Services Private Limited",
-    "registrarUrl": "https://www.skylinerta.com/",
+    "registrarName": "Link Intime India Private Limited",
+    "registrarUrl": "https://www.linkintime.co.in",
     "isAllotmentDone": false,
-    "rhpPdfUrl": "https://assets.upstox.com/ipo/documents/rhp/ecofuel-systems-rhp.pdf",
-    "drhpPdfUrl": "",
+    "rhpPdfUrl": "",
+    "drhpPdfUrl": "https://www.sebi.gov.in/web/?file=/sebi_data/attachdocs/jan-2022/1643353844101.PDF#page=2&zoom=page-width,-15,379",
     "openNotified": false,
     "closeNotified": false
   },
   {
-    "id": "27",
+    "id": "28",
     "name": "Neptune Holidays",
     "symbol": "NEP",
     "category": "SME",
@@ -2135,89 +2219,23 @@
     "closeNotified": false
   },
   {
-    "id": "28",
-    "name": "NDR InvIT Trust",
-    "symbol": "NDRINVIT",
-    "category": "Mainboard",
-    "status": "CLOSED",
-    "logoUrl": null,
-    "issueSizeCr": 750.0,
-    "issuePriceMin": 144.0,
-    "issuePriceMax": 145.0,
-    "lotSize": 103,
-    "openDate": "2026-12-18",
-    "closeDate": "2026-12-22",
-    "allotmentDate": "2026-12-28",
-    "listingDate": "2026-12-31",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "17 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "18 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "21 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "22 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "23 Dec",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [],
-    "anchorPortionCr": 0.0,
-    "financials": [],
-    "subscriptionTotal": 0.55,
-    "subscriptionRetail": 0.0,
-    "subscriptionHNI": 0.81,
-    "subscriptionQIB": 1.69,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "MUFG Intime India Private Limited",
-    "registrarUrl": "https://in.mpms.mufg.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://www.icicisecurities.com/console/uploads/actual/NDR-INVIT-TRUST---OFFER-DOCUMENT_1796926291_81.pdf",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
     "id": "29",
-    "name": "Apar Advertisers",
-    "symbol": "APARADVT",
+    "name": "Ecofuel Systems India",
+    "symbol": "ECOFUEL",
     "category": "SME",
     "status": "CLOSED",
     "logoUrl": null,
-    "issueSizeCr": 18.0,
-    "issuePriceMin": 71.0,
-    "issuePriceMax": 75.0,
-    "lotSize": 1600,
-    "openDate": "2026-12-18",
-    "closeDate": "2026-12-22",
-    "allotmentDate": "2026-12-23",
-    "listingDate": "2026-12-28",
+    "issueSizeCr": 64.0,
+    "issuePriceMin": 102.0,
+    "issuePriceMax": 108.0,
+    "lotSize": 1200,
+    "openDate": "2026-12-21",
+    "closeDate": "2026-12-23",
+    "allotmentDate": "2026-12-24",
+    "listingDate": "2026-12-29",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
     "gmpHistory": [
-      {
-        "dateLabel": "17 Dec",
-        "amount": 0.0
-      },
       {
         "dateLabel": "18 Dec",
         "amount": 0.0
@@ -2242,39 +2260,40 @@
       "promoterHoldingPost": null
     },
     "leadManagers": [
-      "Pune E Stock Broking Ltd."
+      "Arihant Capital Markets Ltd.",
+      "Nikunj Stock Brokers Ltd."
     ],
     "anchorPortionCr": 0.0,
     "financials": [
       {
         "year": "FY24",
-        "revenue": 42.7,
-        "pat": 2.8,
-        "netWorth": 5.7
+        "revenue": 76.3,
+        "pat": 7.4,
+        "netWorth": 58.8
       },
       {
         "year": "FY25",
-        "revenue": 52.7,
-        "pat": 3.7,
-        "netWorth": 9.3
+        "revenue": 81.6,
+        "pat": 12.3,
+        "netWorth": 71.1
       },
       {
         "year": "FY26",
-        "revenue": 17.3,
-        "pat": 2.3,
-        "netWorth": 18.7
+        "revenue": 74.9,
+        "pat": 7.5,
+        "netWorth": 91.1
       }
     ],
-    "subscriptionTotal": 9.97,
-    "subscriptionRetail": 10.62,
-    "subscriptionHNI": 15.65,
-    "subscriptionQIB": 4.93,
+    "subscriptionTotal": 3.88,
+    "subscriptionRetail": 4.46,
+    "subscriptionHNI": 2.84,
+    "subscriptionQIB": 4.35,
     "listingPrice": 0.0,
     "listingGainPercent": 0.0,
-    "registrarName": "BIGSHARE SERVICES PRIVATE LIMITED",
-    "registrarUrl": "https://www.bigshareonline.com/",
+    "registrarName": "Skyline Financial Services Private Limited",
+    "registrarUrl": "https://www.skylinerta.com/",
     "isAllotmentDone": false,
-    "rhpPdfUrl": "https://www.aparadvertisers.com/files/RHP-AAL-12122026.pdf",
+    "rhpPdfUrl": "https://assets.upstox.com/ipo/documents/rhp/ecofuel-systems-rhp.pdf",
     "drhpPdfUrl": "",
     "openNotified": false,
     "closeNotified": false
@@ -2373,6 +2392,151 @@
   },
   {
     "id": "31",
+    "name": "Apar Advertisers",
+    "symbol": "APARADVT",
+    "category": "SME",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 18.0,
+    "issuePriceMin": 71.0,
+    "issuePriceMax": 75.0,
+    "lotSize": 1600,
+    "openDate": "2026-12-18",
+    "closeDate": "2026-12-22",
+    "allotmentDate": "2026-12-23",
+    "listingDate": "2026-12-28",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "17 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "18 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "23 Dec",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "Pune E Stock Broking Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 42.7,
+        "pat": 2.8,
+        "netWorth": 5.7
+      },
+      {
+        "year": "FY25",
+        "revenue": 52.7,
+        "pat": 3.7,
+        "netWorth": 9.3
+      },
+      {
+        "year": "FY26",
+        "revenue": 17.3,
+        "pat": 2.3,
+        "netWorth": 18.7
+      }
+    ],
+    "subscriptionTotal": 9.97,
+    "subscriptionRetail": 10.62,
+    "subscriptionHNI": 15.65,
+    "subscriptionQIB": 4.93,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "registrarUrl": "https://www.bigshareonline.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://www.aparadvertisers.com/files/RHP-AAL-12122026.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "32",
+    "name": "NDR InvIT Trust",
+    "symbol": "NDRINVIT",
+    "category": "Mainboard",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 750.0,
+    "issuePriceMin": 144.0,
+    "issuePriceMax": 145.0,
+    "lotSize": 103,
+    "openDate": "2026-12-18",
+    "closeDate": "2026-12-22",
+    "allotmentDate": "2026-12-28",
+    "listingDate": "2026-12-31",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "17 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "18 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "23 Dec",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [],
+    "anchorPortionCr": 0.0,
+    "financials": [],
+    "subscriptionTotal": 0.55,
+    "subscriptionRetail": 0.0,
+    "subscriptionHNI": 0.81,
+    "subscriptionQIB": 1.69,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "MUFG Intime India Private Limited",
+    "registrarUrl": "https://in.mpms.mufg.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://www.icicisecurities.com/console/uploads/actual/NDR-INVIT-TRUST---OFFER-DOCUMENT_1796926291_81.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "33",
     "name": "Appl Containers",
     "symbol": "APPLCONTNR",
     "category": "Mainboard",
@@ -2453,7 +2617,7 @@
     "subscriptionRetail": 4.91,
     "subscriptionHNI": 11.86,
     "subscriptionQIB": 12.43,
-    "listingPrice": 0.0,
+    "listingPrice": 850.0,
     "listingGainPercent": 0.0,
     "registrarName": "Bigshare Services Private Limited",
     "registrarUrl": "https://www.bigshareonline.com/",
@@ -2464,275 +2628,7 @@
     "closeNotified": false
   },
   {
-    "id": "32",
-    "name": "Harit Industries",
-    "symbol": "HARITIND",
-    "category": "SME",
-    "status": "CLOSED",
-    "logoUrl": null,
-    "issueSizeCr": 70.0,
-    "issuePriceMin": 114.0,
-    "issuePriceMax": 120.0,
-    "lotSize": 1200,
-    "openDate": "2026-12-17",
-    "closeDate": "2026-12-21",
-    "allotmentDate": "2026-12-22",
-    "listingDate": "2026-12-24",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "16 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "17 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "18 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "21 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "22 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "23 Dec",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Indorient Financial Services Ltd.",
-      "Allwin Securities Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 119.1,
-        "pat": 7.3,
-        "netWorth": 27.0
-      },
-      {
-        "year": "FY25",
-        "revenue": 130.1,
-        "pat": 12.2,
-        "netWorth": 39.2
-      },
-      {
-        "year": "FY26",
-        "revenue": 65.8,
-        "pat": 6.7,
-        "netWorth": 70.4
-      }
-    ],
-    "subscriptionTotal": 4.44,
-    "subscriptionRetail": 0.7,
-    "subscriptionHNI": 13.07,
-    "subscriptionQIB": 61.44,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "BIGSHARE SERVICES PRIVATE LIMITED",
-    "registrarUrl": "https://www.bigshareonline.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://harit-pdfs.s3.us-east-1.amazonaws.com/pdf/1797101383087-rj837p.pdf",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "33",
-    "name": "Ujin Pharma",
-    "symbol": "UJINPHARMA",
-    "category": "Mainboard",
-    "status": "CLOSED",
-    "logoUrl": null,
-    "issueSizeCr": 293.0,
-    "issuePriceMin": 145.0,
-    "issuePriceMax": 153.0,
-    "lotSize": 90,
-    "openDate": "2026-12-17",
-    "closeDate": "2026-12-21",
-    "allotmentDate": "2026-12-22",
-    "listingDate": "2026-12-24",
-    "gmpAmount": 5.0,
-    "gmpPercent": 3.27,
-    "gmpHistory": [
-      {
-        "dateLabel": "17 Dec",
-        "amount": 5.0
-      },
-      {
-        "dateLabel": "18 Dec",
-        "amount": 5.0
-      },
-      {
-        "dateLabel": "19 Dec",
-        "amount": 5.0
-      },
-      {
-        "dateLabel": "21 Dec",
-        "amount": 5.0
-      },
-      {
-        "dateLabel": "22 Dec",
-        "amount": 5.0
-      },
-      {
-        "dateLabel": "23 Dec",
-        "amount": 5.0
-      },
-      {
-        "dateLabel": "24 Dec",
-        "amount": 5.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "SMC Capitals Ltd.",
-      "Marwadi Chandarana Intermediaries Brokers Pvt.Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 1497.3,
-        "pat": 16.0,
-        "netWorth": 108.6
-      },
-      {
-        "year": "FY25",
-        "revenue": 1636.1,
-        "pat": 14.3,
-        "netWorth": 132.3
-      },
-      {
-        "year": "FY26",
-        "revenue": 1188.1,
-        "pat": 27.1,
-        "netWorth": 204.6
-      }
-    ],
-    "subscriptionTotal": 9.5,
-    "subscriptionRetail": 4.15,
-    "subscriptionHNI": 16.35,
-    "subscriptionQIB": 14.38,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "KFin Technologies Limited",
-    "registrarUrl": "https://www.kfintech.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://www.smccapitals.com/uploads/compliancedocuments/7c299ef241434c41-uijnpharmarhp.pdf",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
     "id": "34",
-    "name": "Hotel Polo Towers",
-    "symbol": "HOTELPOLO",
-    "category": "Mainboard",
-    "status": "CLOSED",
-    "logoUrl": null,
-    "issueSizeCr": 418.0,
-    "issuePriceMin": 255.0,
-    "issuePriceMax": 268.0,
-    "lotSize": 55,
-    "openDate": "2026-12-17",
-    "closeDate": "2026-12-21",
-    "allotmentDate": "2026-12-22",
-    "listingDate": "2026-12-24",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "16 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "17 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "18 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "21 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "22 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "23 Dec",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Equirus Capital Ltd.",
-      "Motilal Oswal Investment Advisors Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 96.8,
-        "pat": 12.0,
-        "netWorth": 101.8
-      },
-      {
-        "year": "FY25",
-        "revenue": 123.6,
-        "pat": 22.1,
-        "netWorth": 112.1
-      },
-      {
-        "year": "FY26",
-        "revenue": 40.4,
-        "pat": 9.6,
-        "netWorth": 0.0
-      }
-    ],
-    "subscriptionTotal": 1.08,
-    "subscriptionRetail": 0.36,
-    "subscriptionHNI": 1.53,
-    "subscriptionQIB": 2.14,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "MUFG Intime India Private Limited",
-    "registrarUrl": "https://in.mpms.mufg.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://cdn1.simplotel.com/generic_uploads/production/BXjNO7Xz/hotel_polo_towers_limited_red_herring_prospectus.pdf",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "35",
     "name": "Carlsberg India",
     "symbol": "CARLINDIA",
     "category": "Mainboard",
@@ -2814,7 +2710,7 @@
     "subscriptionRetail": 7.84,
     "subscriptionHNI": 46.57,
     "subscriptionQIB": 178.0,
-    "listingPrice": 0.0,
+    "listingPrice": 509.0,
     "listingGainPercent": 0.0,
     "registrarName": "MUFG Intime India Private Limited ",
     "registrarUrl": "https://in.mpms.mufg.com/",
@@ -2825,7 +2721,275 @@
     "closeNotified": false
   },
   {
+    "id": "35",
+    "name": "Hotel Polo Towers",
+    "symbol": "HOTELPOLO",
+    "category": "Mainboard",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 418.0,
+    "issuePriceMin": 255.0,
+    "issuePriceMax": 268.0,
+    "lotSize": 55,
+    "openDate": "2026-12-17",
+    "closeDate": "2026-12-21",
+    "allotmentDate": "2026-12-22",
+    "listingDate": "2026-12-24",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "16 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "17 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "18 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "23 Dec",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "Equirus Capital Ltd.",
+      "Motilal Oswal Investment Advisors Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 96.8,
+        "pat": 12.0,
+        "netWorth": 101.8
+      },
+      {
+        "year": "FY25",
+        "revenue": 123.6,
+        "pat": 22.1,
+        "netWorth": 112.1
+      },
+      {
+        "year": "FY26",
+        "revenue": 40.4,
+        "pat": 9.6,
+        "netWorth": 0.0
+      }
+    ],
+    "subscriptionTotal": 1.08,
+    "subscriptionRetail": 0.36,
+    "subscriptionHNI": 1.53,
+    "subscriptionQIB": 2.14,
+    "listingPrice": 240.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "MUFG Intime India Private Limited",
+    "registrarUrl": "https://in.mpms.mufg.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://cdn1.simplotel.com/generic_uploads/production/BXjNO7Xz/hotel_polo_towers_limited_red_herring_prospectus.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
     "id": "36",
+    "name": "Ujin Pharma",
+    "symbol": "UJINPHARMA",
+    "category": "Mainboard",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 293.0,
+    "issuePriceMin": 145.0,
+    "issuePriceMax": 153.0,
+    "lotSize": 90,
+    "openDate": "2026-12-17",
+    "closeDate": "2026-12-21",
+    "allotmentDate": "2026-12-22",
+    "listingDate": "2026-12-24",
+    "gmpAmount": 5.0,
+    "gmpPercent": 3.27,
+    "gmpHistory": [
+      {
+        "dateLabel": "17 Dec",
+        "amount": 5.0
+      },
+      {
+        "dateLabel": "18 Dec",
+        "amount": 5.0
+      },
+      {
+        "dateLabel": "19 Dec",
+        "amount": 5.0
+      },
+      {
+        "dateLabel": "21 Dec",
+        "amount": 5.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 5.0
+      },
+      {
+        "dateLabel": "23 Dec",
+        "amount": 5.0
+      },
+      {
+        "dateLabel": "24 Dec",
+        "amount": 5.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "SMC Capitals Ltd.",
+      "Marwadi Chandarana Intermediaries Brokers Pvt.Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 1497.3,
+        "pat": 16.0,
+        "netWorth": 108.6
+      },
+      {
+        "year": "FY25",
+        "revenue": 1636.1,
+        "pat": 14.3,
+        "netWorth": 132.3
+      },
+      {
+        "year": "FY26",
+        "revenue": 1188.1,
+        "pat": 27.1,
+        "netWorth": 204.6
+      }
+    ],
+    "subscriptionTotal": 9.5,
+    "subscriptionRetail": 4.15,
+    "subscriptionHNI": 16.35,
+    "subscriptionQIB": 14.38,
+    "listingPrice": 166.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "KFin Technologies Limited",
+    "registrarUrl": "https://www.kfintech.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://www.smccapitals.com/uploads/compliancedocuments/7c299ef241434c41-uijnpharmarhp.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "37",
+    "name": "Harit Industries",
+    "symbol": "HARITIND",
+    "category": "SME",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 70.0,
+    "issuePriceMin": 114.0,
+    "issuePriceMax": 120.0,
+    "lotSize": 1200,
+    "openDate": "2026-12-17",
+    "closeDate": "2026-12-21",
+    "allotmentDate": "2026-12-22",
+    "listingDate": "2026-12-24",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "16 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "17 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "18 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "23 Dec",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "Indorient Financial Services Ltd.",
+      "Allwin Securities Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 119.1,
+        "pat": 7.3,
+        "netWorth": 27.0
+      },
+      {
+        "year": "FY25",
+        "revenue": 130.1,
+        "pat": 12.2,
+        "netWorth": 39.2
+      },
+      {
+        "year": "FY26",
+        "revenue": 65.8,
+        "pat": 6.7,
+        "netWorth": 70.4
+      }
+    ],
+    "subscriptionTotal": 4.44,
+    "subscriptionRetail": 0.7,
+    "subscriptionHNI": 13.07,
+    "subscriptionQIB": 61.44,
+    "listingPrice": 114.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "BIGSHARE SERVICES PRIVATE LIMITED",
+    "registrarUrl": "https://www.bigshareonline.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://harit-pdfs.s3.us-east-1.amazonaws.com/pdf/1797101383087-rj837p.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "38",
     "name": "Sillverton Industries",
     "symbol": "SILLVERTON",
     "category": "Mainboard",
@@ -2916,7 +3080,7 @@
     "closeNotified": false
   },
   {
-    "id": "37",
+    "id": "39",
     "name": "Svatantra Microfin",
     "symbol": "SVATANTRA",
     "category": "Mainboard",
@@ -3011,7 +3175,7 @@
     "closeNotified": false
   },
   {
-    "id": "38",
+    "id": "40",
     "name": "Dasra Healthcare",
     "symbol": "DASRA",
     "category": "SME",
@@ -3103,7 +3267,7 @@
     "closeNotified": false
   },
   {
-    "id": "39",
+    "id": "41",
     "name": "Meta Tech Ventures",
     "symbol": "METATECH",
     "category": "SME",
@@ -3195,7 +3359,7 @@
     "closeNotified": false
   },
   {
-    "id": "40",
+    "id": "42",
     "name": "Paptech Corp",
     "symbol": "PAPTECH",
     "category": "SME",
@@ -3287,7 +3451,7 @@
     "closeNotified": false
   },
   {
-    "id": "41",
+    "id": "43",
     "name": "Alps Digital Devices",
     "symbol": "ADD",
     "category": "SME",
@@ -3380,7 +3544,7 @@
     "closeNotified": false
   },
   {
-    "id": "42",
+    "id": "44",
     "name": "Oravel Stays (OYO)",
     "symbol": "PRISMOYO",
     "category": "Mainboard",
@@ -3450,7 +3614,7 @@
     "closeNotified": false
   },
   {
-    "id": "43",
+    "id": "45",
     "name": "Atomberg Technologies",
     "symbol": "ATOMBERG",
     "category": "Mainboard",
@@ -3543,7 +3707,7 @@
     "closeNotified": false
   },
   {
-    "id": "44",
+    "id": "46",
     "name": "Govindah Nutrition",
     "symbol": "GOVIN",
     "category": "SME",
@@ -3635,7 +3799,7 @@
     "closeNotified": false
   },
   {
-    "id": "45",
+    "id": "47",
     "name": "Lalbaba Engineering",
     "symbol": "LALBABA",
     "category": "Mainboard",
@@ -3728,7 +3892,7 @@
     "closeNotified": false
   },
   {
-    "id": "46",
+    "id": "48",
     "name": "Social Worth Technologies",
     "symbol": "FIBE",
     "category": "Mainboard",
@@ -3822,7 +3986,7 @@
     "closeNotified": false
   },
   {
-    "id": "47",
+    "id": "49",
     "name": "Veritas Finance",
     "symbol": "VERITASFIN",
     "category": "Mainboard",
@@ -3916,7 +4080,7 @@
     "closeNotified": false
   },
   {
-    "id": "48",
+    "id": "50",
     "name": "InCred Holdings",
     "symbol": "INCRDFIN",
     "category": "Mainboard",
@@ -4011,7 +4175,7 @@
     "closeNotified": false
   },
   {
-    "id": "49",
+    "id": "51",
     "name": "Sobo Films Holdings",
     "symbol": "SOBO",
     "category": "SME",
@@ -4097,7 +4261,7 @@
     "closeNotified": false
   },
   {
-    "id": "50",
+    "id": "52",
     "name": "Aditya Creative Ornaments",
     "symbol": "ACOL",
     "category": "SME",
@@ -4190,7 +4354,7 @@
     "closeNotified": false
   },
   {
-    "id": "51",
+    "id": "53",
     "name": "Mother Agri Food",
     "symbol": "MOTHERAGRI",
     "category": "SME",
@@ -4282,7 +4446,7 @@
     "closeNotified": false
   },
   {
-    "id": "52",
+    "id": "54",
     "name": "Milestone Gears",
     "symbol": "MILEGEARS",
     "category": "Mainboard",
@@ -4375,7 +4539,7 @@
     "closeNotified": false
   },
   {
-    "id": "53",
+    "id": "55",
     "name": "Mehta Hitech Industries",
     "symbol": "MEHTAHITEC",
     "category": "Mainboard",
@@ -4445,7 +4609,7 @@
     "closeNotified": false
   },
   {
-    "id": "54",
+    "id": "56",
     "name": "Shreyas Fabtech",
     "symbol": "SFABTECH",
     "category": "SME",
@@ -4537,7 +4701,7 @@
     "closeNotified": false
   },
   {
-    "id": "55",
+    "id": "57",
     "name": "Gujarat Victory Forging",
     "symbol": "GUJVICTORY",
     "category": "Mainboard",
@@ -4629,77 +4793,7 @@
     "closeNotified": false
   },
   {
-    "id": "56",
-    "name": "EBIXCASH",
-    "symbol": "EBIXCAS",
-    "category": "Mainboard",
-    "status": "UPCOMING",
-    "logoUrl": null,
-    "issueSizeCr": 0.0,
-    "issuePriceMin": 0.0,
-    "issuePriceMax": 0.0,
-    "lotSize": 0,
-    "openDate": "To Be Updated",
-    "closeDate": "To Be Updated",
-    "allotmentDate": "To Be Updated",
-    "listingDate": "To Be Updated",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "15 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "16 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "17 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "18 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "21 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "22 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "23 Dec",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [],
-    "anchorPortionCr": 0.0,
-    "financials": [],
-    "subscriptionTotal": 0.0,
-    "subscriptionRetail": 0.0,
-    "subscriptionHNI": 0.0,
-    "subscriptionQIB": 0.0,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "Link Intime India Private Limited",
-    "registrarUrl": "www.linkintime.co.in",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "",
-    "drhpPdfUrl": "https://www.sebi.gov.in/web/?file=https://www.sebi.gov.in/sebi_data/attachdocs/oct-2021/1633066313151.pdf#page=1&zoom=page-width,-16,379",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "57",
+    "id": "58",
     "name": "Yogiraj Powertech",
     "symbol": "YOGIRAJ",
     "category": "SME",
@@ -4792,7 +4886,7 @@
     "closeNotified": false
   },
   {
-    "id": "58",
+    "id": "59",
     "name": "Cloud Interiors",
     "symbol": "CLOUD",
     "category": "SME",
@@ -4880,100 +4974,6 @@
     "isAllotmentDone": false,
     "rhpPdfUrl": "https://cloudinteriors.in/Offer%20Documents/RHP_Cloud_01.12.2026.pdf",
     "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "59",
-    "name": "BoAt",
-    "symbol": "BOAT",
-    "category": "Mainboard",
-    "status": "UPCOMING",
-    "logoUrl": null,
-    "issueSizeCr": 0.0,
-    "issuePriceMin": 0.0,
-    "issuePriceMax": 0.0,
-    "lotSize": 0,
-    "openDate": "To Be Updated",
-    "closeDate": "To Be Updated",
-    "allotmentDate": "To Be Updated",
-    "listingDate": "To Be Updated",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "15 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "16 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "17 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "18 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "21 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "22 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "23 Dec",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "ICICI Securities Ltd.",
-      "Goldman Sachs (India) Securities Pvt.Ltd.",
-      "JM Financial Ltd.",
-      "Nomura Financial Advisory & Securities (India) Pvt.Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY23",
-        "revenue": 3403.2,
-        "pat": -129.4,
-        "netWorth": 454.6
-      },
-      {
-        "year": "FY24",
-        "revenue": 572.4,
-        "pat": -31.1,
-        "netWorth": 345.1
-      },
-      {
-        "year": "FY25",
-        "revenue": 638.4,
-        "pat": 21.4,
-        "netWorth": 452.8
-      }
-    ],
-    "subscriptionTotal": 0.0,
-    "subscriptionRetail": 0.0,
-    "subscriptionHNI": 0.0,
-    "subscriptionQIB": 0.0,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "Link Intime India Private Limited",
-    "registrarUrl": "https://www.linkintime.co.in",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "",
-    "drhpPdfUrl": "https://www.sebi.gov.in/web/?file=/sebi_data/attachdocs/jan-2022/1643353844101.PDF#page=2&zoom=page-width,-15,379",
     "openNotified": false,
     "closeNotified": false
   },
