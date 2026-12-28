@@ -4,7 +4,7 @@
     "name": "Conceptia Technologies",
     "symbol": "CONCEPTIA",
     "category": "SME",
-    "status": "UPCOMING",
+    "status": "OPEN",
     "logoUrl": null,
     "issueSizeCr": 21.0,
     "issuePriceMin": 77.0,
@@ -66,7 +66,7 @@
         "netWorth": 22.4
       }
     ],
-    "subscriptionTotal": 0.0,
+    "subscriptionTotal": 37.3,
     "subscriptionRetail": 0.0,
     "subscriptionHNI": 0.0,
     "subscriptionQIB": 0.0,
@@ -85,7 +85,7 @@
     "name": "Oswal Cables",
     "symbol": "OSWALCABLE",
     "category": "Mainboard",
-    "status": "UPCOMING",
+    "status": "OPEN",
     "logoUrl": null,
     "issueSizeCr": 435.0,
     "issuePriceMin": 100.0,
@@ -146,7 +146,7 @@
         "netWorth": 181.8
       }
     ],
-    "subscriptionTotal": 0.0,
+    "subscriptionTotal": 0.37,
     "subscriptionRetail": 0.0,
     "subscriptionHNI": 0.0,
     "subscriptionQIB": 0.0,
@@ -165,7 +165,7 @@
     "name": "Shriram Food Industry",
     "symbol": "SFIL",
     "category": "Mainboard",
-    "status": "UPCOMING",
+    "status": "OPEN",
     "logoUrl": null,
     "issueSizeCr": 150.0,
     "issuePriceMin": 52.0,
@@ -226,7 +226,7 @@
         "netWorth": 191.4
       }
     ],
-    "subscriptionTotal": 0.0,
+    "subscriptionTotal": 2.71,
     "subscriptionRetail": 0.0,
     "subscriptionHNI": 0.0,
     "subscriptionQIB": 0.0,
@@ -245,7 +245,7 @@
     "name": "Transline Technologies",
     "symbol": "TRANSLINE",
     "category": "Mainboard",
-    "status": "UPCOMING",
+    "status": "OPEN",
     "logoUrl": null,
     "issueSizeCr": 429.0,
     "issuePriceMin": 252.0,
@@ -306,7 +306,7 @@
         "netWorth": 249.1
       }
     ],
-    "subscriptionTotal": 0.0,
+    "subscriptionTotal": 1.55,
     "subscriptionRetail": 0.0,
     "subscriptionHNI": 0.0,
     "subscriptionQIB": 0.0,
@@ -1876,10 +1876,6 @@
     "gmpPercent": 0.0,
     "gmpHistory": [
       {
-        "dateLabel": "19 Dec",
-        "amount": 7.0
-      },
-      {
         "dateLabel": "21 Dec",
         "amount": 7.0
       },
@@ -1901,6 +1897,10 @@
       },
       {
         "dateLabel": "26 Dec",
+        "amount": 7.0
+      },
+      {
+        "dateLabel": "28 Dec",
         "amount": 7.0
       }
     ],
@@ -1948,76 +1948,6 @@
   },
   {
     "id": "25",
-    "name": "Wellness Forever Medicare",
-    "symbol": "WELLNES",
-    "category": "Mainboard",
-    "status": "UPCOMING",
-    "logoUrl": null,
-    "issueSizeCr": 0.0,
-    "issuePriceMin": 0.0,
-    "issuePriceMax": 0.0,
-    "lotSize": 0,
-    "openDate": "To Be Updated",
-    "closeDate": "To Be Updated",
-    "allotmentDate": "To Be Updated",
-    "listingDate": "To Be Updated",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "17 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "18 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "21 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "22 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "23 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "24 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "25 Dec",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [],
-    "anchorPortionCr": 0.0,
-    "financials": [],
-    "subscriptionTotal": 0.0,
-    "subscriptionRetail": 0.0,
-    "subscriptionHNI": 0.0,
-    "subscriptionQIB": 0.0,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "Link Intime India Private Limited",
-    "registrarUrl": "www.linkintime.co.in",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "",
-    "drhpPdfUrl": "https://www.sebi.gov.in/web/?file=https://www.sebi.gov.in/sebi_data/attachdocs/oct-2021/1633066313151.pdf#page=1&zoom=page-width,-16,379",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "26",
     "name": "Maharaja Polyfab",
     "symbol": "MAHARAJA",
     "category": "SME",
@@ -2105,7 +2035,7 @@
     "closeNotified": false
   },
   {
-    "id": "27",
+    "id": "26",
     "name": "Supreet Chemicals",
     "symbol": "SUPREET",
     "category": "Mainboard",
@@ -2192,7 +2122,7 @@
     "closeNotified": false
   },
   {
-    "id": "28",
+    "id": "27",
     "name": "Krishna Buildspace",
     "symbol": "KBUILD",
     "category": "Mainboard",
@@ -2279,7 +2209,7 @@
     "closeNotified": false
   },
   {
-    "id": "29",
+    "id": "28",
     "name": "Sagar Defence Engineering",
     "symbol": "SDE",
     "category": "Mainboard",
@@ -2369,7 +2299,7 @@
     "closeNotified": false
   },
   {
-    "id": "30",
+    "id": "29",
     "name": "Neptune Holidays",
     "symbol": "NEP",
     "category": "SME",
@@ -2458,7 +2388,7 @@
     "closeNotified": false
   },
   {
-    "id": "31",
+    "id": "30",
     "name": "Ecofuel Systems India",
     "symbol": "ECOFUEL",
     "category": "SME",
@@ -2546,6 +2476,76 @@
     "closeNotified": false
   },
   {
+    "id": "31",
+    "name": "NDR InvIT Trust",
+    "symbol": "NDRINVIT",
+    "category": "Mainboard",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 750.0,
+    "issuePriceMin": 144.0,
+    "issuePriceMax": 145.0,
+    "lotSize": 103,
+    "openDate": "2026-12-18",
+    "closeDate": "2026-12-22",
+    "allotmentDate": "2026-12-28",
+    "listingDate": "2026-12-31",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "17 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "18 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "23 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "24 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "25 Dec",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [],
+    "anchorPortionCr": 0.0,
+    "financials": [],
+    "subscriptionTotal": 0.55,
+    "subscriptionRetail": 0.0,
+    "subscriptionHNI": 0.81,
+    "subscriptionQIB": 1.69,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "MUFG Intime India Private Limited",
+    "registrarUrl": "https://in.mpms.mufg.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://www.icicisecurities.com/console/uploads/actual/NDR-INVIT-TRUST---OFFER-DOCUMENT_1796926291_81.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
     "id": "32",
     "name": "Anjali Labtech",
     "symbol": "ANJALILAB",
@@ -2563,10 +2563,6 @@
     "gmpAmount": 303.0,
     "gmpPercent": 56.22,
     "gmpHistory": [
-      {
-        "dateLabel": "19 Dec",
-        "amount": 303.0
-      },
       {
         "dateLabel": "21 Dec",
         "amount": 303.0
@@ -2589,6 +2585,10 @@
       },
       {
         "dateLabel": "26 Dec",
+        "amount": 303.0
+      },
+      {
+        "dateLabel": "28 Dec",
         "amount": 303.0
       }
     ],
@@ -2627,7 +2627,7 @@
     "subscriptionRetail": 26.53,
     "subscriptionHNI": 127.41,
     "subscriptionQIB": 238.53,
-    "listingPrice": 0.0,
+    "listingPrice": 807.4,
     "listingGainPercent": 0.0,
     "registrarName": "MUFG Intime India Private Limited",
     "registrarUrl": "https://in.mpms.mufg.com/",
@@ -2718,7 +2718,7 @@
     "subscriptionRetail": 10.62,
     "subscriptionHNI": 15.65,
     "subscriptionQIB": 4.93,
-    "listingPrice": 0.0,
+    "listingPrice": 80.0,
     "listingGainPercent": 0.0,
     "registrarName": "BIGSHARE SERVICES PRIVATE LIMITED",
     "registrarUrl": "https://www.bigshareonline.com/",
@@ -2730,76 +2730,6 @@
   },
   {
     "id": "34",
-    "name": "NDR InvIT Trust",
-    "symbol": "NDRINVIT",
-    "category": "Mainboard",
-    "status": "CLOSED",
-    "logoUrl": null,
-    "issueSizeCr": 750.0,
-    "issuePriceMin": 144.0,
-    "issuePriceMax": 145.0,
-    "lotSize": 103,
-    "openDate": "2026-12-18",
-    "closeDate": "2026-12-22",
-    "allotmentDate": "2026-12-28",
-    "listingDate": "2026-12-31",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "17 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "18 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "21 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "22 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "23 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "24 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "25 Dec",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [],
-    "anchorPortionCr": 0.0,
-    "financials": [],
-    "subscriptionTotal": 0.55,
-    "subscriptionRetail": 0.0,
-    "subscriptionHNI": 0.81,
-    "subscriptionQIB": 1.69,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "MUFG Intime India Private Limited",
-    "registrarUrl": "https://in.mpms.mufg.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://www.icicisecurities.com/console/uploads/actual/NDR-INVIT-TRUST---OFFER-DOCUMENT_1796926291_81.pdf",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "35",
     "name": "Appl Containers",
     "symbol": "APPLCONTNR",
     "category": "Mainboard",
@@ -2891,7 +2821,7 @@
     "closeNotified": false
   },
   {
-    "id": "36",
+    "id": "35",
     "name": "Carlsberg India",
     "symbol": "CARLINDIA",
     "category": "Mainboard",
@@ -2984,7 +2914,7 @@
     "closeNotified": false
   },
   {
-    "id": "37",
+    "id": "36",
     "name": "Hotel Polo Towers",
     "symbol": "HOTELPOLO",
     "category": "Mainboard",
@@ -3076,7 +3006,7 @@
     "closeNotified": false
   },
   {
-    "id": "38",
+    "id": "37",
     "name": "Ujin Pharma",
     "symbol": "UJINPHARMA",
     "category": "Mainboard",
@@ -3168,7 +3098,7 @@
     "closeNotified": false
   },
   {
-    "id": "39",
+    "id": "38",
     "name": "Harit Industries",
     "symbol": "HARITIND",
     "category": "SME",
@@ -3260,7 +3190,7 @@
     "closeNotified": false
   },
   {
-    "id": "40",
+    "id": "39",
     "name": "Sillverton Industries",
     "symbol": "SILLVERTON",
     "category": "Mainboard",
@@ -3351,7 +3281,7 @@
     "closeNotified": false
   },
   {
-    "id": "41",
+    "id": "40",
     "name": "Svatantra Microfin",
     "symbol": "SVATANTRA",
     "category": "Mainboard",
@@ -3446,7 +3376,7 @@
     "closeNotified": false
   },
   {
-    "id": "42",
+    "id": "41",
     "name": "Dasra Healthcare",
     "symbol": "DASRA",
     "category": "SME",
@@ -3538,7 +3468,7 @@
     "closeNotified": false
   },
   {
-    "id": "43",
+    "id": "42",
     "name": "Meta Tech Ventures",
     "symbol": "METATECH",
     "category": "SME",
@@ -3630,7 +3560,7 @@
     "closeNotified": false
   },
   {
-    "id": "44",
+    "id": "43",
     "name": "Paptech Corp",
     "symbol": "PAPTECH",
     "category": "SME",
@@ -3722,7 +3652,7 @@
     "closeNotified": false
   },
   {
-    "id": "45",
+    "id": "44",
     "name": "Alps Digital Devices",
     "symbol": "ADD",
     "category": "SME",
@@ -3815,7 +3745,7 @@
     "closeNotified": false
   },
   {
-    "id": "46",
+    "id": "45",
     "name": "Oravel Stays (OYO)",
     "symbol": "PRISMOYO",
     "category": "Mainboard",
@@ -3885,7 +3815,7 @@
     "closeNotified": false
   },
   {
-    "id": "47",
+    "id": "46",
     "name": "Atomberg Technologies",
     "symbol": "ATOMBERG",
     "category": "Mainboard",
@@ -3978,7 +3908,7 @@
     "closeNotified": false
   },
   {
-    "id": "48",
+    "id": "47",
     "name": "Govindah Nutrition",
     "symbol": "GOVIN",
     "category": "SME",
@@ -4070,7 +4000,7 @@
     "closeNotified": false
   },
   {
-    "id": "49",
+    "id": "48",
     "name": "Lalbaba Engineering",
     "symbol": "LALBABA",
     "category": "Mainboard",
@@ -4163,7 +4093,7 @@
     "closeNotified": false
   },
   {
-    "id": "50",
+    "id": "49",
     "name": "Social Worth Technologies",
     "symbol": "FIBE",
     "category": "Mainboard",
@@ -4257,7 +4187,7 @@
     "closeNotified": false
   },
   {
-    "id": "51",
+    "id": "50",
     "name": "Veritas Finance",
     "symbol": "VERITASFIN",
     "category": "Mainboard",
@@ -4351,7 +4281,7 @@
     "closeNotified": false
   },
   {
-    "id": "52",
+    "id": "51",
     "name": "InCred Holdings",
     "symbol": "INCRDFIN",
     "category": "Mainboard",
@@ -4442,6 +4372,76 @@
     "isAllotmentDone": false,
     "rhpPdfUrl": "https://www.incredholdings.com/doc/Investor%20Relation/Others/InCred%20Holdings%20Limited%20-%20Red%20Herring%20Prospectus.pdf",
     "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "52",
+    "name": "Wellness Forever Medicare",
+    "symbol": "WELLNES",
+    "category": "Mainboard",
+    "status": "UPCOMING",
+    "logoUrl": null,
+    "issueSizeCr": 0.0,
+    "issuePriceMin": 0.0,
+    "issuePriceMax": 0.0,
+    "lotSize": 0,
+    "openDate": "To Be Updated",
+    "closeDate": "To Be Updated",
+    "allotmentDate": "To Be Updated",
+    "listingDate": "To Be Updated",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "17 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "18 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "23 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "24 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "25 Dec",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [],
+    "anchorPortionCr": 0.0,
+    "financials": [],
+    "subscriptionTotal": 0.0,
+    "subscriptionRetail": 0.0,
+    "subscriptionHNI": 0.0,
+    "subscriptionQIB": 0.0,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "Link Intime India Private Limited",
+    "registrarUrl": "www.linkintime.co.in",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "",
+    "drhpPdfUrl": "https://www.sebi.gov.in/web/?file=https://www.sebi.gov.in/sebi_data/attachdocs/oct-2021/1633066313151.pdf#page=1&zoom=page-width,-16,379",
     "openNotified": false,
     "closeNotified": false
   },
