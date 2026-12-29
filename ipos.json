@@ -74,7 +74,7 @@
         "netWorth": 22.4
       }
     ],
-    "subscriptionTotal": 37.3,
+    "subscriptionTotal": 115.27,
     "subscriptionRetail": 50.42,
     "subscriptionHNI": 57.12,
     "subscriptionQIB": 0.01,
@@ -161,7 +161,7 @@
         "netWorth": 181.8
       }
     ],
-    "subscriptionTotal": 0.37,
+    "subscriptionTotal": 0.9,
     "subscriptionRetail": 0.55,
     "subscriptionHNI": 0.41,
     "subscriptionQIB": 0.04,
@@ -248,7 +248,7 @@
         "netWorth": 191.4
       }
     ],
-    "subscriptionTotal": 2.71,
+    "subscriptionTotal": 4.43,
     "subscriptionRetail": 0.44,
     "subscriptionHNI": 7.78,
     "subscriptionQIB": 15.27,
@@ -335,7 +335,7 @@
         "netWorth": 249.1
       }
     ],
-    "subscriptionTotal": 1.55,
+    "subscriptionTotal": 2.49,
     "subscriptionRetail": 0.6,
     "subscriptionHNI": 4.99,
     "subscriptionQIB": 0.66,
@@ -2353,6 +2353,76 @@
   },
   {
     "id": "29",
+    "name": "NDR InvIT Trust",
+    "symbol": "NDRINVIT",
+    "category": "Mainboard",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 750.0,
+    "issuePriceMin": 144.0,
+    "issuePriceMax": 145.0,
+    "lotSize": 103,
+    "openDate": "2026-12-18",
+    "closeDate": "2026-12-22",
+    "allotmentDate": "2026-12-28",
+    "listingDate": "2026-12-31",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "21 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "23 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "24 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "25 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "28 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "29 Dec",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [],
+    "anchorPortionCr": 0.0,
+    "financials": [],
+    "subscriptionTotal": 0.55,
+    "subscriptionRetail": 0.0,
+    "subscriptionHNI": 0.81,
+    "subscriptionQIB": 1.69,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "MUFG Intime India Private Limited",
+    "registrarUrl": "https://in.mpms.mufg.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://www.icicisecurities.com/console/uploads/actual/NDR-INVIT-TRUST---OFFER-DOCUMENT_1796926291_81.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "30",
     "name": "Neptune Holidays",
     "symbol": "NEP",
     "category": "SME",
@@ -2434,7 +2504,7 @@
     "subscriptionRetail": 0.24,
     "subscriptionHNI": 3.66,
     "subscriptionQIB": 2.46,
-    "listingPrice": 0.0,
+    "listingPrice": 72.0,
     "listingGainPercent": 0.0,
     "registrarName": "Bigshare Services Private Limited",
     "registrarUrl": "https://www.bigshareonline.com/",
@@ -2445,7 +2515,7 @@
     "closeNotified": false
   },
   {
-    "id": "30",
+    "id": "31",
     "name": "Ecofuel Systems India",
     "symbol": "ECOFUEL",
     "category": "SME",
@@ -2526,82 +2596,12 @@
     "subscriptionRetail": 4.46,
     "subscriptionHNI": 2.84,
     "subscriptionQIB": 4.35,
-    "listingPrice": 0.0,
+    "listingPrice": 90.0,
     "listingGainPercent": 0.0,
     "registrarName": "Skyline Financial Services Private Limited",
     "registrarUrl": "https://www.skylinerta.com/",
     "isAllotmentDone": false,
     "rhpPdfUrl": "https://assets.upstox.com/ipo/documents/rhp/ecofuel-systems-rhp.pdf",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "31",
-    "name": "NDR InvIT Trust",
-    "symbol": "NDRINVIT",
-    "category": "Mainboard",
-    "status": "CLOSED",
-    "logoUrl": null,
-    "issueSizeCr": 750.0,
-    "issuePriceMin": 144.0,
-    "issuePriceMax": 145.0,
-    "lotSize": 103,
-    "openDate": "2026-12-18",
-    "closeDate": "2026-12-22",
-    "allotmentDate": "2026-12-28",
-    "listingDate": "2026-12-31",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "21 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "22 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "23 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "24 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "25 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "28 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "29 Dec",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [],
-    "anchorPortionCr": 0.0,
-    "financials": [],
-    "subscriptionTotal": 0.55,
-    "subscriptionRetail": 0.0,
-    "subscriptionHNI": 0.81,
-    "subscriptionQIB": 1.69,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "MUFG Intime India Private Limited",
-    "registrarUrl": "https://in.mpms.mufg.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://www.icicisecurities.com/console/uploads/actual/NDR-INVIT-TRUST---OFFER-DOCUMENT_1796926291_81.pdf",
     "drhpPdfUrl": "",
     "openNotified": false,
     "closeNotified": false

@@ -49,13 +49,13 @@
     "gmp": 27.8,
     "last_updated": "29 Dec"
   },
-  "neptuneholidayslt": {
-    "name": "Neptune Holidays BSE SME LT",
+  "neptuneholidaysemailprotected0": {
+    "name": "Neptune Holidays BSE SME [email protected] (0%)",
     "gmp": 33.18,
     "last_updated": "29 Dec"
   },
-  "ecofuelsystemsindialt": {
-    "name": "Ecofuel Systems India NSE SME LT",
+  "ecofuelsystemsindiaemailprotected1667": {
+    "name": "Ecofuel Systems India NSE SME [email protected] (-16.67%)",
     "gmp": 64.83,
     "last_updated": "29 Dec"
   },
@@ -339,6 +339,11 @@
     "gmp": 0.0,
     "last_updated": "29 Dec"
   },
+  "ndrinvittrust": {
+    "name": "NDR InvIT Trust",
+    "gmp": 0.0,
+    "last_updated": "29 Dec"
+  },
   "neptuneholidays": {
     "name": "Neptune Holidays",
     "gmp": 0.0,
@@ -346,11 +351,6 @@
   },
   "ecofuelsystemsindia": {
     "name": "Ecofuel Systems India",
-    "gmp": 0.0,
-    "last_updated": "29 Dec"
-  },
-  "ndrinvittrust": {
-    "name": "NDR InvIT Trust",
     "gmp": 0.0,
     "last_updated": "29 Dec"
   },
