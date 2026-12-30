@@ -19,11 +19,6 @@
     "gmp": 150.43,
     "last_updated": "30 Dec"
   },
-  "ndrinvittrustinvitcallotted": {
-    "name": "NDR InvIT Trust InvIT IPO C Allotted",
-    "gmp": 750.0,
-    "last_updated": "30 Dec"
-  },
   "sobofilmsholdingscallotted": {
     "name": "Sobo Films Holdings BSE SME C Allotted",
     "gmp": 27.8,
@@ -62,6 +57,11 @@
   "anjalilabtechemailprotected498": {
     "name": "Anjali Labtech IPO [email protected] (49.8%)",
     "gmp": 1100.0,
+    "last_updated": "30 Dec"
+  },
+  "ndrinvittrustinvitlt": {
+    "name": "NDR InvIT Trust InvIT IPO LT",
+    "gmp": 750.0,
     "last_updated": "30 Dec"
   },
   "aparadvertisersemailprotected667": {
@@ -199,11 +199,6 @@
     "gmp": 43.03,
     "last_updated": "30 Dec"
   },
-  "conceptiatechnologies": {
-    "name": "Conceptia Technologies",
-    "gmp": 0.0,
-    "last_updated": "30 Dec"
-  },
   "oswalcables": {
     "name": "Oswal Cables",
     "gmp": 0.0,
@@ -317,6 +312,11 @@
   "navitechnologies": {
     "name": "Navi Technologies",
     "gmp": 7.0,
+    "last_updated": "30 Dec"
+  },
+  "conceptiatechnologies": {
+    "name": "Conceptia Technologies",
+    "gmp": 0.0,
     "last_updated": "30 Dec"
   },
   "ndrinvittrust": {
