@@ -78,7 +78,7 @@
         "netWorth": 22.4
       }
     ],
-    "subscriptionTotal": 194.98,
+    "subscriptionTotal": 517.49,
     "subscriptionRetail": 251.41,
     "subscriptionHNI": 323.9,
     "subscriptionQIB": 0.01,
@@ -169,7 +169,7 @@
         "netWorth": 181.8
       }
     ],
-    "subscriptionTotal": 1.36,
+    "subscriptionTotal": 2.71,
     "subscriptionRetail": 1.76,
     "subscriptionHNI": 1.83,
     "subscriptionQIB": 0.46,
@@ -260,7 +260,7 @@
         "netWorth": 191.4
       }
     ],
-    "subscriptionTotal": 5.72,
+    "subscriptionTotal": 8.46,
     "subscriptionRetail": 2.24,
     "subscriptionHNI": 13.85,
     "subscriptionQIB": 15.81,
@@ -351,7 +351,7 @@
         "netWorth": 249.1
       }
     ],
-    "subscriptionTotal": 3.3,
+    "subscriptionTotal": 6.23,
     "subscriptionRetail": 2.25,
     "subscriptionHNI": 9.13,
     "subscriptionQIB": 0.79,
@@ -2005,6 +2005,76 @@
   },
   {
     "id": "25",
+    "name": "NDR InvIT Trust",
+    "symbol": "NDRINVIT",
+    "category": "Mainboard",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 750.0,
+    "issuePriceMin": 144.0,
+    "issuePriceMax": 145.0,
+    "lotSize": 103,
+    "openDate": "2026-12-18",
+    "closeDate": "2026-12-22",
+    "allotmentDate": "2026-12-28",
+    "listingDate": "2026-12-31",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "23 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "24 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "25 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "28 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "29 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "30 Dec",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [],
+    "anchorPortionCr": 0.0,
+    "financials": [],
+    "subscriptionTotal": 0.55,
+    "subscriptionRetail": 0.0,
+    "subscriptionHNI": 0.81,
+    "subscriptionQIB": 1.69,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "MUFG Intime India Private Limited",
+    "registrarUrl": "https://in.mpms.mufg.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://www.icicisecurities.com/console/uploads/actual/NDR-INVIT-TRUST---OFFER-DOCUMENT_1796926291_81.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "26",
     "name": "Maharaja Polyfab",
     "symbol": "MAHARAJA",
     "category": "SME",
@@ -2085,7 +2155,7 @@
     "subscriptionRetail": 1.83,
     "subscriptionHNI": 0.8,
     "subscriptionQIB": 0.0,
-    "listingPrice": 0.0,
+    "listingPrice": 84.0,
     "listingGainPercent": 0.0,
     "registrarName": "Purva Sharegistry (India) Private Limited",
     "registrarUrl": "https://www.purvashare.com/",
@@ -2096,7 +2166,7 @@
     "closeNotified": false
   },
   {
-    "id": "26",
+    "id": "27",
     "name": "Supreet Chemicals",
     "symbol": "SUPREET",
     "category": "Mainboard",
@@ -2176,7 +2246,7 @@
     "subscriptionRetail": 20.07,
     "subscriptionHNI": 125.59,
     "subscriptionQIB": 29.01,
-    "listingPrice": 0.0,
+    "listingPrice": 153.0,
     "listingGainPercent": 0.0,
     "registrarName": "MUFG Intime India Private Limited",
     "registrarUrl": "https://in.mpms.mufg.com/",
@@ -2187,7 +2257,7 @@
     "closeNotified": false
   },
   {
-    "id": "27",
+    "id": "28",
     "name": "Krishna Buildspace",
     "symbol": "KBUILD",
     "category": "Mainboard",
@@ -2267,7 +2337,7 @@
     "subscriptionRetail": 7.65,
     "subscriptionHNI": 10.03,
     "subscriptionQIB": 1.9,
-    "listingPrice": 0.0,
+    "listingPrice": 138.99,
     "listingGainPercent": 0.0,
     "registrarName": "MUFG Intime India Private Limited ",
     "registrarUrl": "https://in.mpms.mufg.com/",
@@ -2278,7 +2348,7 @@
     "closeNotified": false
   },
   {
-    "id": "28",
+    "id": "29",
     "name": "Sagar Defence Engineering",
     "symbol": "SDE",
     "category": "Mainboard",
@@ -2361,82 +2431,12 @@
     "subscriptionRetail": 2.98,
     "subscriptionHNI": 1.82,
     "subscriptionQIB": 1.47,
-    "listingPrice": 0.0,
+    "listingPrice": 105.0,
     "listingGainPercent": 0.0,
     "registrarName": "MUFG Intime India Private Limited",
     "registrarUrl": "https://in.mpms.mufg.com/",
     "isAllotmentDone": false,
     "rhpPdfUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/sagar-defence-engineering-limite-rhp_106311.html",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "29",
-    "name": "NDR InvIT Trust",
-    "symbol": "NDRINVIT",
-    "category": "Mainboard",
-    "status": "CLOSED",
-    "logoUrl": null,
-    "issueSizeCr": 750.0,
-    "issuePriceMin": 144.0,
-    "issuePriceMax": 145.0,
-    "lotSize": 103,
-    "openDate": "2026-12-18",
-    "closeDate": "2026-12-22",
-    "allotmentDate": "2026-12-28",
-    "listingDate": "2026-12-31",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "22 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "23 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "24 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "25 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "28 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "29 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "30 Dec",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [],
-    "anchorPortionCr": 0.0,
-    "financials": [],
-    "subscriptionTotal": 0.55,
-    "subscriptionRetail": 0.0,
-    "subscriptionHNI": 0.81,
-    "subscriptionQIB": 1.69,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "MUFG Intime India Private Limited",
-    "registrarUrl": "https://in.mpms.mufg.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://www.icicisecurities.com/console/uploads/actual/NDR-INVIT-TRUST---OFFER-DOCUMENT_1796926291_81.pdf",
     "drhpPdfUrl": "",
     "openNotified": false,
     "closeNotified": false

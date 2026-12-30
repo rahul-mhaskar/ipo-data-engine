@@ -1,42 +1,22 @@
 {
-  "conceptiatechnologieso": {
-    "name": "Conceptia Technologies NSE SME O",
+  "conceptiatechnologiesct": {
+    "name": "Conceptia Technologies NSE SME CT",
     "gmp": 21.07,
     "last_updated": "30 Dec"
   },
-  "oswalcableso": {
-    "name": "Oswal Cables IPO O",
+  "oswalcablesct": {
+    "name": "Oswal Cables IPO CT",
     "gmp": 435.0,
     "last_updated": "30 Dec"
   },
-  "translinetechnologieso": {
-    "name": "Transline Technologies IPO O",
+  "translinetechnologiesct": {
+    "name": "Transline Technologies IPO CT",
     "gmp": 429.07,
     "last_updated": "30 Dec"
   },
-  "shriramfoodo": {
-    "name": "Shriram Food Industry IPO O",
+  "shriramfoodct": {
+    "name": "Shriram Food Industry IPO CT",
     "gmp": 150.43,
-    "last_updated": "30 Dec"
-  },
-  "supreetchemicalscallotted": {
-    "name": "Supreet Chemicals IPO C Allotted",
-    "gmp": 400.0,
-    "last_updated": "30 Dec"
-  },
-  "maharajapolyfabc": {
-    "name": "Maharaja Polyfab BSE SME C",
-    "gmp": 47.47,
-    "last_updated": "30 Dec"
-  },
-  "krishnabuildspacecallotted": {
-    "name": "Krishna Buildspace IPO C Allotted",
-    "gmp": 134.64,
-    "last_updated": "30 Dec"
-  },
-  "sagardefenceengineeringcallotted": {
-    "name": "Sagar Defence Engineering IPO C Allotted",
-    "gmp": 3409.5,
     "last_updated": "30 Dec"
   },
   "ndrinvittrustinvitcallotted": {
@@ -47,6 +27,26 @@
   "sobofilmsholdingscallotted": {
     "name": "Sobo Films Holdings BSE SME C Allotted",
     "gmp": 27.8,
+    "last_updated": "30 Dec"
+  },
+  "supreetchemicalsemailprotected775": {
+    "name": "Supreet Chemicals IPO [email protected] (7.75%)",
+    "gmp": 400.0,
+    "last_updated": "30 Dec"
+  },
+  "maharajapolyfabemailprotected0": {
+    "name": "Maharaja Polyfab BSE SME [email protected] (0%)",
+    "gmp": 47.47,
+    "last_updated": "30 Dec"
+  },
+  "krishnabuildspaceemailprotected22": {
+    "name": "Krishna Buildspace IPO [email protected] (2.2%)",
+    "gmp": 134.64,
+    "last_updated": "30 Dec"
+  },
+  "sagardefenceengineeringemailprotected714": {
+    "name": "Sagar Defence Engineering IPO [email protected] (7.14%)",
+    "gmp": 3409.5,
     "last_updated": "30 Dec"
   },
   "neptuneholidaysemailprotected0": {
@@ -319,6 +319,11 @@
     "gmp": 7.0,
     "last_updated": "30 Dec"
   },
+  "ndrinvittrust": {
+    "name": "NDR InvIT Trust",
+    "gmp": 0.0,
+    "last_updated": "30 Dec"
+  },
   "maharajapolyfab": {
     "name": "Maharaja Polyfab",
     "gmp": 0.0,
@@ -336,11 +341,6 @@
   },
   "sagardefenceengineering": {
     "name": "Sagar Defence Engineering",
-    "gmp": 0.0,
-    "last_updated": "30 Dec"
-  },
-  "ndrinvittrust": {
-    "name": "NDR InvIT Trust",
     "gmp": 0.0,
     "last_updated": "30 Dec"
   },
