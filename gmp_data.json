@@ -199,21 +199,6 @@
     "gmp": 43.03,
     "last_updated": "30 Dec"
   },
-  "oswalcables": {
-    "name": "Oswal Cables",
-    "gmp": 0.0,
-    "last_updated": "30 Dec"
-  },
-  "shriramfood": {
-    "name": "Shriram Food Industry",
-    "gmp": 0.0,
-    "last_updated": "30 Dec"
-  },
-  "translinetechnologies": {
-    "name": "Transline Technologies",
-    "gmp": 0.0,
-    "last_updated": "30 Dec"
-  },
   "utazzo": {
     "name": "Utazzo Services",
     "gmp": 0.0,
@@ -314,8 +299,23 @@
     "gmp": 7.0,
     "last_updated": "30 Dec"
   },
+  "translinetechnologies": {
+    "name": "Transline Technologies",
+    "gmp": 0.0,
+    "last_updated": "30 Dec"
+  },
   "conceptiatechnologies": {
     "name": "Conceptia Technologies",
+    "gmp": 0.0,
+    "last_updated": "30 Dec"
+  },
+  "shriramfood": {
+    "name": "Shriram Food Industry",
+    "gmp": 0.0,
+    "last_updated": "30 Dec"
+  },
+  "oswalcables": {
+    "name": "Oswal Cables",
     "gmp": 0.0,
     "last_updated": "30 Dec"
   },

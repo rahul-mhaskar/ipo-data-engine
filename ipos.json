@@ -1,279 +1,6 @@
 [
   {
     "id": "1",
-    "name": "Oswal Cables",
-    "symbol": "OSWALCABLE",
-    "category": "Mainboard",
-    "status": "OPEN",
-    "logoUrl": null,
-    "issueSizeCr": 435.0,
-    "issuePriceMin": 100.0,
-    "issuePriceMax": 106.0,
-    "lotSize": 141,
-    "openDate": "2026-12-28",
-    "closeDate": "2026-12-30",
-    "allotmentDate": "2026-12-31",
-    "listingDate": "2027-01-04",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "22 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "23 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "24 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "25 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "28 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "29 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "30 Dec",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Pantomath Capital Advisors Pvt.Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 504.5,
-        "pat": 26.7,
-        "netWorth": 79.0
-      },
-      {
-        "year": "FY25",
-        "revenue": 638.9,
-        "pat": 29.8,
-        "netWorth": 108.6
-      },
-      {
-        "year": "FY26",
-        "revenue": 657.1,
-        "pat": 44.2,
-        "netWorth": 181.8
-      }
-    ],
-    "subscriptionTotal": 5.76,
-    "subscriptionRetail": 1.76,
-    "subscriptionHNI": 1.83,
-    "subscriptionQIB": 0.46,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "MUFG Intime India Private Limited",
-    "registrarUrl": "https://in.mpms.mufg.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://oswalcables.com/wp-content/uploads/2026/12/RHP.pdf",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "2",
-    "name": "Shriram Food Industry",
-    "symbol": "SFIL",
-    "category": "Mainboard",
-    "status": "OPEN",
-    "logoUrl": null,
-    "issueSizeCr": 150.0,
-    "issuePriceMin": 52.0,
-    "issuePriceMax": 57.0,
-    "lotSize": 260,
-    "openDate": "2026-12-28",
-    "closeDate": "2026-12-30",
-    "allotmentDate": "2026-12-31",
-    "listingDate": "2027-01-04",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "22 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "23 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "24 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "25 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "28 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "29 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "30 Dec",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Choice Capital Advisors Pvt.Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 674.1,
-        "pat": 14.5,
-        "netWorth": 103.0
-      },
-      {
-        "year": "FY25",
-        "revenue": 1370.7,
-        "pat": 42.8,
-        "netWorth": 145.7
-      },
-      {
-        "year": "FY26",
-        "revenue": 508.2,
-        "pat": 13.8,
-        "netWorth": 191.4
-      }
-    ],
-    "subscriptionTotal": 12.28,
-    "subscriptionRetail": 2.24,
-    "subscriptionHNI": 13.85,
-    "subscriptionQIB": 15.81,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "MUFG Intime India Private Limited",
-    "registrarUrl": "https://in.mpms.mufg.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://cmsapi.choiceindia.com/assets/e30ec02b-13e8-4a8c-bba7-d97fffbbe6e9",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "3",
-    "name": "Transline Technologies",
-    "symbol": "TRANSLINE",
-    "category": "Mainboard",
-    "status": "OPEN",
-    "logoUrl": null,
-    "issueSizeCr": 429.0,
-    "issuePriceMin": 252.0,
-    "issuePriceMax": 265.0,
-    "lotSize": 56,
-    "openDate": "2026-12-28",
-    "closeDate": "2026-12-30",
-    "allotmentDate": "2026-12-31",
-    "listingDate": "2027-01-04",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "22 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "23 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "24 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "25 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "28 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "29 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "30 Dec",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [
-      "Motilal Oswal Investment Advisors Ltd."
-    ],
-    "anchorPortionCr": 0.0,
-    "financials": [
-      {
-        "year": "FY24",
-        "revenue": 226.3,
-        "pat": 35.5,
-        "netWorth": 83.7
-      },
-      {
-        "year": "FY25",
-        "revenue": 371.9,
-        "pat": 48.3,
-        "netWorth": 178.6
-      },
-      {
-        "year": "FY26",
-        "revenue": 489.8,
-        "pat": 70.3,
-        "netWorth": 249.1
-      }
-    ],
-    "subscriptionTotal": 11.97,
-    "subscriptionRetail": 2.25,
-    "subscriptionHNI": 9.13,
-    "subscriptionQIB": 0.79,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "Bigshare Services Private Limited",
-    "registrarUrl": "https://www.bigshareonline.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://translineindia.com/documents/ipo-documents/rhp.pdf",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "4",
     "name": "Utazzo Services",
     "symbol": "UTAZZO",
     "category": "SME",
@@ -361,7 +88,7 @@
     "closeNotified": false
   },
   {
-    "id": "5",
+    "id": "2",
     "name": "Parle Products",
     "symbol": "PARLEPR",
     "category": "Mainboard",
@@ -431,7 +158,7 @@
     "closeNotified": false
   },
   {
-    "id": "6",
+    "id": "3",
     "name": "Twinkle Papers",
     "symbol": "TWINKLE",
     "category": "SME",
@@ -524,7 +251,7 @@
     "closeNotified": false
   },
   {
-    "id": "7",
+    "id": "4",
     "name": "Sri Priyanka Geo Commex",
     "symbol": "SPGCL",
     "category": "SME",
@@ -616,7 +343,7 @@
     "closeNotified": false
   },
   {
-    "id": "8",
+    "id": "5",
     "name": "Flipkart",
     "symbol": "FLIPKAR",
     "category": "Mainboard",
@@ -686,7 +413,7 @@
     "closeNotified": false
   },
   {
-    "id": "9",
+    "id": "6",
     "name": "Prestige Hospitality Ventures",
     "symbol": "PRESTIG",
     "category": "Mainboard",
@@ -780,7 +507,7 @@
     "closeNotified": false
   },
   {
-    "id": "10",
+    "id": "7",
     "name": "Credila Financial Services",
     "symbol": "CREDILA",
     "category": "Mainboard",
@@ -875,7 +602,7 @@
     "closeNotified": false
   },
   {
-    "id": "11",
+    "id": "8",
     "name": "PhonePe",
     "symbol": "PHONEPE",
     "category": "Mainboard",
@@ -973,7 +700,7 @@
     "closeNotified": false
   },
   {
-    "id": "12",
+    "id": "9",
     "name": "Zepto",
     "symbol": "ZEPTO",
     "category": "Mainboard",
@@ -1070,7 +797,7 @@
     "closeNotified": false
   },
   {
-    "id": "13",
+    "id": "10",
     "name": "Solar91 Cleantech",
     "symbol": "SOLAR91",
     "category": "SME",
@@ -1140,7 +867,7 @@
     "closeNotified": false
   },
   {
-    "id": "14",
+    "id": "11",
     "name": "Hero FinCorp",
     "symbol": "HEROFIN",
     "category": "Mainboard",
@@ -1238,7 +965,7 @@
     "closeNotified": false
   },
   {
-    "id": "15",
+    "id": "12",
     "name": "Deltatech Gaming",
     "symbol": "DELTATE",
     "category": "Mainboard",
@@ -1308,7 +1035,7 @@
     "closeNotified": false
   },
   {
-    "id": "16",
+    "id": "13",
     "name": "Biba Fashions",
     "symbol": "BIBAFAS",
     "category": "Mainboard",
@@ -1378,7 +1105,7 @@
     "closeNotified": false
   },
   {
-    "id": "17",
+    "id": "14",
     "name": "Droom Technology",
     "symbol": "DROOMTE",
     "category": "Mainboard",
@@ -1448,7 +1175,7 @@
     "closeNotified": false
   },
   {
-    "id": "18",
+    "id": "15",
     "name": "Puranik Builders",
     "symbol": "PURANIK",
     "category": "Mainboard",
@@ -1518,7 +1245,7 @@
     "closeNotified": false
   },
   {
-    "id": "19",
+    "id": "16",
     "name": "Bharat FIH",
     "symbol": "BHARATF",
     "category": "Mainboard",
@@ -1588,7 +1315,7 @@
     "closeNotified": false
   },
   {
-    "id": "20",
+    "id": "17",
     "name": "FabIndia",
     "symbol": "FABINDI",
     "category": "Mainboard",
@@ -1658,7 +1385,7 @@
     "closeNotified": false
   },
   {
-    "id": "21",
+    "id": "18",
     "name": "EBIXCASH",
     "symbol": "EBIXCAS",
     "category": "Mainboard",
@@ -1728,7 +1455,7 @@
     "closeNotified": false
   },
   {
-    "id": "22",
+    "id": "19",
     "name": "BoAt",
     "symbol": "BOAT",
     "category": "Mainboard",
@@ -1822,7 +1549,7 @@
     "closeNotified": false
   },
   {
-    "id": "23",
+    "id": "20",
     "name": "Navi Technologies",
     "symbol": "NAVITEC",
     "category": "Mainboard",
@@ -1911,11 +1638,102 @@
     "closeNotified": false
   },
   {
-    "id": "24",
+    "id": "21",
+    "name": "Transline Technologies",
+    "symbol": "TRANSLINE",
+    "category": "Mainboard",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 429.0,
+    "issuePriceMin": 252.0,
+    "issuePriceMax": 265.0,
+    "lotSize": 56,
+    "openDate": "2026-12-28",
+    "closeDate": "2026-12-30",
+    "allotmentDate": "2026-12-31",
+    "listingDate": "2027-01-04",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "23 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "24 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "25 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "28 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "29 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "30 Dec",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "Motilal Oswal Investment Advisors Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 226.3,
+        "pat": 35.5,
+        "netWorth": 83.7
+      },
+      {
+        "year": "FY25",
+        "revenue": 371.9,
+        "pat": 48.3,
+        "netWorth": 178.6
+      },
+      {
+        "year": "FY26",
+        "revenue": 489.8,
+        "pat": 70.3,
+        "netWorth": 249.1
+      }
+    ],
+    "subscriptionTotal": 11.97,
+    "subscriptionRetail": 2.25,
+    "subscriptionHNI": 9.13,
+    "subscriptionQIB": 0.79,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "Bigshare Services Private Limited",
+    "registrarUrl": "https://www.bigshareonline.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://translineindia.com/documents/ipo-documents/rhp.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "22",
     "name": "Conceptia Technologies",
     "symbol": "CONCEPTIA",
     "category": "SME",
-    "status": "OPEN",
+    "status": "CLOSED",
     "logoUrl": null,
     "issueSizeCr": 21.0,
     "issuePriceMin": 77.0,
@@ -1999,6 +1817,188 @@
     "registrarUrl": "https://www.integratedregistry.in/",
     "isAllotmentDone": false,
     "rhpPdfUrl": "https://www.conceptia.in/wp-content/uploads/2026/12/Conceptia_RHP-19122026.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "23",
+    "name": "Shriram Food Industry",
+    "symbol": "SFIL",
+    "category": "Mainboard",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 150.0,
+    "issuePriceMin": 52.0,
+    "issuePriceMax": 57.0,
+    "lotSize": 260,
+    "openDate": "2026-12-28",
+    "closeDate": "2026-12-30",
+    "allotmentDate": "2026-12-31",
+    "listingDate": "2027-01-04",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "23 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "24 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "25 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "28 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "29 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "30 Dec",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "Choice Capital Advisors Pvt.Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 674.1,
+        "pat": 14.5,
+        "netWorth": 103.0
+      },
+      {
+        "year": "FY25",
+        "revenue": 1370.7,
+        "pat": 42.8,
+        "netWorth": 145.7
+      },
+      {
+        "year": "FY26",
+        "revenue": 508.2,
+        "pat": 13.8,
+        "netWorth": 191.4
+      }
+    ],
+    "subscriptionTotal": 12.28,
+    "subscriptionRetail": 2.24,
+    "subscriptionHNI": 13.85,
+    "subscriptionQIB": 15.81,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "MUFG Intime India Private Limited",
+    "registrarUrl": "https://in.mpms.mufg.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://cmsapi.choiceindia.com/assets/e30ec02b-13e8-4a8c-bba7-d97fffbbe6e9",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "24",
+    "name": "Oswal Cables",
+    "symbol": "OSWALCABLE",
+    "category": "Mainboard",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 435.0,
+    "issuePriceMin": 100.0,
+    "issuePriceMax": 106.0,
+    "lotSize": 141,
+    "openDate": "2026-12-28",
+    "closeDate": "2026-12-30",
+    "allotmentDate": "2026-12-31",
+    "listingDate": "2027-01-04",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "22 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "23 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "24 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "25 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "28 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "29 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "30 Dec",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [
+      "Pantomath Capital Advisors Pvt.Ltd."
+    ],
+    "anchorPortionCr": 0.0,
+    "financials": [
+      {
+        "year": "FY24",
+        "revenue": 504.5,
+        "pat": 26.7,
+        "netWorth": 79.0
+      },
+      {
+        "year": "FY25",
+        "revenue": 638.9,
+        "pat": 29.8,
+        "netWorth": 108.6
+      },
+      {
+        "year": "FY26",
+        "revenue": 657.1,
+        "pat": 44.2,
+        "netWorth": 181.8
+      }
+    ],
+    "subscriptionTotal": 5.76,
+    "subscriptionRetail": 1.76,
+    "subscriptionHNI": 1.83,
+    "subscriptionQIB": 0.46,
+    "listingPrice": 0.0,
+    "listingGainPercent": 0.0,
+    "registrarName": "MUFG Intime India Private Limited",
+    "registrarUrl": "https://in.mpms.mufg.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://oswalcables.com/wp-content/uploads/2026/12/RHP.pdf",
     "drhpPdfUrl": "",
     "openNotified": false,
     "closeNotified": false
