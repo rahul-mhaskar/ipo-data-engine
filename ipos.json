@@ -2009,76 +2009,6 @@
   },
   {
     "id": "25",
-    "name": "NDR InvIT Trust",
-    "symbol": "NDRINVIT",
-    "category": "Mainboard",
-    "status": "CLOSED",
-    "logoUrl": null,
-    "issueSizeCr": 750.0,
-    "issuePriceMin": 144.0,
-    "issuePriceMax": 145.0,
-    "lotSize": 103,
-    "openDate": "2026-12-18",
-    "closeDate": "2026-12-22",
-    "allotmentDate": "2026-12-28",
-    "listingDate": "2026-12-31",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [
-      {
-        "dateLabel": "23 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "24 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "25 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "28 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "29 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "30 Dec",
-        "amount": 0.0
-      },
-      {
-        "dateLabel": "31 Dec",
-        "amount": 0.0
-      }
-    ],
-    "issueStructure": {
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null
-    },
-    "leadManagers": [],
-    "anchorPortionCr": 0.0,
-    "financials": [],
-    "subscriptionTotal": 0.55,
-    "subscriptionRetail": 0.0,
-    "subscriptionHNI": 0.81,
-    "subscriptionQIB": 1.69,
-    "listingPrice": 0.0,
-    "listingGainPercent": 0.0,
-    "registrarName": "MUFG Intime India Private Limited",
-    "registrarUrl": "https://in.mpms.mufg.com/",
-    "isAllotmentDone": false,
-    "rhpPdfUrl": "https://www.icicisecurities.com/console/uploads/actual/NDR-INVIT-TRUST---OFFER-DOCUMENT_1796926291_81.pdf",
-    "drhpPdfUrl": "",
-    "openNotified": false,
-    "closeNotified": false
-  },
-  {
-    "id": "26",
     "name": "Maharaja Polyfab",
     "symbol": "MAHARAJA",
     "category": "SME",
@@ -2170,7 +2100,7 @@
     "closeNotified": false
   },
   {
-    "id": "27",
+    "id": "26",
     "name": "Supreet Chemicals",
     "symbol": "SUPREET",
     "category": "Mainboard",
@@ -2261,7 +2191,7 @@
     "closeNotified": false
   },
   {
-    "id": "28",
+    "id": "27",
     "name": "Krishna Buildspace",
     "symbol": "KBUILD",
     "category": "Mainboard",
@@ -2352,7 +2282,7 @@
     "closeNotified": false
   },
   {
-    "id": "29",
+    "id": "28",
     "name": "Sagar Defence Engineering",
     "symbol": "SDE",
     "category": "Mainboard",
@@ -2446,7 +2376,7 @@
     "closeNotified": false
   },
   {
-    "id": "30",
+    "id": "29",
     "name": "Neptune Holidays",
     "symbol": "NEP",
     "category": "SME",
@@ -2539,7 +2469,7 @@
     "closeNotified": false
   },
   {
-    "id": "31",
+    "id": "30",
     "name": "Ecofuel Systems India",
     "symbol": "ECOFUEL",
     "category": "SME",
@@ -2631,7 +2561,7 @@
     "closeNotified": false
   },
   {
-    "id": "32",
+    "id": "31",
     "name": "Anjali Labtech",
     "symbol": "ANJALILAB",
     "category": "Mainboard",
@@ -2723,7 +2653,7 @@
     "closeNotified": false
   },
   {
-    "id": "33",
+    "id": "32",
     "name": "Apar Advertisers",
     "symbol": "APARADVT",
     "category": "SME",
@@ -2809,6 +2739,76 @@
     "registrarUrl": "https://www.bigshareonline.com/",
     "isAllotmentDone": false,
     "rhpPdfUrl": "https://www.aparadvertisers.com/files/RHP-AAL-12122026.pdf",
+    "drhpPdfUrl": "",
+    "openNotified": false,
+    "closeNotified": false
+  },
+  {
+    "id": "33",
+    "name": "NDR InvIT Trust",
+    "symbol": "NDRINVIT",
+    "category": "Mainboard",
+    "status": "CLOSED",
+    "logoUrl": null,
+    "issueSizeCr": 750.0,
+    "issuePriceMin": 144.0,
+    "issuePriceMax": 145.0,
+    "lotSize": 103,
+    "openDate": "2026-12-18",
+    "closeDate": "2026-12-22",
+    "allotmentDate": "2026-12-28",
+    "listingDate": "2026-12-31",
+    "gmpAmount": 0.0,
+    "gmpPercent": 0.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "23 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "24 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "25 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "28 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "29 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "30 Dec",
+        "amount": 0.0
+      },
+      {
+        "dateLabel": "31 Dec",
+        "amount": 0.0
+      }
+    ],
+    "issueStructure": {
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null
+    },
+    "leadManagers": [],
+    "anchorPortionCr": 0.0,
+    "financials": [],
+    "subscriptionTotal": 0.55,
+    "subscriptionRetail": 0.0,
+    "subscriptionHNI": 0.81,
+    "subscriptionQIB": 1.69,
+    "listingPrice": 140.27,
+    "listingGainPercent": 0.0,
+    "registrarName": "MUFG Intime India Private Limited",
+    "registrarUrl": "https://in.mpms.mufg.com/",
+    "isAllotmentDone": false,
+    "rhpPdfUrl": "https://www.icicisecurities.com/console/uploads/actual/NDR-INVIT-TRUST---OFFER-DOCUMENT_1796926291_81.pdf",
     "drhpPdfUrl": "",
     "openNotified": false,
     "closeNotified": false
