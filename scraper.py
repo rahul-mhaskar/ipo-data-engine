@@ -2,6 +2,7 @@ import json
 import os
 import re
 import time
+import urllib.parse
 import requests
 from datetime import datetime, timezone, timedelta
 import firebase_admin
@@ -15,6 +16,11 @@ UPSTOX_TOKEN = os.getenv("UPSTOX_ACCESS_TOKEN", "").strip()
 
 # Indian Standard Time (UTC+05:30)
 IST = timezone(timedelta(hours=5, minutes=30))
+
+# Optional manual overrides ONLY if auto-lookup misses a company
+KNOWN_DOMAINS = {
+    "parlepr": "parleproducts.com",
+}
 
 SEBI_REGISTRARS = [
     ("kfin", "KFin Technologies", "https://ipostatus.kfintech.com/"),
@@ -101,8 +107,30 @@ def make_stable_id(name: str, symbol: str = "") -> str:
     return norm if norm else re.sub(r"[^a-z0-9]", "", name.lower())
 
 
-def resolve_logo_url(item: dict, prev: dict) -> str | None:
-    """Resolves logoUrl via cache -> Upstox logo field -> company domain favicon."""
+# ----------------- AUTOMATIC LOGO RESOLVER -----------------
+def auto_find_domain_and_logo(company_name: str) -> str | None:
+    """Automatically looks up company domain & logo via Clearbit Autocomplete (no API key needed)."""
+    if not company_name:
+        return None
+    query = urllib.parse.quote(company_name.strip())
+    url = f"https://autocomplete.clearbit.com/v1/companies/suggest?query={query}"
+    try:
+        res = requests.get(url, timeout=5)
+        if res.status_code == 200:
+            data = res.json()
+            if data and isinstance(data, list):
+                first = data[0]
+                if first.get("logo"):
+                    return first["logo"]
+                if first.get("domain"):
+                    return f"https://www.google.com/s2/favicons?domain={first['domain']}&sz=128"
+    except Exception:
+        pass
+    return None
+
+
+def resolve_logo_url(item: dict, prev: dict, stable_id: str, company_name: str) -> str | None:
+    """Resolves logoUrl via: cache -> Upstox field -> website -> KNOWN_DOMAINS -> auto lookup."""
     existing = prev.get("logoUrl")
     if existing and isinstance(existing, str) and existing.startswith("http"):
         return existing
@@ -112,13 +140,14 @@ def resolve_logo_url(item: dict, prev: dict) -> str | None:
         if val and isinstance(val, str) and val.startswith("http"):
             return val
 
-    website = item.get("website") or prev.get("website") or ""
+    website = item.get("website") or prev.get("website") or KNOWN_DOMAINS.get(stable_id, "")
     if website and isinstance(website, str):
         domain = re.sub(r"^https?://(www\.)?", "", website.strip()).split("/")[0].strip()
         if domain and "." in domain:
             return f"https://www.google.com/s2/favicons?domain={domain}&sz=128"
 
-    return None
+    # Automatic fallback lookup by company name
+    return auto_find_domain_and_logo(company_name)
 
 
 def calculate_demand_rating(sub_total: float, status: str) -> int:
@@ -429,7 +458,7 @@ def run_pipeline():
                 "symbol": symbol,
                 "category": "SME" if str(item.get("issue_type", "")).lower() == "sme" else prev.get("category", "Mainboard"),
                 "status": status,
-                "logoUrl": resolve_logo_url(item, prev),
+                "logoUrl": resolve_logo_url(item, prev, stable_id, clean_name),
                 "issueSizeCr": float(item.get("issue_size_cr") or prev.get("issueSizeCr", 0.0)),
                 "issuePriceMin": price_min,
                 "issuePriceMax": price_max,
@@ -469,8 +498,10 @@ def run_pipeline():
         for old in last_known_good:
             old_k = clean_company_name(old.get("name", ""))
             if old_k and old_k not in seen_keys:
-                old["id"] = make_stable_id(old.get("name", ""), old.get("symbol", ""))
-                old["logoUrl"] = resolve_logo_url(old, old)
+                old_name = old.get("name", "")
+                old_id = make_stable_id(old_name, old.get("symbol", ""))
+                old["id"] = old_id
+                old["logoUrl"] = resolve_logo_url(old, old, old_id, old_name)
                 old["gmpAmount"] = 0.0
                 old["gmpPercent"] = 0.0
                 old["gmpHistory"] = []
@@ -482,8 +513,10 @@ def run_pipeline():
     else:
         print(f"    Tier 1 Notice: {status_msg}. Preserving existing ipos.json with refreshed statuses/ratings.", flush=True)
         for old in last_known_good:
-            old["id"] = make_stable_id(old.get("name", ""), old.get("symbol", ""))
-            old["logoUrl"] = resolve_logo_url(old, old)
+            old_name = old.get("name", "")
+            old_id = make_stable_id(old_name, old.get("symbol", ""))
+            old["id"] = old_id
+            old["logoUrl"] = resolve_logo_url(old, old, old_id, old_name)
             old["status"] = determine_status(
                 old.get("openDate"),
                 old.get("closeDate"),
