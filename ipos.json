@@ -16,7 +16,12 @@
     "listingDate": "2027-01-04",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -80,7 +85,12 @@
     "listingDate": "To Be Updated",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -122,7 +132,12 @@
     "listingDate": "To Be Updated",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -187,7 +202,12 @@
     "listingDate": "To Be Updated",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -251,7 +271,12 @@
     "listingDate": "To Be Updated",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -293,7 +318,12 @@
     "listingDate": "To Be Updated",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -359,7 +389,12 @@
     "listingDate": "To Be Updated",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -426,7 +461,12 @@
     "listingDate": "To Be Updated",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -496,7 +536,12 @@
     "listingDate": "To Be Updated",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -565,7 +610,12 @@
     "listingDate": "To Be Updated",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -607,7 +657,12 @@
     "listingDate": "To Be Updated",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -677,7 +732,12 @@
     "listingDate": "To Be Updated",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -719,7 +779,12 @@
     "listingDate": "To Be Updated",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -761,7 +826,12 @@
     "listingDate": "To Be Updated",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -803,7 +873,12 @@
     "listingDate": "To Be Updated",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -845,7 +920,12 @@
     "listingDate": "To Be Updated",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -887,7 +967,12 @@
     "listingDate": "To Be Updated",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -929,7 +1014,12 @@
     "listingDate": "To Be Updated",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -971,7 +1061,12 @@
     "listingDate": "To Be Updated",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -1035,9 +1130,14 @@
     "closeDate": "To Be Updated",
     "allotmentDate": "To Be Updated",
     "listingDate": "To Be Updated",
-    "gmpAmount": 0.0,
+    "gmpAmount": 7.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 7.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -1098,7 +1198,12 @@
     "listingDate": "2027-01-04",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 3,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -1130,7 +1235,7 @@
         "netWorth": 249.1
       }
     ],
-    "subscriptionTotal": 11.97,
+    "subscriptionTotal": 12.23,
     "subscriptionRetail": 7.85,
     "subscriptionHNI": 36.42,
     "subscriptionQIB": 1.64,
@@ -1161,7 +1266,12 @@
     "listingDate": "2027-01-04",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 5,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -1195,7 +1305,7 @@
         "netWorth": 22.4
       }
     ],
-    "subscriptionTotal": 1033.05,
+    "subscriptionTotal": 1037.573,
     "subscriptionRetail": 1077.1,
     "subscriptionHNI": 1996.78,
     "subscriptionQIB": 239.27,
@@ -1226,7 +1336,12 @@
     "listingDate": "2027-01-04",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 3,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -1258,7 +1373,7 @@
         "netWorth": 191.4
       }
     ],
-    "subscriptionTotal": 12.28,
+    "subscriptionTotal": 12.533,
     "subscriptionRetail": 7.36,
     "subscriptionHNI": 24.68,
     "subscriptionQIB": 23.03,
@@ -1289,7 +1404,12 @@
     "listingDate": "2027-01-04",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 3,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -1321,7 +1441,7 @@
         "netWorth": 181.8
       }
     ],
-    "subscriptionTotal": 5.76,
+    "subscriptionTotal": 6.093,
     "subscriptionRetail": 5.09,
     "subscriptionHNI": 14.59,
     "subscriptionQIB": 1.46,
@@ -1352,7 +1472,12 @@
     "listingDate": "2026-12-30",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -1385,7 +1510,7 @@
         "netWorth": 27.7
       }
     ],
-    "subscriptionTotal": 1.41,
+    "subscriptionTotal": 1.3224,
     "subscriptionRetail": 1.83,
     "subscriptionHNI": 0.8,
     "subscriptionQIB": 0.0,
@@ -1416,7 +1541,12 @@
     "listingDate": "2026-12-30",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -1448,7 +1578,7 @@
         "netWorth": 319.4
       }
     ],
-    "subscriptionTotal": 41.85,
+    "subscriptionTotal": 45.2424,
     "subscriptionRetail": 20.07,
     "subscriptionHNI": 125.59,
     "subscriptionQIB": 29.01,
@@ -1479,7 +1609,12 @@
     "listingDate": "2026-12-30",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -1511,7 +1646,7 @@
         "netWorth": 95.4
       }
     ],
-    "subscriptionTotal": 6.23,
+    "subscriptionTotal": 6.5224,
     "subscriptionRetail": 7.65,
     "subscriptionHNI": 10.03,
     "subscriptionQIB": 1.9,
@@ -1542,7 +1677,12 @@
     "listingDate": "2026-12-30",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -1577,7 +1717,7 @@
         "netWorth": 651.8
       }
     ],
-    "subscriptionTotal": 1.71,
+    "subscriptionTotal": 1.8424,
     "subscriptionRetail": 2.98,
     "subscriptionHNI": 1.82,
     "subscriptionQIB": 1.47,
@@ -1608,7 +1748,12 @@
     "listingDate": "2026-12-29",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -1642,7 +1787,7 @@
         "netWorth": 33.8
       }
     ],
-    "subscriptionTotal": 1.2,
+    "subscriptionTotal": 1.1223,
     "subscriptionRetail": 0.24,
     "subscriptionHNI": 3.66,
     "subscriptionQIB": 2.46,
@@ -1673,7 +1818,12 @@
     "listingDate": "2026-12-29",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -1706,7 +1856,7 @@
         "netWorth": 91.1
       }
     ],
-    "subscriptionTotal": 3.88,
+    "subscriptionTotal": 3.8923,
     "subscriptionRetail": 4.46,
     "subscriptionHNI": 2.84,
     "subscriptionQIB": 4.35,
@@ -1735,9 +1885,14 @@
     "closeDate": "2026-12-22",
     "allotmentDate": "2026-12-23",
     "listingDate": "2026-12-28",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 303.0,
+    "gmpPercent": 56.22,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 303.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -1770,7 +1925,7 @@
         "netWorth": 596.5
       }
     ],
-    "subscriptionTotal": 102.94,
+    "subscriptionTotal": 108.7222,
     "subscriptionRetail": 26.53,
     "subscriptionHNI": 127.41,
     "subscriptionQIB": 238.53,
@@ -1801,7 +1956,12 @@
     "listingDate": "2026-12-28",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -1833,7 +1993,7 @@
         "netWorth": 18.7
       }
     ],
-    "subscriptionTotal": 9.97,
+    "subscriptionTotal": 10.0822,
     "subscriptionRetail": 10.62,
     "subscriptionHNI": 15.65,
     "subscriptionQIB": 4.93,
@@ -1864,7 +2024,12 @@
     "listingDate": "2026-12-31",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -1875,7 +2040,7 @@
     "leadManagers": [],
     "anchorPortionCr": 0.0,
     "financials": [],
-    "subscriptionTotal": 0.55,
+    "subscriptionTotal": 0.0122,
     "subscriptionRetail": 0.0,
     "subscriptionHNI": 0.81,
     "subscriptionQIB": 1.69,
@@ -1904,9 +2069,14 @@
     "closeDate": "2026-12-21",
     "allotmentDate": "2026-12-22",
     "listingDate": "2026-12-24",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 26.0,
+    "gmpPercent": 3.17,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 26.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -1939,7 +2109,7 @@
         "netWorth": 96.7
       }
     ],
-    "subscriptionTotal": 8.46,
+    "subscriptionTotal": 8.5521,
     "subscriptionRetail": 4.91,
     "subscriptionHNI": 11.86,
     "subscriptionQIB": 12.43,
@@ -1968,9 +2138,14 @@
     "closeDate": "2026-12-21",
     "allotmentDate": "2026-12-22",
     "listingDate": "2026-12-24",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 90.0,
+    "gmpPercent": 21.18,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 90.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -2004,7 +2179,7 @@
         "netWorth": 2458.7
       }
     ],
-    "subscriptionTotal": 43.48,
+    "subscriptionTotal": 64.7521,
     "subscriptionRetail": 7.84,
     "subscriptionHNI": 46.57,
     "subscriptionQIB": 178.0,
@@ -2035,7 +2210,12 @@
     "listingDate": "2026-12-24",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -2068,7 +2248,7 @@
         "netWorth": 0.0
       }
     ],
-    "subscriptionTotal": 1.08,
+    "subscriptionTotal": 1.1221,
     "subscriptionRetail": 0.36,
     "subscriptionHNI": 1.53,
     "subscriptionQIB": 2.14,
@@ -2097,9 +2277,14 @@
     "closeDate": "2026-12-21",
     "allotmentDate": "2026-12-22",
     "listingDate": "2026-12-24",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 5.0,
+    "gmpPercent": 3.27,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 5.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -2132,7 +2317,7 @@
         "netWorth": 204.6
       }
     ],
-    "subscriptionTotal": 9.5,
+    "subscriptionTotal": 9.6921,
     "subscriptionRetail": 4.15,
     "subscriptionHNI": 16.35,
     "subscriptionQIB": 14.38,
@@ -2163,7 +2348,12 @@
     "listingDate": "2026-12-24",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -2196,7 +2386,7 @@
         "netWorth": 70.4
       }
     ],
-    "subscriptionTotal": 4.44,
+    "subscriptionTotal": 4.3921,
     "subscriptionRetail": 0.7,
     "subscriptionHNI": 13.07,
     "subscriptionQIB": 61.44,
@@ -2225,9 +2415,14 @@
     "closeDate": "2026-12-18",
     "allotmentDate": "2026-12-21",
     "listingDate": "2026-12-23",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 6.0,
+    "gmpPercent": 8.33,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 6.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -2259,7 +2454,7 @@
         "netWorth": 612.6
       }
     ],
-    "subscriptionTotal": 7.32,
+    "subscriptionTotal": 7.6618,
     "subscriptionRetail": 6.3,
     "subscriptionHNI": 16.75,
     "subscriptionQIB": 3.23,
@@ -2288,9 +2483,14 @@
     "closeDate": "2026-12-18",
     "allotmentDate": "2026-12-21",
     "listingDate": "2026-12-23",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 1.0,
+    "gmpPercent": 0.91,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 1.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -2326,7 +2526,7 @@
         "netWorth": 3021.7
       }
     ],
-    "subscriptionTotal": 2.25,
+    "subscriptionTotal": 2.4518,
     "subscriptionRetail": 1.14,
     "subscriptionHNI": 1.68,
     "subscriptionQIB": 5.36,
@@ -2355,9 +2555,14 @@
     "closeDate": "2026-12-17",
     "allotmentDate": "2026-12-18",
     "listingDate": "2026-12-22",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 25.0,
+    "gmpPercent": 12.89,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 25.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -2390,7 +2595,7 @@
         "netWorth": 44.1
       }
     ],
-    "subscriptionTotal": 2.15,
+    "subscriptionTotal": 2.1217,
     "subscriptionRetail": 2.1,
     "subscriptionHNI": 2.13,
     "subscriptionQIB": 3.76,
@@ -2419,9 +2624,14 @@
     "closeDate": "2026-12-17",
     "allotmentDate": "2026-12-18",
     "listingDate": "2026-12-22",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 8.0,
+    "gmpPercent": 10.39,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 8.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -2454,7 +2664,7 @@
         "netWorth": 12.2
       }
     ],
-    "subscriptionTotal": 63.45,
+    "subscriptionTotal": 64.5217,
     "subscriptionRetail": 70.44,
     "subscriptionHNI": 58.6,
     "subscriptionQIB": 0.0,
@@ -2485,7 +2695,12 @@
     "listingDate": "2026-12-22",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -2518,7 +2733,7 @@
         "netWorth": 17.4
       }
     ],
-    "subscriptionTotal": 1.18,
+    "subscriptionTotal": 1.1417,
     "subscriptionRetail": 0.33,
     "subscriptionHNI": 1.97,
     "subscriptionQIB": 1.06,
@@ -2549,7 +2764,12 @@
     "listingDate": "2026-12-22",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "demandRating": 0,
     "issueStructure": {
       "freshIssueCr": 0.0,
@@ -2583,7 +2803,7 @@
         "netWorth": 54.8
       }
     ],
-    "subscriptionTotal": 21.56,
+    "subscriptionTotal": 21.9217,
     "subscriptionRetail": 15.15,
     "subscriptionHNI": 33.96,
     "subscriptionQIB": 24.72,
@@ -2614,7 +2834,12 @@
     "listingDate": "2026-12-18",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 0.0,
       "ofsCr": 0.0,
@@ -2654,9 +2879,14 @@
     "closeDate": "2026-12-15",
     "allotmentDate": "2026-12-16",
     "listingDate": "2026-12-18",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 49.0,
+    "gmpPercent": 38.58,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 49.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 0.0,
       "ofsCr": 0.0,
@@ -2719,9 +2949,14 @@
     "closeDate": "2026-12-15",
     "allotmentDate": "2026-12-16",
     "listingDate": "2026-12-18",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 1.0,
+    "gmpPercent": 0.56,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 1.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 0.0,
       "ofsCr": 0.0,
@@ -2783,9 +3018,14 @@
     "closeDate": "2026-12-14",
     "allotmentDate": "2026-12-15",
     "listingDate": "2026-12-17",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 114.0,
+    "gmpPercent": 27.01,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 114.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 0.0,
       "ofsCr": 0.0,
@@ -2848,9 +3088,14 @@
     "closeDate": "2026-12-14",
     "allotmentDate": "2026-12-15",
     "listingDate": "2026-12-17",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 3.0,
+    "gmpPercent": 1.68,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 3.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 0.0,
       "ofsCr": 0.0,
@@ -2916,7 +3161,12 @@
     "listingDate": "2026-12-16",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 0.0,
       "ofsCr": 0.0,
@@ -3049,7 +3299,12 @@
     "listingDate": "To Be Updated",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 0.0,
       "ofsCr": 0.0,
@@ -3147,9 +3402,14 @@
     "closeDate": "2026-12-11",
     "allotmentDate": "2026-12-14",
     "listingDate": "2026-12-16",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 0.5,
+    "gmpPercent": 0.47,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.5
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 0.0,
       "ofsCr": 0.0,
@@ -3214,7 +3474,12 @@
     "listingDate": "2026-12-15",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 25.24,
       "ofsCr": 0.0,
@@ -3276,9 +3541,14 @@
     "closeDate": "2026-12-10",
     "allotmentDate": "2026-12-11",
     "listingDate": "2026-12-15",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 6.0,
+    "gmpPercent": 2.7,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 6.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 800.0,
       "ofsCr": 175.0,
@@ -3341,9 +3611,14 @@
     "closeDate": "2026-12-10",
     "allotmentDate": "2026-12-11",
     "listingDate": "2026-12-15",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 26.0,
+    "gmpPercent": 10.83,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 26.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 0.0,
       "ofsCr": 0.0,
@@ -3383,9 +3658,14 @@
     "closeDate": "2026-12-09",
     "allotmentDate": "2026-12-10",
     "listingDate": "2026-12-14",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 3.0,
+    "gmpPercent": 4.29,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 3.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 38.37,
       "ofsCr": 0.0,
@@ -3447,9 +3727,14 @@
     "closeDate": "2026-12-09",
     "allotmentDate": "2026-12-10",
     "listingDate": "2026-12-14",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 0.5,
+    "gmpPercent": 0.33,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.5
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 98.8,
       "ofsCr": 182.4,
@@ -3511,9 +3796,14 @@
     "closeDate": "2026-12-09",
     "allotmentDate": "2026-12-10",
     "listingDate": "2026-12-14",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 1.0,
+    "gmpPercent": 1.23,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 1.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 50.03,
       "ofsCr": 0.0,
@@ -3578,7 +3868,12 @@
     "listingDate": "2026-12-14",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 34.28,
       "ofsCr": 6.6,
@@ -3640,9 +3935,14 @@
     "closeDate": "2026-12-08",
     "allotmentDate": "2026-12-09",
     "listingDate": "2026-12-11",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 12.0,
+    "gmpPercent": 2.54,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 12.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 600.0,
       "ofsCr": 512.6,
@@ -3708,7 +4008,12 @@
     "listingDate": "2026-12-11",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 200.0,
       "ofsCr": 462.65,
@@ -3771,9 +4076,14 @@
     "closeDate": "2026-12-08",
     "allotmentDate": "2026-12-09",
     "listingDate": "2026-12-11",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 14.0,
+    "gmpPercent": 2.18,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 14.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 550.0,
       "ofsCr": 0.0,
@@ -3837,7 +4147,12 @@
     "listingDate": "2026-12-11",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 0.0,
       "ofsCr": 0.0,
@@ -3890,9 +4205,14 @@
     "closeDate": "2026-12-07",
     "allotmentDate": "2026-12-08",
     "listingDate": "2026-12-10",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 213.0,
+    "gmpPercent": 32.42,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 213.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 0.0,
       "ofsCr": 2830.79,
@@ -3955,9 +4275,14 @@
     "closeDate": "2026-12-07",
     "allotmentDate": "2026-12-08",
     "listingDate": "2026-12-10",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 2.5,
+    "gmpPercent": 2.78,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 2.5
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 0.0,
       "ofsCr": 0.0,
@@ -4016,9 +4341,14 @@
     "closeDate": "2026-12-04",
     "allotmentDate": "2026-12-07",
     "listingDate": "2026-12-09",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 12.75,
+    "gmpPercent": 19.62,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 12.75
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 0.0,
       "ofsCr": 0.0,
@@ -4077,9 +4407,14 @@
     "closeDate": "2026-12-04",
     "allotmentDate": "2026-12-07",
     "listingDate": "2026-12-09",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 1.3,
+    "gmpPercent": 1.17,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 1.3
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 450.05,
       "ofsCr": 181.66,
@@ -4141,9 +4476,14 @@
     "closeDate": "2026-12-03",
     "allotmentDate": "2026-12-04",
     "listingDate": "2026-12-08",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 13.0,
+    "gmpPercent": 7.56,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 13.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 99.1,
       "ofsCr": 26.06,
@@ -4206,7 +4546,12 @@
     "listingDate": "2026-12-08",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 46.79,
       "ofsCr": 4.5,
@@ -4270,7 +4615,12 @@
     "listingDate": "2026-12-04",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 0.0,
       "ofsCr": 0.0,
@@ -4371,9 +4721,14 @@
     "closeDate": "2026-11-27",
     "allotmentDate": "2026-11-30",
     "listingDate": "2026-12-02",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 1.0,
+    "gmpPercent": 0.7,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 1.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 88.98,
       "ofsCr": 0.0,
@@ -4436,9 +4791,14 @@
     "closeDate": "2026-11-23",
     "allotmentDate": "2026-11-25",
     "listingDate": "2026-11-27",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 0.7,
+    "gmpPercent": 0.51,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.7
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 0.0,
       "ofsCr": 8997.52,
@@ -4503,9 +4863,14 @@
     "closeDate": "2026-11-23",
     "allotmentDate": "2026-11-25",
     "listingDate": "2026-11-27",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 23.0,
+    "gmpPercent": 9.39,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 23.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 113.93,
       "ofsCr": 0.0,
@@ -4566,9 +4931,14 @@
     "closeDate": "2026-11-20",
     "allotmentDate": "2026-11-23",
     "listingDate": "2026-11-26",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 17.0,
+    "gmpPercent": 6.25,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 17.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 355.06,
       "ofsCr": 100.66,
@@ -4633,7 +5003,12 @@
     "listingDate": "2026-11-11",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 21.82,
       "ofsCr": 0.0,
@@ -4695,9 +5070,14 @@
     "closeDate": "2026-11-04",
     "allotmentDate": "2026-11-05",
     "listingDate": "2026-11-09",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 1.0,
+    "gmpPercent": 1.06,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 1.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 48.14,
       "ofsCr": 5.67,
@@ -4759,9 +5139,14 @@
     "closeDate": "2026-11-03",
     "allotmentDate": "2026-11-04",
     "listingDate": "2026-11-06",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 105.0,
+    "gmpPercent": 66.46,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 105.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 54.12,
       "ofsCr": 0.0,
@@ -4823,9 +5208,14 @@
     "closeDate": "2026-11-03",
     "allotmentDate": "2026-11-04",
     "listingDate": "2026-11-06",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 27.0,
+    "gmpPercent": 22.5,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 27.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 26.17,
       "ofsCr": 6.65,
@@ -4887,9 +5277,14 @@
     "closeDate": "2026-11-03",
     "allotmentDate": "2026-11-04",
     "listingDate": "2026-11-06",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 8.0,
+    "gmpPercent": 4.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 8.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 53.18,
       "ofsCr": 0.0,
@@ -4954,7 +5349,12 @@
     "listingDate": "2026-11-06",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 39.93,
       "ofsCr": 10.46,
@@ -5016,9 +5416,14 @@
     "closeDate": "2026-11-02",
     "allotmentDate": "2026-11-03",
     "listingDate": "2026-11-05",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 8.0,
+    "gmpPercent": 9.76,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 8.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 0.0,
       "ofsCr": 0.0,
@@ -5058,9 +5463,14 @@
     "closeDate": "2026-10-30",
     "allotmentDate": "2026-11-02",
     "listingDate": "2026-11-04",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 11.0,
+    "gmpPercent": 6.79,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 11.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 220.32,
       "ofsCr": 55.08,
@@ -5121,9 +5531,14 @@
     "closeDate": "2026-10-30",
     "allotmentDate": "2026-11-02",
     "listingDate": "2026-11-04",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 4.0,
+    "gmpPercent": 5.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 4.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 26.87,
       "ofsCr": 0.0,
@@ -5185,9 +5600,14 @@
     "closeDate": "2026-10-30",
     "allotmentDate": "2026-11-02",
     "listingDate": "2026-11-04",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 1.0,
+    "gmpPercent": 0.49,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 1.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 28.54,
       "ofsCr": 7.6,
@@ -5249,9 +5669,14 @@
     "closeDate": "2026-10-29",
     "allotmentDate": "2026-10-30",
     "listingDate": "2026-11-03",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 69.0,
+    "gmpPercent": 46.0,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 69.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 255.0,
       "ofsCr": 0.0,
@@ -5312,9 +5737,14 @@
     "closeDate": "2026-10-29",
     "allotmentDate": "2026-10-30",
     "listingDate": "2026-11-03",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 15.5,
+    "gmpPercent": 4.7,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 15.5
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 150.0,
       "ofsCr": 517.53,
@@ -5379,7 +5809,12 @@
     "listingDate": "2026-12-18",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 0.0,
       "ofsCr": 0.0,
@@ -5449,7 +5884,12 @@
     "listingDate": "2026-11-03",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 80.05,
       "ofsCr": 22.0,
@@ -5499,9 +5939,14 @@
     "closeDate": "2026-10-28",
     "allotmentDate": "2026-10-29",
     "listingDate": "2026-11-02",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 54.0,
+    "gmpPercent": 3.24,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 54.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 0.0,
       "ofsCr": 1200.0,
@@ -5567,7 +6012,12 @@
     "listingDate": "2026-10-30",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 48.0,
       "ofsCr": 0.0,
@@ -5623,9 +6073,14 @@
     "closeDate": "2026-10-23",
     "allotmentDate": "2026-10-26",
     "listingDate": "2026-10-28",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 250.0,
+    "gmpPercent": 22.34,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 250.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 0.0,
       "ofsCr": 0.0,
@@ -5684,9 +6139,14 @@
     "closeDate": "2026-10-23",
     "allotmentDate": "2026-10-26",
     "listingDate": "2026-10-28",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 25.0,
+    "gmpPercent": 3.61,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 25.0
+      }
+    ],
     "issueStructure": {
       "freshIssueCr": 500.0,
       "ofsCr": 950.0,
@@ -5749,9 +6209,14 @@
     "closeDate": "2026-10-19",
     "allotmentDate": "2026-10-21",
     "listingDate": "2026-10-23",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 17.0,
+    "gmpPercent": 4.94,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 17.0
+      }
+    ],
     "issueStructure": null,
     "leadManagers": [],
     "anchorPortionCr": 0.0,
@@ -5786,9 +6251,14 @@
     "closeDate": "2026-10-19",
     "allotmentDate": "2026-10-21",
     "listingDate": "2026-10-23",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 452.0,
+    "gmpPercent": 64.57,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 452.0
+      }
+    ],
     "issueStructure": null,
     "leadManagers": [],
     "anchorPortionCr": 0.0,
@@ -5842,9 +6312,14 @@
     "closeDate": "2026-10-19",
     "allotmentDate": "2026-10-21",
     "listingDate": "2026-10-23",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 7.0,
+    "gmpPercent": 3.91,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 7.0
+      }
+    ],
     "issueStructure": null,
     "leadManagers": [],
     "anchorPortionCr": 0.0,
@@ -5898,9 +6373,14 @@
     "closeDate": "2026-10-19",
     "allotmentDate": "2026-10-21",
     "listingDate": "2026-10-23",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 1.2,
+    "gmpPercent": 0.79,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 1.2
+      }
+    ],
     "issueStructure": null,
     "leadManagers": [],
     "anchorPortionCr": 0.0,
@@ -5935,9 +6415,14 @@
     "closeDate": "2026-10-19",
     "allotmentDate": "2026-10-21",
     "listingDate": "2026-10-23",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 66.0,
+    "gmpPercent": 11.26,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 66.0
+      }
+    ],
     "issueStructure": null,
     "leadManagers": [],
     "anchorPortionCr": 0.0,
@@ -5991,9 +6476,14 @@
     "closeDate": "2026-10-16",
     "allotmentDate": "2026-10-19",
     "listingDate": "2026-10-22",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 1.0,
+    "gmpPercent": 0.89,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 1.0
+      }
+    ],
     "issueStructure": null,
     "leadManagers": [],
     "anchorPortionCr": 0.0,
@@ -6047,9 +6537,14 @@
     "closeDate": "2026-10-16",
     "allotmentDate": "2026-10-19",
     "listingDate": "2026-10-22",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 13.5,
+    "gmpPercent": 4.67,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 13.5
+      }
+    ],
     "issueStructure": null,
     "leadManagers": [],
     "anchorPortionCr": 0.0,
@@ -6103,9 +6598,14 @@
     "closeDate": "2026-10-15",
     "allotmentDate": "2026-10-16",
     "listingDate": "2026-10-21",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 70.0,
+    "gmpPercent": 25.83,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 70.0
+      }
+    ],
     "issueStructure": null,
     "leadManagers": [],
     "anchorPortionCr": 0.0,
@@ -6140,9 +6640,14 @@
     "closeDate": "2026-10-15",
     "allotmentDate": "2026-10-16",
     "listingDate": "2026-10-21",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 3.0,
+    "gmpPercent": 5.56,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 3.0
+      }
+    ],
     "issueStructure": null,
     "leadManagers": [],
     "anchorPortionCr": 0.0,
@@ -6177,9 +6682,14 @@
     "closeDate": "2026-10-07",
     "allotmentDate": "2026-10-08",
     "listingDate": "2026-10-12",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 1.5,
+    "gmpPercent": 1.83,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 1.5
+      }
+    ],
     "issueStructure": null,
     "leadManagers": [],
     "anchorPortionCr": 0.0,
@@ -6216,7 +6726,12 @@
     "listingDate": "2026-10-09",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "issueStructure": null,
     "leadManagers": [],
     "anchorPortionCr": 0.0,
@@ -6251,9 +6766,14 @@
     "closeDate": "2026-10-06",
     "allotmentDate": "2026-10-07",
     "listingDate": "2026-10-09",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 43.0,
+    "gmpPercent": 21.94,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 43.0
+      }
+    ],
     "issueStructure": null,
     "leadManagers": [],
     "anchorPortionCr": 0.0,
@@ -6290,7 +6810,12 @@
     "listingDate": "2026-10-09",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "issueStructure": null,
     "leadManagers": [],
     "anchorPortionCr": 0.0,
@@ -6325,9 +6850,14 @@
     "closeDate": "2026-10-05",
     "allotmentDate": "2026-10-06",
     "listingDate": "2026-10-08",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 4.0,
+    "gmpPercent": 7.55,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 4.0
+      }
+    ],
     "issueStructure": null,
     "leadManagers": [],
     "anchorPortionCr": 0.0,
@@ -6362,9 +6892,14 @@
     "closeDate": "2026-10-05",
     "allotmentDate": "2026-10-06",
     "listingDate": "2026-10-08",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 50.0,
+    "gmpPercent": 58.82,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 50.0
+      }
+    ],
     "issueStructure": null,
     "leadManagers": [],
     "anchorPortionCr": 0.0,
@@ -6401,7 +6936,12 @@
     "listingDate": "2026-10-08",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "issueStructure": null,
     "leadManagers": [],
     "anchorPortionCr": 0.0,
@@ -6438,7 +6978,12 @@
     "listingDate": "2026-10-08",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "issueStructure": null,
     "leadManagers": [],
     "anchorPortionCr": 0.0,
@@ -6475,7 +7020,12 @@
     "listingDate": "2026-10-08",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "issueStructure": null,
     "leadManagers": [],
     "anchorPortionCr": 0.0,
@@ -6512,7 +7062,12 @@
     "listingDate": "2026-10-08",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "issueStructure": null,
     "leadManagers": [],
     "anchorPortionCr": 0.0,
@@ -6547,9 +7102,14 @@
     "closeDate": "2026-10-05",
     "allotmentDate": "2026-10-06",
     "listingDate": "2026-10-08",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpAmount": 10.0,
+    "gmpPercent": 18.18,
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 10.0
+      }
+    ],
     "issueStructure": null,
     "leadManagers": [],
     "anchorPortionCr": 0.0,
@@ -6585,7 +7145,12 @@
     "listingDate": "2026-10-08",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "financials": [],
     "subscriptionTotal": 2.2,
     "subscriptionRetail": 4.07,
@@ -6619,7 +7184,12 @@
     "listingDate": "2026-10-08",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "financials": [],
     "subscriptionTotal": 1.68,
     "subscriptionRetail": 1.75,
@@ -6653,7 +7223,12 @@
     "listingDate": "2026-10-07",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "financials": [],
     "subscriptionTotal": 1.42,
     "subscriptionRetail": 0.56,
@@ -6687,7 +7262,12 @@
     "listingDate": "2026-10-07",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "financials": [],
     "subscriptionTotal": 85.26,
     "subscriptionRetail": 60.15,
@@ -6721,7 +7301,12 @@
     "listingDate": "2026-10-07",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "financials": [],
     "subscriptionTotal": 3.21,
     "subscriptionRetail": 1.59,
@@ -6755,7 +7340,12 @@
     "listingDate": "2026-10-07",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "financials": [],
     "subscriptionTotal": 725.05,
     "subscriptionRetail": 686.32,
@@ -6789,7 +7379,12 @@
     "listingDate": "2026-10-06",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "financials": [],
     "subscriptionTotal": 4.1,
     "subscriptionRetail": 4.31,
@@ -6857,7 +7452,12 @@
     "listingDate": "2026-10-06",
     "gmpAmount": 0.0,
     "gmpPercent": 0.0,
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "financials": [],
     "subscriptionTotal": 3.25,
     "subscriptionRetail": 3.5,
@@ -6905,7 +7505,12 @@
     "openNotified": false,
     "closeNotified": false,
     "financials": [],
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "logoUrl": "https://www.google.com/s2/favicons?domain=sritindia.com&sz=128",
     "demandRating": 0
   },
@@ -6923,8 +7528,8 @@
     "closeDate": "2026-09-30",
     "allotmentDate": "2026-10-01",
     "listingDate": "2026-10-06",
-    "gmpAmount": 0.0,
-    "gmpPercent": 0.0,
+    "gmpAmount": 43.0,
+    "gmpPercent": 60.56,
     "subscriptionTotal": 124.236,
     "subscriptionRetail": 85.5,
     "subscriptionHNI": 196.27,
@@ -6937,7 +7542,12 @@
     "rhpPdfUrl": "https://assets.upstox.com/ipo/documents/rhp/1_RHP_ACME_22092026.pdf",
     "drhpPdfUrl": "https://www.google.com/search?q=Acme+Universal+Safezone+9+IPO+DRHP+file+SEBI",
     "financials": [],
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 43.0
+      }
+    ],
     "logoUrl": null,
     "demandRating": 0
   },
@@ -6969,7 +7579,12 @@
     "rhpPdfUrl": "https://www.google.com/search?q=Sai+Urja+Indo+Ventures+IPO+RHP+file+SEBI",
     "drhpPdfUrl": "https://www.google.com/search?q=Sai+Urja+Indo+Ventures+IPO+DRHP+file+SEBI",
     "financials": [],
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "logoUrl": null,
     "demandRating": 0
   },
@@ -7001,7 +7616,12 @@
     "rhpPdfUrl": "https://www.icicisecurities.com/console/uploads/actual/RUNWAL-ENTERPRISES-LIMITED--RED-HERRING-PROSPECTUS_1790022848_83.pdf",
     "drhpPdfUrl": "https://www.google.com/search?q=Runwal+Enterprises+IPO+DRHP+file+SEBI",
     "financials": [],
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "logoUrl": "https://www.google.com/s2/favicons?domain=runwalenterprises.com&sz=128",
     "demandRating": 0
   },
@@ -7033,7 +7653,12 @@
     "rhpPdfUrl": "https://www.systematixgroup.in/wp-content/uploads/2026/09/GGSPL-RHP.pdf",
     "drhpPdfUrl": "https://www.google.com/search?q=German+Green+Steel+&+Power+IPO+DRHP+file+SEBI",
     "financials": [],
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "logoUrl": null,
     "demandRating": 0
   },
@@ -7065,7 +7690,12 @@
     "rhpPdfUrl": "https://orientcables.in/wp-content/uploads/2026/09/Red-Herring-Prospectus.pdf",
     "drhpPdfUrl": "https://www.google.com/search?q=Orient+Cables+(India)+IPO+DRHP+file+SEBI",
     "financials": [],
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "logoUrl": null,
     "demandRating": 0
   },
@@ -7097,7 +7727,12 @@
     "rhpPdfUrl": "https://www.india.clsa.com/uploads/Ace_Vector_Limited_RHP_18515f8243.pdf",
     "drhpPdfUrl": "https://www.google.com/search?q=Acevector+(Snapdeal)+IPO+DRHP+file+SEBI",
     "financials": [],
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "logoUrl": null,
     "demandRating": 0
   },
@@ -7129,7 +7764,12 @@
     "rhpPdfUrl": "https://assets.upstox.com/ipo/documents/rhp/rhp_himalayann-1.pdf",
     "drhpPdfUrl": "https://www.google.com/search?q=Himalayan+Solar+IPO+DRHP+file+SEBI",
     "financials": [],
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "logoUrl": "https://www.google.com/s2/favicons?domain=himalayansolar.co.in&sz=128",
     "demandRating": 0
   },
@@ -7161,7 +7801,12 @@
     "rhpPdfUrl": "https://www.google.com/search?q=Dudani+Retail+IPO+RHP+file+SEBI",
     "drhpPdfUrl": "https://www.bsesme.com/download/376098/SME_IPO%20InPrinciple/DP_Dudani_Final_20260331230446.pdf",
     "financials": [],
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "logoUrl": "https://www.google.com/s2/favicons?domain=dudaniretail.com&sz=128",
     "demandRating": 0
   },
@@ -7193,7 +7838,12 @@
     "rhpPdfUrl": "https://assets.upstox.com/ipo/documents/rhp/benchmark_rhp (1).pdf",
     "drhpPdfUrl": "https://www.google.com/search?q=Bench+Mark+Infotech+Services+IPO+DRHP+file+SEBI",
     "financials": [],
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "logoUrl": null,
     "demandRating": 0
   },
@@ -7225,7 +7875,12 @@
     "rhpPdfUrl": "https://www.aonesteelgroup.com/wp-content/uploads/2026/09/RHP.pdf",
     "drhpPdfUrl": "https://www.google.com/search?q=A-One+Steels+India+IPO+DRHP+file+SEBI",
     "financials": [],
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "logoUrl": null,
     "demandRating": 0
   },
@@ -7257,7 +7912,12 @@
     "rhpPdfUrl": "https://www.chittorgarh.net/reports/ipo_notes/moneyview-rhp.pdf",
     "drhpPdfUrl": "https://www.google.com/search?q=Moneyview+IPO+DRHP+file+SEBI",
     "financials": [],
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "logoUrl": "https://www.google.com/s2/favicons?domain=moneyview.in&sz=128",
     "demandRating": 0
   },
@@ -7289,7 +7949,12 @@
     "rhpPdfUrl": "https://assets.upstox.com/ipo/documents/rhp/rhp-peshwa-wheat-limited_compressed.pdf",
     "drhpPdfUrl": "https://www.google.com/search?q=Peshwa+Wheat+IPO+DRHP+file+SEBI",
     "financials": [],
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "logoUrl": null,
     "demandRating": 0
   },
@@ -7321,7 +7986,12 @@
     "rhpPdfUrl": "https://assets.upstox.com/ipo/documents/rhp/roopa_screen_limited_red_herring_prospectus.pdf",
     "drhpPdfUrl": "https://www.google.com/search?q=Roopa+Screen+IPO+DRHP+file+SEBI",
     "financials": [],
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "logoUrl": "https://www.google.com/s2/favicons?domain=roopaindia.in&sz=128",
     "demandRating": 0
   },
@@ -7353,7 +8023,12 @@
     "rhpPdfUrl": "https://www.saffronadvisor.com/files/offer-documents/Red_Herring_Prospectus.pdf",
     "drhpPdfUrl": "https://www.google.com/search?q=ArMee+Infotech+IPO+DRHP+file+SEBI",
     "financials": [],
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "logoUrl": "https://www.google.com/s2/favicons?domain=armeeinfotech.com&sz=128",
     "demandRating": 0
   },
@@ -7385,7 +8060,12 @@
     "rhpPdfUrl": "https://assets.upstox.com/ipo/documents/rhp/RHP.pdf",
     "drhpPdfUrl": "https://www.google.com/search?q=S.K.Offset+IPO+DRHP+file+SEBI",
     "financials": [],
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "logoUrl": "https://www.google.com/s2/favicons?domain=skoffset.co.in&sz=128",
     "demandRating": 0
   },
@@ -7417,7 +8097,12 @@
     "rhpPdfUrl": "https://assets.upstox.com/ipo/documents/rhp/unitech-ipo-rhp.pdf",
     "drhpPdfUrl": "https://www.google.com/search?q=Unitec+Fibres+IPO+DRHP+file+SEBI",
     "financials": [],
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "logoUrl": null,
     "demandRating": 0
   },
@@ -7447,7 +8132,12 @@
     "rhpPdfUrl": "https://adroitindustries.com/Assets/pdf/Red_Herring_Prospectus.pdf",
     "drhpPdfUrl": "https://www.google.com/search?q=Adroit+Industries+(India)+IPO+DRHP+file+SEBI",
     "financials": [],
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "logoUrl": null,
     "demandRating": 0
   },
@@ -7477,7 +8167,12 @@
     "rhpPdfUrl": "https://www.sebi.gov.in/filings/public-issues/sep-2026/swastika-infra-ltd-rhp_104573.html",
     "drhpPdfUrl": "https://www.google.com/search?q=Swastika+Infra+IPO+DRHP+file+SEBI",
     "financials": [],
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "logoUrl": null,
     "demandRating": 0
   },
@@ -7507,7 +8202,12 @@
     "rhpPdfUrl": "https://assets.upstox.com/ipo/documents/rhp/Liqvd Digital RHP_1789621041_.pdf",
     "drhpPdfUrl": "https://www.google.com/search?q=Liqvd+Digital+India+IPO+DRHP+file+SEBI",
     "financials": [],
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "logoUrl": null,
     "demandRating": 0
   },
@@ -7537,7 +8237,12 @@
     "rhpPdfUrl": "https://assets.upstox.com/ipo/documents/rhp/rhp_pooja-logistics_17092026.pdf",
     "drhpPdfUrl": "https://www.google.com/search?q=Pooja+Logistics+IPO+DRHP+file+SEBI",
     "financials": [],
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "logoUrl": "https://www.google.com/s2/favicons?domain=poojalogistics.in&sz=128",
     "demandRating": 0
   },
@@ -7567,7 +8272,12 @@
     "rhpPdfUrl": "https://assets.upstox.com/ipo/documents/rhp/17092026-RHP-Coreintegra.pdf",
     "drhpPdfUrl": "https://www.google.com/search?q=Coreintegra+Consulting+Services+IPO+DRHP+file+SEBI",
     "financials": [],
-    "gmpHistory": [],
+    "gmpHistory": [
+      {
+        "dateLabel": "02 Jan",
+        "amount": 0.0
+      }
+    ],
     "logoUrl": "https://www.google.com/s2/favicons?domain=coreintegra.com&sz=128",
     "demandRating": 0
   }
