@@ -101,6 +101,26 @@ def make_stable_id(name: str, symbol: str = "") -> str:
     return norm if norm else re.sub(r"[^a-z0-9]", "", name.lower())
 
 
+def resolve_logo_url(item: dict, prev: dict) -> str | None:
+    """Resolves logoUrl via cache -> Upstox logo field -> company domain favicon."""
+    existing = prev.get("logoUrl")
+    if existing and isinstance(existing, str) and existing.startswith("http"):
+        return existing
+
+    for key in ("logo_url", "logo", "company_logo", "icon_url"):
+        val = item.get(key)
+        if val and isinstance(val, str) and val.startswith("http"):
+            return val
+
+    website = item.get("website") or prev.get("website") or ""
+    if website and isinstance(website, str):
+        domain = re.sub(r"^https?://(www\.)?", "", website.strip()).split("/")[0].strip()
+        if domain and "." in domain:
+            return f"https://www.google.com/s2/favicons?domain={domain}&sz=128"
+
+    return None
+
+
 def calculate_demand_rating(sub_total: float, status: str) -> int:
     """Rules-based 1-5 star demand rating derived strictly from exchange subscription."""
     if status not in ("OPEN", "CLOSED") or sub_total <= 0:
@@ -274,6 +294,17 @@ def try_fetch_upstox():
                     item["rhp_url"] = details.get("rhp_url")
                     item["drhp_url"] = details.get("drhp_url")
 
+                    # Capture logo / website fields if provided by Upstox
+                    for lk in ("logo_url", "logo", "company_logo", "icon_url"):
+                        if details.get(lk):
+                            item[lk] = details.get(lk)
+                    item["website"] = (
+                        details.get("website")
+                        or details.get("company_website")
+                        or details.get("url")
+                        or item.get("website")
+                    )
+
                     raw_total_size = (
                         details.get("total_issue_size")
                         or details.get("issue_size")
@@ -398,7 +429,7 @@ def run_pipeline():
                 "symbol": symbol,
                 "category": "SME" if str(item.get("issue_type", "")).lower() == "sme" else prev.get("category", "Mainboard"),
                 "status": status,
-                "logoUrl": prev.get("logoUrl"),
+                "logoUrl": resolve_logo_url(item, prev),
                 "issueSizeCr": float(item.get("issue_size_cr") or prev.get("issueSizeCr", 0.0)),
                 "issuePriceMin": price_min,
                 "issuePriceMax": price_max,
@@ -434,11 +465,12 @@ def run_pipeline():
             if validate_record(cand):
                 final_dataset.append(cand)
 
-        # Preserve older records with stable IDs and refreshed statuses/ratings
+        # Preserve older records with stable IDs and refreshed statuses/ratings/logos
         for old in last_known_good:
             old_k = clean_company_name(old.get("name", ""))
             if old_k and old_k not in seen_keys:
                 old["id"] = make_stable_id(old.get("name", ""), old.get("symbol", ""))
+                old["logoUrl"] = resolve_logo_url(old, old)
                 old["gmpAmount"] = 0.0
                 old["gmpPercent"] = 0.0
                 old["gmpHistory"] = []
@@ -451,6 +483,7 @@ def run_pipeline():
         print(f"    Tier 1 Notice: {status_msg}. Preserving existing ipos.json with refreshed statuses/ratings.", flush=True)
         for old in last_known_good:
             old["id"] = make_stable_id(old.get("name", ""), old.get("symbol", ""))
+            old["logoUrl"] = resolve_logo_url(old, old)
             old["status"] = determine_status(
                 old.get("openDate"),
                 old.get("closeDate"),
@@ -467,7 +500,8 @@ def run_pipeline():
             )
             final_dataset.append(old)
 
-    print(f">>> [Phase 3/3] Saving {len(final_dataset)} records to {FILE_PATH}...", flush=True)
+    logos_count = sum(1 for r in final_dataset if r.get("logoUrl"))
+    print(f">>> [Phase 3/3] Saving {len(final_dataset)} records ({logos_count} with logoUrl) to {FILE_PATH}...", flush=True)
     if not final_dataset:
         print("CRITICAL: Ingestion failed and no cache exists. Aborting write.", flush=True)
         return
@@ -480,9 +514,10 @@ def run_pipeline():
         f.write(f"**Last Sync (UTC):** {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC')}\n\n")
         f.write(f"**Primary Active Source:** {active_source}\n")
         f.write(f"**Total Records Ingested:** {len(final_dataset)}\n")
+        f.write(f"**Logos Resolved:** {logos_count}\n")
         f.write("**GMP Data:** Removed (SEBI advisory compliance)\n")
 
-    print(f">>> Pipeline completed successfully via [{active_source}]. Processed {len(final_dataset)} records.", flush=True)
+    print(f">>> Pipeline completed successfully via [{active_source}]. Processed {len(final_dataset)} records ({logos_count} with logos).", flush=True)
 
 
 if __name__ == "__main__":
